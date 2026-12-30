@@ -1,0 +1,11 @@
+title: "Entry-Level Sales Jobs in the US, SDR and BDR"
+description: "Sales development representatives (SDRs) and business development representatives (BDRs) find potential customers and set up conversations. Browse US openings by state, city or industry."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Entry-Level-Sales-Jobs-SDR-BDR
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
