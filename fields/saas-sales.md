@@ -5,7 +5,7 @@ description: "129 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and ot
 
 # SaaS sales jobs
 
-**129 open at 83 companies, newest first. Updated Dec 29, 2026.**
+**129 open at 83 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -50,7 +50,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.44/hr | Nov 24 |
 | Trustpilot | [Business Development Representative, Mid-Market](https://salesjobs.now/jobs/business-development-representative-mid-market-d05bc2867c72?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $47,000–$52,000/yr | Nov 20 |
 | Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-57dfe8c7c100?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-MA-Boston, MA |  | Nov 20 |
-| Sitecore | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-78ed4531d493?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Salem, NH |  | Nov 19 |
 | AlwaysHired | [SDR](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $70,000/yr | Nov 19 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-e078453ec89d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Nov 19 |
 | Canva | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-fcfe0e4e389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 18 |
@@ -68,6 +67,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Avetta | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-87ea9015109e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Lehi, UT | $24.03/hr | Nov 4 |
 | Siro | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c138332120fb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $110,000/yr OTE | Nov 3 |
 | Harbor Compliance | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-461bc15bb67f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$60,000/yr | Nov 2 |
+| Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | Sprinklr | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b08f52bfbec2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX | $44,000–$73,000/yr | Oct 31 |
 | Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr | Oct 30 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-ec8793b67926?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $55,000/yr | Oct 29 |

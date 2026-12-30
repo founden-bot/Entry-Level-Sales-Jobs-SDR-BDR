@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Massachusetts"
-description: "33 openings at ZoomInfo, CentiMark, Datadog and others. SDR and BDR jobs in Massachusetts. Updated every day."
+description: "34 openings at ZoomInfo, CentiMark, Datadog and others. SDR and BDR jobs in Massachusetts. Updated every day."
 ---
 
 # SDR and BDR jobs in Massachusetts
 
-**33 open at 29 companies, newest first. Updated Dec 29, 2026.**
+**34 open at 30 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/massachusetts?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -19,6 +19,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | ZoomInfo | [Sales Development Representative I](https://salesjobs.now/jobs/sales-development-representative-i-bc683b28eac3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $25/hr | Dec 21 |
 | Protex AI | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-7e43d55c5cf5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $80,000/yr OTE | Dec 21 |
 | Forrester | [Revenue Development Representative](https://salesjobs.now/jobs/revenue-development-representative-fb1edd4e05ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Cambridge, MA | $45,000–$67,000/yr | Dec 17 |
+| Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Xapien | [SDR US](https://salesjobs.now/jobs/sdr-us-581782a5b166?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Dec 9 |
 | Nasuni | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e07e6cffea29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Dec 9 |
 | Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-57dfe8c7c100?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-MA-Boston, MA |  | Nov 20 |
@@ -30,12 +31,12 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | VIDIZMO | [Sales Development Representative (SDR), AI Live Insight](https://salesjobs.now/jobs/sales-development-representative-sdr-ai-live-insight-de00de128b4d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Nov 13 |
 | Liquibase | [Business Development Representative (Boston,MA based)](https://salesjobs.now/jobs/business-development-representative-boston-ma-based-a742dd6da330?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Nov 12 |
 | BeyondTrust | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-587ab7d42607?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Nov 7 |
+| Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-3d177c96372e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr OTE | Oct 31 |
 | Delinea | [Commercial Sales Development Representative](https://salesjobs.now/jobs/commercial-sales-development-representative-ee75effd04a7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $70,000–$86,000/yr OTE | Oct 31 |
 | Guidepoint | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-fdd0b44e43bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $65,000/yr | Oct 22 |
 | Victory Lap | [Business Development Representative- OSR](https://salesjobs.now/jobs/business-development-representative-osr-a3d3e4780f85?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Oct 15 |
 | n8n | [Sales Development Representative US](https://salesjobs.now/jobs/sales-development-representative-us-4b8680f1e97d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massachusetts | $50,000–$60,000/yr OTE | Sep 23 |
-| Dell Technologies | [NextGen Sales Academy Associate Inside Sales Representative](https://salesjobs.now/jobs/nextgen-sales-academy-associate-inside-sales-representative-a9d490666979?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Hopkinton, MA and 2 more places | $66,045–$85,470/yr OTE | Sep 22 |
 | Datadog | [Sales Development Representative (LATAM - Portuguese Speaking)](https://salesjobs.now/jobs/sales-development-representative-latam-portuguese-speaking-5cf7838e2cf0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $50,000/yr | Aug 20 |
 | Crunchtime | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b643763584fb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Atlanta, GA and 2 more places | $45,000–$55,000/yr | Aug 11 |
 | Triumvirate Environmental | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c90697392c74?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Somerville, MA | $55,000–$65,000/yr | Jul 23 |

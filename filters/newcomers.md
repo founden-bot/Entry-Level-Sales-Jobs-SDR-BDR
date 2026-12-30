@@ -1,11 +1,11 @@
 ---
 title: "First sales jobs"
-description: "37 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
+description: "40 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
 ---
 
 # First sales jobs
 
-**37 open jobs. Updated Dec 29, 2026.**
+**40 open jobs. Updated Dec 30, 2026.**
 
 The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts.
 
@@ -44,9 +44,12 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | depthfirst | [Outbound Sales Development Representative](https://salesjobs.now/jobs/outbound-sales-development-representative-6cf1943adfd5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | San Francisco, CA |  | Dec 17 |
 | Experian | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ac3f3db82d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Costa Mesa, CA |  | Dec 16 |
 | Breakthru Beverage Group | [Sales Development Associate - Charlottesville](https://salesjobs.now/jobs/sales-development-associate-charlottesville-2a41adf245df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Charlottesville, VA | $21.64/hr | Dec 16 |
+| Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Sunbelt Rentals | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Grapevine, TX | $44,472–$61,149/yr | Nov 19 |
 | Cetera Financial Group | [Demand Center Outbound Sales Specialist](https://salesjobs.now/jobs/demand-center-outbound-sales-specialist-0889c8c4f4e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $75,000/yr | Nov 17 |
 | Townsquare Interactive | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-75209f540f05?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Charlotte, NC |  | Nov 16 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-00de9a80abaa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Sumter, SC | $770–$1,350/wk | Nov 4 |
+| Harper | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c7cfb179cc69?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | San Francisco, CA | $70,000–$85,000/yr | Nov 1 |
+| Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | ClassPass | [Corporate Sales Development Representative](https://salesjobs.now/jobs/corporate-sales-development-representative-8e71c0576594?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Remote | $33,750–$45,000/yr | Oct 31 |
 | OpenGov | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-da85e25a7408?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | San Francisco, CA | $65,000–$75,000/yr | Oct 30 |

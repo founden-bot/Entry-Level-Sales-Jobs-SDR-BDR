@@ -5,7 +5,7 @@ description: "2 openings at Adaptive Security, Mills Auto Group. SDR and BDR job
 
 # SDR and BDR jobs in Louisiana
 
-**2 open at 2 companies, newest first. Updated Dec 29, 2026.**
+**2 open at 2 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/louisiana?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 

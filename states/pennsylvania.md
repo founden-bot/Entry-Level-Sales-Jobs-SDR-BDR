@@ -5,7 +5,7 @@ description: "26 openings at CentiMark, Ciocca Automotive, Home Genius Exteriors
 
 # SDR and BDR jobs in Pennsylvania
 
-**26 open at 19 companies, newest first. Updated Dec 29, 2026.**
+**26 open at 19 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/pennsylvania?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Ford Office Technologies | [Inside Sales / Account Development Representative](https://salesjobs.now/jobs/inside-sales-account-development-representative-283ce0bf901a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Erie, PA |  | Dec 29 |
 | Clinigen | [Inside Sales - (Pharmaceutical)](https://salesjobs.now/jobs/inside-sales-pharmaceutical-1edb1e9aa518?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Malvern, PA |  | Dec 21 |
 | BCM One | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-07fbb2c464bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Blue Bell, PA |  | Dec 20 |
 | PCI Pharma Services | [Associate Business Development Executive (Commercial Services)](https://salesjobs.now/jobs/associate-business-development-executive-commercial-services-0a774474c122?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Philadelphia, PA |  | Dec 19 |
@@ -23,13 +24,12 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Ciocca Automotive | [Appointment Coordinator - Business Development Center](https://salesjobs.now/jobs/appointment-coordinator-business-development-center-2254ac2120ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Allentown, PA | $40,000–$50,000/yr | Dec 8 |
 | RELX LexisNexis | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b6b90952ce76?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Horsham, PA | $42,600–$70,800/yr | Dec 7 |
 | HungryPanda | [Business Development Coordinator - MANDARIN](https://salesjobs.now/jobs/business-development-coordinator-mandarin-8b2a4a96b799?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Philadelphia, PA |  | Dec 7 |
-| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 23 |
+| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 26 |
 | Eurofins | [Sales & Marketing Associate](https://salesjobs.now/jobs/sales-marketing-associate-4a6bd2692da9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Horsham, PA |  | Nov 20 |
 | Docutrend | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-675a5704d128?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Fort Washington, PA | $35,000–$50,000/yr | Nov 17 |
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-1e1ec2500c8d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Philadelphia, PA | $20–$23/hr | Nov 17 |
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-80f5db44f0db?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Doylestown, PA | $20–$23/hr | Nov 17 |
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-e2adcea93a5b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | King of Prussia, PA | $20–$23/hr | Nov 17 |
-| Ford Office Technologies | [Account Development Representative / Inside Sales](https://salesjobs.now/jobs/account-development-representative-inside-sales-ec1b86c018c1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Erie, PA |  | Nov 11 |
 | Life Science Connect | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-72e3ea757b75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Cranberry Township, PA |  | Sep 15 |
 | Life Science Connect | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e213e9426693?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Erie, PA |  | Sep 15 |
 | WebFX | [Jr. Marketing Sales Strategist](https://salesjobs.now/jobs/jr-marketing-sales-strategist-04b31c1f8370?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Harrisburg, PA | $50,000–$62,000/yr | Sep 14 |

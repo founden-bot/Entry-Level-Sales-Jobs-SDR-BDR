@@ -5,7 +5,7 @@ description: "25 openings at Coram, Triumvirate Environmental, AMAROK and others
 
 # SDR and BDR jobs in Arizona
 
-**25 open at 22 companies, newest first. Updated Dec 29, 2026.**
+**25 open at 22 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/arizona?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 

@@ -5,7 +5,7 @@ description: "56 open US sales development jobs in and around San Francisco, at 
 
 # SDR and BDR jobs in San Francisco
 
-**56 open at 51 companies, newest first. Updated Dec 29, 2026.**
+**56 open at 51 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [San Francisco on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/san-francisco?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -30,6 +30,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Simple AI | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-93cc0db9829e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $120,000/yr OTE | Nov 9 |
 | Snowflake | [Sales Development Representative, Observability](https://salesjobs.now/jobs/sales-development-representative-observability-af9dbf004207?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Menlo Park, CA | $50,400–$66,150/yr | Nov 2 |
 | Clearstory | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d7af3e1a73a1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (San Francisco, CA) | $90,000–$100,000/yr | Nov 2 |
+| Harper | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c7cfb179cc69?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | San Francisco, CA | $70,000–$85,000/yr | Nov 1 |
 | Vercel | [Technical Business Development Representative](https://salesjobs.now/jobs/technical-business-development-representative-468d610e601a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA and 2 more places | $90,000–$97,000/yr OTE | Oct 30 |
 | OpenGov | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-da85e25a7408?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | San Francisco, CA | $65,000–$75,000/yr | Oct 30 |
 | Nium | [Associate - Business Development & GTM](https://salesjobs.now/jobs/associate-business-development-gtm-461a08b8928a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $80,000–$100,000/yr | Oct 28 |
@@ -57,7 +58,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Sigma Computing | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3bc68a382044?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | San Francisco, CA | $70,800/yr | Jun 10 |
 | Block | [Business Development Rep Associate](https://salesjobs.now/jobs/business-development-rep-associate-015a23eea2c5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Bay Area, CA | $79,768.00/yr | May 27 |
 | Honey Homes | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-554a32d40d60?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Oakland, CA | $80,000/yr OTE | May 15 |
-| Harper | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c7cfb179cc69?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $70,000–$85,000/yr | May 8 |
 | Verse Medical | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-49199e43107c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $55,000/yr | Apr 29 |
 | Notion | [Business Development Representative, San Francisco](https://salesjobs.now/jobs/business-development-representative-san-francisco-3f0b0509bc31?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $33.65–$38.70/hr | Apr 1 |
 | Metaview | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-921c4fe6f53d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $100,000–$120,000/yr OTE | Apr 1 |

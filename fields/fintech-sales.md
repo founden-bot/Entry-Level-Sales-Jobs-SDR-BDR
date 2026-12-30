@@ -1,11 +1,11 @@
 ---
 title: "Fintech sales jobs"
-description: "67 open fintech sales jobs, at Block, Ramp, Farther and others. Updated every day."
+description: "66 open fintech sales jobs, at Block, Ramp, Farther and others. Updated every day."
 ---
 
 # Fintech sales jobs
 
-**67 open at 47 companies, newest first. Updated Dec 29, 2026.**
+**66 open at 46 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -23,7 +23,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | JPMorgan Chase | [J.P. Morgan Advisors - Wealth Advisor Development Associate- Chicago, IL](https://salesjobs.now/jobs/j-p-morgan-advisors-wealth-advisor-development-associate-chicago-il-68fa0c7c4a7d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $58,500.00/yr | Dec 3 |
 | FIS | [Sales Business Development Representative](https://salesjobs.now/jobs/sales-business-development-representative-c8b0b8e1c354?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Florida |  | Dec 2 |
 | Chariot | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3ab9bbed1791?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $100,000–$150,000/yr OTE | Nov 24 |
-| U.S. Bank | [Freight Payment Sales Lead Generation](https://salesjobs.now/jobs/freight-payment-sales-lead-generation-03bab4ccb58b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Minnesota) | $98,280–$120,120/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales & Service Development Representative II](https://salesjobs.now/jobs/sales-service-development-representative-ii-207e4421c15b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Irvine, CA | $26/hr | Nov 17 |
 | Cetera Financial Group | [Demand Center Outbound Sales Specialist](https://salesjobs.now/jobs/demand-center-outbound-sales-specialist-0889c8c4f4e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $75,000/yr | Nov 17 |
 | Airwallex | [Sales Development Representative, Mid Market](https://salesjobs.now/jobs/sales-development-representative-mid-market-ef6aab504c6c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $135,000–$150,000/yr | Nov 17 |

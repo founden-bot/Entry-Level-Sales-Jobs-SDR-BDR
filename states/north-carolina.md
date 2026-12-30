@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in North Carolina"
-description: "28 openings at EngageTech, Mills Auto Group, Southern National Roofing and others. SDR and BDR jobs in North Carolina. Updated every day."
+description: "27 openings at EngageTech, Mills Auto Group, Southern National Roofing and others. SDR and BDR jobs in North Carolina. Updated every day."
 ---
 
 # SDR and BDR jobs in North Carolina
 
-**28 open at 23 companies, newest first. Updated Dec 29, 2026.**
+**27 open at 23 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/north-carolina?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -16,7 +16,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-16b9bc1fd0b7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lexington, NC | $770–$1,350/wk | Dec 27 |
 | Prometheus Group | [Business Development Representatitive](https://salesjobs.now/jobs/business-development-representatitive-6c469c4a9e10?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Raleigh, NC |  | Dec 20 |
 | TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-036a66c0da95?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Greensboro, NC | $60,000–$72,000/yr | Dec 17 |
-| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-75fc9c48f16c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $60,000–$72,000/yr | Dec 17 |
 | Infoblox | [Entry-Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-10e7fbcf3bd8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $62,300/yr | Dec 16 |
 | Sandvik | [Inside Sales & Business Development Representative](https://salesjobs.now/jobs/inside-sales-business-development-representative-24df854db2ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | North Carolina and 1 more place |  | Dec 8 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |

@@ -1,21 +1,20 @@
 ---
 title: "Tech sales jobs, page 3"
-description: "430 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
+description: "429 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
 ---
 
 # Tech sales jobs, page 3
 
-**430 open at 306 companies, newest first. Updated Dec 29, 2026.**
+**429 open at 305 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
 [All US sales development jobs](../README.md) · [Other fields](../README.md#by-field)
 
-Jobs 401 to 430 of 430 · [Previous](tech-sales-page-2.md)
+Jobs 401 to 429 of 429 · [Previous](tech-sales-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Ketryx | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-88d2add67a9b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr | Mar 5, 2025 |
 | Impact.com | [Business Development Representative, Inbound](https://salesjobs.now/jobs/business-development-representative-inbound-547867c8c075?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $58,500/yr | Mar 3, 2025 |
 | FloQast | [Business Development Representative (Audit/Accounting Experience)](https://salesjobs.now/jobs/business-development-representative-audit-accounting-experience-73b58a55d801?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY and 2 more places | $70,000/yr | Feb 20, 2025 |
 | Stripe | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f99c5c57a58a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL |  | Feb 4, 2025 |
@@ -46,4 +45,4 @@ Jobs 401 to 430 of 430 · [Previous](tech-sales-page-2.md)
 | BrightEdge | [Chicago Sales Development Representative](https://salesjobs.now/jobs/chicago-sales-development-representative-7fcff0916e8c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $72,000–$95,000/yr | Oct 2, 2018 |
 | BrightEdge | [New York Sales Development Representative](https://salesjobs.now/jobs/new-york-sales-development-representative-beb4fb38683f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $78,000–$100,000/yr | Apr 26, 2017 |
 
-Jobs 401 to 430 of 430 · [Previous](tech-sales-page-2.md)
+Jobs 401 to 429 of 429 · [Previous](tech-sales-page-2.md)

@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Colorado"
-description: "18 openings at EverCommerce, Abbott Interfast, Asseti and others. SDR and BDR jobs in Colorado. Updated every day."
+description: "19 openings at EverCommerce, Abbott Interfast, Asseti and others. SDR and BDR jobs in Colorado. Updated every day."
 ---
 
 # SDR and BDR jobs in Colorado
 
-**18 open at 17 companies, newest first. Updated Dec 29, 2026.**
+**19 open at 18 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/colorado?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-93cad43c262c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Aurora, CO | $60,000–$72,000/yr | Dec 29 |
 | EverCommerce | [EverPro - Sales Development Representative (5 days in office, Denver)](https://salesjobs.now/jobs/everpro-sales-development-representative-5-days-in-office-denver-bb378d0809fe?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $60,000–$70,000/yr | Dec 21 |
 | Xero | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d551159020df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | US: Denver, CO | $60,000–$70,000/yr | Dec 18 |
 | Trace3 | [Inside Sales Coordinator (Temp)](https://salesjobs.now/jobs/inside-sales-coordinator-temp-f80fee5768ce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Denver, CO | $28–$30/hr | Dec 14 |

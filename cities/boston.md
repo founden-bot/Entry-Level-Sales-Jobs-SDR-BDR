@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Boston"
-description: "31 open US sales development jobs in and around Boston, at ZoomInfo, CentiMark, Datadog and others. Updated every day."
+description: "32 open US sales development jobs in and around Boston, at ZoomInfo, CentiMark, Datadog and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Boston
 
-**31 open at 27 companies, newest first. Updated Dec 29, 2026.**
+**32 open at 28 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Boston on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/boston?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -19,6 +19,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | ZoomInfo | [Sales Development Representative I](https://salesjobs.now/jobs/sales-development-representative-i-bc683b28eac3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $25/hr | Dec 21 |
 | Protex AI | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-7e43d55c5cf5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $80,000/yr OTE | Dec 21 |
 | Forrester | [Revenue Development Representative](https://salesjobs.now/jobs/revenue-development-representative-fb1edd4e05ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Cambridge, MA | $45,000–$67,000/yr | Dec 17 |
+| Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Xapien | [SDR US](https://salesjobs.now/jobs/sdr-us-581782a5b166?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Dec 9 |
 | Nasuni | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e07e6cffea29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Dec 9 |
 | Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-57dfe8c7c100?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-MA-Boston, MA |  | Nov 20 |

@@ -5,7 +5,7 @@ description: "27 openings at A-LIGN, ADT, Arrive Logistics and others. SDR and B
 
 # SDR and BDR jobs in Florida
 
-**27 open at 27 companies, newest first. Updated Dec 29, 2026.**
+**27 open at 27 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/florida?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,9 +13,9 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-8d3c192f939b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Tampa, FL | $60,000–$72,000/yr | Dec 29 |
 | Overjet | [Sales Development Representative (West Palm Beach, FL based)](https://salesjobs.now/jobs/sales-development-representative-west-palm-beach-fl-based-62342737406b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | West Palm Beach, FL | $60,000–$65,000/yr | Dec 28 |
 | UniFirst | [Customer Development Representative](https://salesjobs.now/jobs/customer-development-representative-70e50b2af9b2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Medley, FL |  | Dec 17 |
-| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-9f6c4314d400?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Jacksonville, FL | $60,000–$72,000/yr | Dec 17 |
 | Vendelux | [SDR, Cold Call Specialist - Orlando, FL](https://salesjobs.now/jobs/sdr-cold-call-specialist-orlando-fl-85d82775e579?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Orlando, FL) | $50,000–$63,000/yr | Dec 16 |
 | Lithia & Driveway | [Business Development Center Representative](https://salesjobs.now/jobs/business-development-center-representative-ea0f7e6b962c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Jacksonville, FL | $15.00/hr | Dec 15 |
 | iHeartMedia | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0e8a1f419a73?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Florida | $13.46–$16.83/hr | Dec 11 |

@@ -5,7 +5,7 @@ description: "94 openings. A remote role can still require you to live in a part
 
 # Remote SDR and BDR jobs in the US
 
-**94 open jobs. Updated Dec 29, 2026.**
+**94 open jobs. Updated Dec 30, 2026.**
 
 A remote role can still require you to live in a particular state or territory.
 
@@ -50,7 +50,6 @@ A remote role can still require you to live in a particular state or territory.
 | Tractian | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-3a00974e4a31?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 20 |
 | AxisCare | [RCM Business Development Representative](https://salesjobs.now/jobs/rcm-business-development-representative-5fd7fa5b28b1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Nov 20 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-e078453ec89d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Nov 19 |
-| U.S. Bank | [Freight Payment Sales Lead Generation](https://salesjobs.now/jobs/freight-payment-sales-lead-generation-03bab4ccb58b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Minnesota) | $98,280–$120,120/yr | Nov 17 |
 | Megaport | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-4ca14115e235?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
 | IPinfo | [New Business Sales Representative](https://salesjobs.now/jobs/new-business-sales-representative-da46d7a1bd71?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
 | Chainguard | [Federal Business Development Representative](https://salesjobs.now/jobs/federal-business-development-representative-d06326a1cc5a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Washington, DC) | $100,000/yr OTE | Nov 17 |
@@ -68,6 +67,7 @@ A remote role can still require you to live in a particular state or territory.
 | Enlighten AI Labs | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-adb4e36a81d3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $90,000–$110,000/yr OTE | Nov 4 |
 | Harbor Compliance | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-461bc15bb67f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$60,000/yr | Nov 2 |
 | Clearstory | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d7af3e1a73a1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (San Francisco, CA) | $90,000–$100,000/yr | Nov 2 |
+| Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | ClassPass | [Corporate Sales Development Representative](https://salesjobs.now/jobs/corporate-sales-development-representative-8e71c0576594?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Remote | $33,750–$45,000/yr | Oct 31 |
 | Wolters Kluwer | [Sales & Business Development Representative](https://salesjobs.now/jobs/sales-business-development-representative-698c202e73d4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Georgia) | $57,400–$98,350/yr | Oct 30 |
 | Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr | Oct 30 |

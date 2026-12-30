@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Washington DC"
-description: "14 open US sales development jobs in and around Washington DC, at ZoomInfo, TRM Labs, Chainguard and others. Updated every day."
+description: "13 open US sales development jobs in and around Washington DC, at ZoomInfo, TRM Labs, Chainguard and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Washington DC
 
-**14 open at 11 companies, newest first. Updated Dec 29, 2026.**
+**13 open at 10 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Washington DC on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/washington-dc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -24,6 +24,5 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Chainguard | [Federal Business Development Representative](https://salesjobs.now/jobs/federal-business-development-representative-d06326a1cc5a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Washington, DC) | $100,000/yr OTE | Nov 17 |
 | KnowBe4 | [Sales Development Representative (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-hybrid-eb470e76c171?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Arlington, VA | $80,000–$85,000/yr | Nov 13 |
 | TD SYNNEX | [Discovery Representative – Public Sector Sales](https://salesjobs.now/jobs/discovery-representative-public-sector-sales-50b0b3d20d94?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Herndon, VA | $25.50/hr | Oct 20 |
-| Dell Technologies | [NextGen Sales Academy Associate Inside Sales Representative](https://salesjobs.now/jobs/nextgen-sales-academy-associate-inside-sales-representative-a9d490666979?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Hopkinton, MA and 2 more places | $66,045–$85,470/yr OTE | Sep 22 |
 | Questel | [Business Development Representative - Patent](https://salesjobs.now/jobs/business-development-representative-patent-02a74aeb818c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Alexandria, VA |  | Sep 2 |
 | Raymond James | [Sales Development Associate-Bethesda, MD](https://salesjobs.now/jobs/sales-development-associate-bethesda-md-b3debcb2ca7e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Bethesda, MD | $35,568–$120,000/yr | Aug 1 |

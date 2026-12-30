@@ -5,7 +5,7 @@ description: "7 open US sales development jobs in and around Virginia Beach, at 
 
 # SDR and BDR jobs in Virginia Beach
 
-**7 open at 6 companies, newest first. Updated Dec 29, 2026.**
+**7 open at 6 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Virginia Beach on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/virginia-beach?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

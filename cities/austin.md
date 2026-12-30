@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Austin"
-description: "39 open US sales development jobs in and around Austin, at Cloudflare, Ping Identity, Restaurant365 and others. Updated every day."
+description: "38 open US sales development jobs in and around Austin, at Cloudflare, Ping Identity, Restaurant365 and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Austin
 
-**39 open at 35 companies, newest first. Updated Dec 29, 2026.**
+**38 open at 34 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Austin on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/austin?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -33,7 +33,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Gong | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-74ac061fd9f7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX | $90,000/yr OTE | Oct 9 |
 | Bazaarvoice | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-53edcaefda63?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000–$80,000/yr | Oct 6 |
 | Cloudflare | [Business Development Representative (BDR), LATAM Portuguese Speaking](https://salesjobs.now/jobs/business-development-representative-bdr-latam-portuguese-speaking-04c1822faf27?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Sep 29 |
-| Dell Technologies | [NextGen Sales Academy Associate Inside Sales Representative](https://salesjobs.now/jobs/nextgen-sales-academy-associate-inside-sales-representative-a9d490666979?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Hopkinton, MA and 2 more places | $66,045–$85,470/yr OTE | Sep 22 |
 | Planful | [Sales Development Representative, Austin](https://salesjobs.now/jobs/sales-development-representative-austin-d25b134c389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000/yr | Sep 17 |
 | UiPath | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-60d612a913bb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX |  | Sep 11 |
 | 6sense | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-e5a10afbbd3c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX and 2 more places | $50,000–$60,000/yr | Aug 28 |

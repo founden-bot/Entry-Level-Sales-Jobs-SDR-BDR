@@ -1,17 +1,17 @@
 ---
 title: "Tech sales jobs, page 2"
-description: "430 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
+description: "429 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
 ---
 
 # Tech sales jobs, page 2
 
-**430 open at 306 companies, newest first. Updated Dec 29, 2026.**
+**429 open at 305 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
 [All US sales development jobs](../README.md) · [Other fields](../README.md#by-field)
 
-Jobs 201 to 400 of 430 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)
+Jobs 201 to 400 of 429 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -84,7 +84,6 @@ Jobs 201 to 400 of 430 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.
 | Ramp | [Sales Development Representative / Strategic Accounts](https://salesjobs.now/jobs/sales-development-representative-strategic-accounts-0ee31122b83d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $110,000–$130,000/yr | Sep 25 |
 | Ironclad | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dda4b37d6056?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $75,000–$80,000/yr OTE | Sep 25 |
 | n8n | [Sales Development Representative US](https://salesjobs.now/jobs/sales-development-representative-us-4b8680f1e97d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massachusetts | $50,000–$60,000/yr OTE | Sep 23 |
-| Dell Technologies | [NextGen Sales Academy Associate Inside Sales Representative](https://salesjobs.now/jobs/nextgen-sales-academy-associate-inside-sales-representative-a9d490666979?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Hopkinton, MA and 2 more places | $66,045–$85,470/yr OTE | Sep 22 |
 | Coframe | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ae266dca7495?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | SF Bay Area, CA | $90,000–$130,000/yr OTE | Sep 22 |
 | Brex | [Outbound Sales Development Representative](https://salesjobs.now/jobs/outbound-sales-development-representative-04a87dc34dbb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Seattle, WA | $82,535–$92,852/yr OTE | Sep 22 |
 | Showpad | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c08d104e8efa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL |  | Sep 17 |
@@ -215,5 +214,6 @@ Jobs 201 to 400 of 430 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.
 | Actively AI | [Account Development Representative](https://salesjobs.now/jobs/account-development-representative-57dee4a8becc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $80,000–$100,000/yr | Apr 2, 2025 |
 | Datadog | [Sales Development Representative (LATAM - Portuguese Speaking)](https://salesjobs.now/jobs/sales-development-representative-latam-portuguese-speaking-9e9e101c8fd0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $50,000/yr | Mar 28, 2025 |
 | Placer.ai | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c1d00f69b85c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $75,000–$90,000/yr | Mar 6, 2025 |
+| Ketryx | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-88d2add67a9b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr | Mar 5, 2025 |
 
-Jobs 201 to 400 of 430 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)
+Jobs 201 to 400 of 429 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)

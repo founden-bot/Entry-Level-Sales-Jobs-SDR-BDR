@@ -1,11 +1,11 @@
 ---
 title: "Cloud sales jobs"
-description: "35 open cloud sales jobs, at F5, Datadog, Defense Unicorns and others. Updated every day."
+description: "34 open cloud sales jobs, at F5, Datadog, Defense Unicorns and others. Updated every day."
 ---
 
 # Cloud sales jobs
 
-**35 open at 24 companies, newest first. Updated Dec 29, 2026.**
+**34 open at 23 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -31,7 +31,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Cloudflare | [Business Development Representative (BDR), LATAM Portuguese Speaking](https://salesjobs.now/jobs/business-development-representative-bdr-latam-portuguese-speaking-04c1822faf27?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Sep 29 |
 | Fastly | [Inbound Sales Development Representative](https://salesjobs.now/jobs/inbound-sales-development-representative-7acc9fa12204?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $73,270–$87,924.50/yr OTE | Sep 28 |
 | n8n | [Sales Development Representative US](https://salesjobs.now/jobs/sales-development-representative-us-4b8680f1e97d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massachusetts | $50,000–$60,000/yr OTE | Sep 23 |
-| Dell Technologies | [NextGen Sales Academy Associate Inside Sales Representative](https://salesjobs.now/jobs/nextgen-sales-academy-associate-inside-sales-representative-a9d490666979?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Hopkinton, MA and 2 more places | $66,045–$85,470/yr OTE | Sep 22 |
 | Weave | [Founding Business Development Representative](https://salesjobs.now/jobs/founding-business-development-representative-5d6c3e80109d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $100,000–$120,000/yr | Sep 3 |
 | Bandwidth | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-4a3fe138afde?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC |  | Sep 3 |
 | Datadog | [Sales Development Representative (LATAM - Portuguese Speaking)](https://salesjobs.now/jobs/sales-development-representative-latam-portuguese-speaking-5cf7838e2cf0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $50,000/yr | Aug 20 |

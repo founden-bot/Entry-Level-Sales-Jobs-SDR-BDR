@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Raleigh-Durham"
-description: "12 open US sales development jobs in and around Raleigh-Durham, at Bandwidth, Camping World, CompHealth (CHG Healthcare) and others. Updated every day."
+description: "11 open US sales development jobs in and around Raleigh-Durham, at Bandwidth, Camping World, CompHealth (CHG Healthcare) and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Raleigh-Durham
 
-**12 open at 12 companies, newest first. Updated Dec 29, 2026.**
+**11 open at 11 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Raleigh-Durham on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/raleigh?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -14,7 +14,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Prometheus Group | [Business Development Representatitive](https://salesjobs.now/jobs/business-development-representatitive-6c469c4a9e10?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Raleigh, NC |  | Dec 20 |
-| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-75fc9c48f16c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $60,000–$72,000/yr | Dec 17 |
 | Infoblox | [Entry-Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-10e7fbcf3bd8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $62,300/yr | Dec 16 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |
 | CompHealth (CHG Healthcare) | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-02390c11983d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $100,000–$192,000/yr | Nov 26 |

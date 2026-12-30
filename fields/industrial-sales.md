@@ -1,11 +1,11 @@
 ---
 title: "Industrial sales jobs"
-description: "12 open industrial sales jobs, at Ciocca Automotive, McCarthy Auto Group, Avnet and others. Updated every day."
+description: "11 open industrial sales jobs, at Ciocca Automotive, McCarthy Auto Group, Avnet and others. Updated every day."
 ---
 
 # Industrial sales jobs
 
-**12 open at 10 companies, newest first. Updated Dec 29, 2026.**
+**11 open at 9 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -14,8 +14,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-2960f6f76b5f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Muncy, PA |  | Dec 16 |
-| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 23 |
-| U.S. Bank | [Freight Payment Sales Lead Generation](https://salesjobs.now/jobs/freight-payment-sales-lead-generation-03bab4ccb58b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Minnesota) | $98,280–$120,120/yr | Nov 17 |
+| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 26 |
 | Diehl Automotive | [Automotive BDC Representative / Internet Sales Representative](https://salesjobs.now/jobs/automotive-bdc-representative-internet-sales-representative-51549d799293?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massillon, OH |  | Nov 17 |
 | Dynamic EcoHome | [Inside Sales Representative – Energy Solutions (Paid Training / Uncapped Commission)](https://salesjobs.now/jobs/inside-sales-representative-energy-solutions-paid-training-uncapped-commission-69934abc9920?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richardson, TX | $500/wk | Nov 12 |
 | Avnet | [Inside Sales Representative - Defense / Aerospace](https://salesjobs.now/jobs/inside-sales-representative-defense-aerospace-2a67b86883e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Orlando, FL |  | Nov 11 |

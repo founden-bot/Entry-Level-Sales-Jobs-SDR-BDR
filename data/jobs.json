@@ -1,8 +1,46 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
+  {
+   "company": "TrueBlue",
+   "title": "Business Development Representative",
+   "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Tampa"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$60,000–$72,000/yr",
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/business-development-representative-8d3c192f939b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+  },
+  {
+   "company": "TrueBlue",
+   "title": "Business Development Representative",
+   "places": [
+    "Aurora, CO"
+   ],
+   "states": [
+    "CO"
+   ],
+   "cities": [
+    "Denver"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$60,000–$72,000/yr",
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/business-development-representative-93cad43c262c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+  },
   {
    "company": "RELX LexisNexis",
    "title": "New Business Sales Development Rep",
@@ -25,6 +63,25 @@
    "url": "https://salesjobs.now/jobs/new-business-sales-development-rep-d792bb55f86c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
   },
   {
+   "company": "PubMatic",
+   "title": "Sales Development Representative",
+   "places": [
+    "Gurugram, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [],
+   "fields": [
+    "media sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-c2598dc28266?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+  },
+  {
    "company": "Pace Analytical",
    "title": "Sales Development Rep - Evergreen",
    "places": [
@@ -42,6 +99,29 @@
    "url": "https://salesjobs.now/jobs/sales-development-rep-evergreen-77af1f511962?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
    "cuts": [
     "remote"
+   ]
+  },
+  {
+   "company": "Ford Office Technologies",
+   "title": "Inside Sales / Account Development Representative",
+   "places": [
+    "Erie, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/inside-sales-account-development-representative-283ce0bf901a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
    ]
   },
   {
@@ -2102,44 +2182,6 @@
    "url": "https://salesjobs.now/jobs/business-development-representative-05da1a006ecc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
   },
   {
-   "company": "TrueBlue",
-   "title": "Business Development Representative",
-   "places": [
-    "Raleigh, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "cities": [
-    "Raleigh-Durham"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$60,000–$72,000/yr",
-   "season": null,
-   "posted": "2026-12-17",
-   "url": "https://salesjobs.now/jobs/business-development-representative-75fc9c48f16c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "TrueBlue",
-   "title": "Business Development Representative",
-   "places": [
-    "Jacksonville, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Jacksonville"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$60,000–$72,000/yr",
-   "season": null,
-   "posted": "2026-12-17",
-   "url": "https://salesjobs.now/jobs/business-development-representative-9f6c4314d400?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
    "company": "Proofpoint",
    "title": "Business Development Representative",
    "places": [
@@ -2808,6 +2850,33 @@
    ],
    "cuts": [
     "no-degree"
+   ]
+  },
+  {
+   "company": "Chamelio",
+   "title": "Sales Development Representative ",
+   "places": [
+    "Boston, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "cities": [
+    "Boston"
+   ],
+   "fields": [
+    "tech sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "Experience working with people counts"
+   ],
+   "cuts": [
+    "newcomers"
    ]
   },
   {
@@ -4913,6 +4982,32 @@
    ]
   },
   {
+   "company": "Ciocca Automotive",
+   "title": "Automotive Business Development Agent - Sales (Call Center)",
+   "places": [
+    "York, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial sales",
+    "car sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
+  },
+  {
    "company": "A-LIGN",
    "title": "Business Development Representative",
    "places": [
@@ -5201,6 +5296,33 @@
    ]
   },
   {
+   "company": "Evolution Motion Solutions",
+   "title": "Sales Development Representative",
+   "places": [
+    "Noblesville, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [
+    "Indianapolis"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
+  },
+  {
    "company": "Dataiku",
    "title": "Business Development Representative",
    "places": [
@@ -5241,32 +5363,6 @@
    "season": null,
    "posted": "2026-11-23",
    "url": "https://salesjobs.now/jobs/business-development-representative-5180a5f351f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "Ciocca Automotive",
-   "title": "Automotive Business Development Agent - Sales (Call Center)",
-   "places": [
-    "York, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial sales",
-    "car sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-23",
-   "url": "https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
   },
   {
    "company": "Ambient.ai",
@@ -5566,32 +5662,6 @@
    ],
    "cuts": [
     "newcomers"
-   ]
-  },
-  {
-   "company": "Sitecore",
-   "title": "Sales Development Representative",
-   "places": [
-    "Salem, NH"
-   ],
-   "states": [
-    "NH"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "SaaS sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-19",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-78ed4531d493?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
    ]
   },
   {
@@ -6066,31 +6136,6 @@
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/sales-development-representative-51d162d77173?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "U.S. Bank",
-   "title": "Freight Payment Sales Lead Generation",
-   "places": [
-    "Remote (Minnesota)"
-   ],
-   "states": [
-    "MN"
-   ],
-   "cities": [],
-   "fields": [
-    "tech sales",
-    "financial services sales",
-    "fintech sales",
-    "industrial sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$98,280–$120,120/yr",
-   "season": null,
-   "posted": "2026-11-17",
-   "url": "https://salesjobs.now/jobs/freight-payment-sales-lead-generation-03bab4ccb58b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "cuts": [
-    "remote"
-   ]
   },
   {
    "company": "Sinclair",
@@ -7840,29 +7885,6 @@
    "season": null,
    "posted": "2026-11-11",
    "url": "https://salesjobs.now/jobs/sales-development-representative-418d9ff1c2c6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
-   "company": "Ford Office Technologies",
-   "title": "Account Development Representative / Inside Sales",
-   "places": [
-    "Erie, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-11",
-   "url": "https://salesjobs.now/jobs/account-development-representative-inside-sales-ec1b86c018c1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
    "facts": [
     "No degree listed"
    ],
@@ -9690,6 +9712,64 @@
    ],
    "cuts": [
     "no-degree",
+    "remote"
+   ]
+  },
+  {
+   "company": "Harper",
+   "title": "Sales Development Representative",
+   "places": [
+    "San Francisco, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "fields": [
+    "insurance sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$70,000–$85,000/yr",
+   "season": null,
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-c7cfb179cc69?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed",
+    "No sales experience needed"
+   ],
+   "cuts": [
+    "no-degree",
+    "newcomers"
+   ]
+  },
+  {
+   "company": "Zoom",
+   "title": "Business Development Representative",
+   "places": [
+    "Remote (Massachusetts)"
+   ],
+   "states": [
+    "MA"
+   ],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "SaaS sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$56,500–$105,900/yr",
+   "season": null,
+   "posted": "2026-10-31",
+   "url": "https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed",
+    "Experience working with people counts"
+   ],
+   "cuts": [
+    "no-degree",
+    "newcomers",
     "remote"
    ]
   },
@@ -11682,33 +11762,6 @@
    ]
   },
   {
-   "company": "Evolution Motion Solutions",
-   "title": "Sales Development Representative",
-   "places": [
-    "Noblesville, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [
-    "Indianapolis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-13",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
    "company": "Defense Unicorns",
    "title": "Business Development Representative - US Space Force",
    "places": [
@@ -12915,33 +12968,6 @@
    "cuts": [
     "no-degree"
    ]
-  },
-  {
-   "company": "Dell Technologies",
-   "title": "NextGen Sales Academy Associate Inside Sales Representative",
-   "places": [
-    "Hopkinton, MA",
-    "Round Rock, TX",
-    "Mclean, VA"
-   ],
-   "states": [
-    "MA",
-    "TX",
-    "VA"
-   ],
-   "cities": [
-    "Washington DC",
-    "Austin"
-   ],
-   "fields": [
-    "tech sales",
-    "cloud sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$66,045–$85,470/yr OTE",
-   "season": null,
-   "posted": "2026-09-22",
-   "url": "https://salesjobs.now/jobs/nextgen-sales-academy-associate-inside-sales-representative-a9d490666979?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
   },
   {
    "company": "Coframe",
@@ -16225,33 +16251,6 @@
    "season": null,
    "posted": "2026-05-08",
    "url": "https://salesjobs.now/jobs/sales-development-representative-6c71f3a554f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
-   "company": "Harper",
-   "title": "Sales Development Representative",
-   "places": [
-    "San Francisco, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "San Francisco"
-   ],
-   "fields": [
-    "insurance sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$70,000–$85,000/yr",
-   "season": null,
-   "posted": "2026-05-08",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-c7cfb179cc69?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
    "facts": [
     "No degree listed"
    ],

@@ -1,17 +1,17 @@
 ---
 title: "Tech sales jobs"
-description: "430 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
+description: "429 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
 ---
 
 # Tech sales jobs
 
-**430 open at 306 companies, newest first. Updated Dec 29, 2026.**
+**429 open at 305 companies, newest first. Updated Dec 30, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
 [All US sales development jobs](../README.md) · [Other fields](../README.md#by-field)
 
-Jobs 1 to 200 of 430 · [Next](tech-sales-page-2.md)
+Jobs 1 to 200 of 429 · [Next](tech-sales-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@ Jobs 1 to 200 of 430 · [Next](tech-sales-page-2.md)
 | Zendesk | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2c59efb2f387?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX | $32.69–$49.04/hr OTE | Dec 15 |
 | Sprout Social | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c67fdaf3cef9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $72,500/yr OTE | Dec 14 |
 | ServiceTitan | [Inbound Sales Development Representative](https://salesjobs.now/jobs/inbound-sales-development-representative-1e5167f21ab4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Glendale, CA | $26.93–$28.85/hr • Multiple Ranges | Dec 14 |
+| Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Stuut | [Business Development Representative (BDR)- SF](https://salesjobs.now/jobs/business-development-representative-bdr-sf-ae8ae37784e1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA |  | Dec 12 |
 | Stuut | [Business Development Representative (BDR)- NYC](https://salesjobs.now/jobs/business-development-representative-bdr-nyc-b2f799584e75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY |  | Dec 12 |
 | Tax Relief Advocates | [\#1 Tax Relief Company in America - Inside Sales Representative](https://salesjobs.now/jobs/1-tax-relief-company-in-america-inside-sales-representative-f4aa9d6aa98e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Irvine, CA | $21–$46/hr | Dec 11 |
@@ -140,7 +141,6 @@ Jobs 1 to 200 of 430 · [Next](tech-sales-page-2.md)
 | Palo Alto Networks | [Federal Business Development Representative](https://salesjobs.now/jobs/federal-business-development-representative-d86856e6f95c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Reston, VA | $76,000.00–$104,500.00/yr | Nov 20 |
 | Horizon3.ai | [Sales Development Representative, LATAM](https://salesjobs.now/jobs/sales-development-representative-latam-cab65de7f72e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $85,000–$90,000/yr OTE | Nov 20 |
 | AxisCare | [RCM Business Development Representative](https://salesjobs.now/jobs/rcm-business-development-representative-5fd7fa5b28b1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Nov 20 |
-| Sitecore | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-78ed4531d493?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Salem, NH |  | Nov 19 |
 | Hewlett Packard Enterprise | [Business Development Representative - Storage](https://salesjobs.now/jobs/business-development-representative-storage-f06aace5829b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spring, TX | $29.52–$61.11/hr | Nov 19 |
 | AlwaysHired | [SDR](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $70,000/yr | Nov 19 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-e078453ec89d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Nov 19 |
@@ -149,7 +149,6 @@ Jobs 1 to 200 of 430 · [Next](tech-sales-page-2.md)
 | EverCommerce | [EverPro - Sales Development Representative (Hybrid, Denver)](https://salesjobs.now/jobs/everpro-sales-development-representative-hybrid-denver-ae5c66199377?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $60,000–$70,000/yr | Nov 18 |
 | Descope | [Sales Development Representative, East Coast](https://salesjobs.now/jobs/sales-development-representative-east-coast-ff896b0c3d96?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States | $60,000–$70,000/yr | Nov 18 |
 | Canva | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-fcfe0e4e389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 18 |
-| U.S. Bank | [Freight Payment Sales Lead Generation](https://salesjobs.now/jobs/freight-payment-sales-lead-generation-03bab4ccb58b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Minnesota) | $98,280–$120,120/yr | Nov 17 |
 | Propeller Aero | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-186649849ca0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $62,500/yr | Nov 17 |
 | Mutual of Omaha Mortgage | [Sales & Service Development Representative II](https://salesjobs.now/jobs/sales-service-development-representative-ii-207e4421c15b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Irvine, CA | $26/hr | Nov 17 |
 | Megaport | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-4ca14115e235?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
@@ -212,8 +211,9 @@ Jobs 1 to 200 of 430 · [Next](tech-sales-page-2.md)
 | Snowflake | [Sales Development Representative, Observability](https://salesjobs.now/jobs/sales-development-representative-observability-af9dbf004207?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Menlo Park, CA | $50,400–$66,150/yr | Nov 2 |
 | Harbor Compliance | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-461bc15bb67f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$60,000/yr | Nov 2 |
 | Clearstory | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d7af3e1a73a1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (San Francisco, CA) | $90,000–$100,000/yr | Nov 2 |
+| Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | Sprinklr | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b08f52bfbec2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX | $44,000–$73,000/yr | Oct 31 |
 | Solera | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2e8063237694?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Westlake, TX |  | Oct 31 |
 | RELX LexisNexis | [Retention Sales Development Representative](https://salesjobs.now/jobs/retention-sales-development-representative-ba0d81d97a82?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dayton, OH | $35,100–$58,400/yr | Oct 31 |
 
-Jobs 1 to 200 of 430 · [Next](tech-sales-page-2.md)
+Jobs 1 to 200 of 429 · [Next](tech-sales-page-2.md)
