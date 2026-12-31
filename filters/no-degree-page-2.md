@@ -1,17 +1,17 @@
 ---
 title: "US jobs with no degree listed, page 2"
-description: "478 openings. The qualifications we read list no degree. The employer may still ask about education."
+description: "475 openings. The qualifications we read list no degree. The employer may still ask about education."
 ---
 
 # US jobs with no degree listed, page 2
 
-**478 open jobs. Updated Dec 30, 2026.**
+**475 open jobs. Updated Dec 31, 2026.**
 
 The qualifications we read list no degree. The employer may still ask about education.
 
 [All US sales development jobs](../README.md)
 
-Jobs 201 to 400 of 478 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)
+Jobs 201 to 400 of 475 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -61,7 +61,6 @@ Jobs 201 to 400 of 478 · [Previous](no-degree.md) · [Next](no-degree-page-3.md
 | Joyce Windows, Sunrooms & Baths | [Inside Sales & Appointment Specialist](https://salesjobs.now/jobs/inside-sales-appointment-specialist-95daaff9ff1f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Berea, OH | $17/hr | Nov 4 |
 | Enlighten AI Labs | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-adb4e36a81d3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $90,000–$110,000/yr OTE | Nov 4 |
 | Siro | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c138332120fb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $110,000/yr OTE | Nov 3 |
-| Lou Bachrodt Automotive Group | [Automotive BDC Representative - Sales Department](https://salesjobs.now/jobs/automotive-bdc-representative-sales-department-2a828b92649d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Coconut Creek, FL | $750.00/wk | Nov 2 |
 | Harbor Compliance | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-461bc15bb67f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$60,000/yr | Nov 2 |
 | DoubleVerify | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-98c25254f090?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | NYC Global, NY | $69,000–$101,000/yr | Nov 2 |
 | Clearstory | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d7af3e1a73a1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (San Francisco, CA) | $90,000–$100,000/yr | Nov 2 |
@@ -107,7 +106,6 @@ Jobs 201 to 400 of 478 · [Previous](no-degree.md) · [Next](no-degree-page-3.md
 | Energy CX | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ba970ea71993?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $75,000–$85,000/yr | Oct 20 |
 | Echo Global Logistics | [Sales Development Representative - Nashville](https://salesjobs.now/jobs/sales-development-representative-nashville-2778b13d5883?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN | $50,000/yr | Oct 20 |
 | FloQast | [Business Development Representative (Audit/Accounting Experience)](https://salesjobs.now/jobs/business-development-representative-audit-accounting-experience-30068d6cfd4c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000–$70,000/yr | Oct 19 |
-| Fletcher Jones Automotive Group | [Call Center Representative](https://salesjobs.now/jobs/call-center-representative-acb1825f405b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Fletcher Jones Imports |  | Oct 19 |
 | Expeditors | [Business Development Executive](https://salesjobs.now/jobs/business-development-executive-2f8615e660a6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Columbus, OH |  | Oct 19 |
 | Oak | [Business Development Representative - New York](https://salesjobs.now/jobs/business-development-representative-new-york-2a64441a57e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $120,000–$130,000/yr | Oct 17 |
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-7b7b133b1d38?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New Jersey | $72,000–$82,000/yr | Oct 16 |
@@ -126,7 +124,6 @@ Jobs 201 to 400 of 478 · [Previous](no-degree.md) · [Next](no-degree-page-3.md
 | DOSS | [SDR, Mid-Market](https://salesjobs.now/jobs/sdr-mid-market-3bdc2d66c78c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $70,000/yr | Oct 8 |
 | Searchable | [Sales Development Representative (SDR) - Mid Market](https://salesjobs.now/jobs/sales-development-representative-sdr-mid-market-c070668238a4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Salt Lake City, UT | $70,000/yr | Oct 7 |
 | Gigamon | [Business Development Representative - Dallas, TX - Hybrid](https://salesjobs.now/jobs/business-development-representative-dallas-tx-hybrid-2b2d6dd21b35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $80,000–$100,000/yr | Oct 6 |
-| Bazaarvoice | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-53edcaefda63?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000–$80,000/yr | Oct 6 |
 | Monroe Tractor | [Inside Sales and Lead Generation Representative](https://salesjobs.now/jobs/inside-sales-and-lead-generation-representative-18515f9658e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Henrietta, NY | $45,000–$60,000/yr | Oct 5 |
 | Farther | [Advisor Business Development Representative](https://salesjobs.now/jobs/advisor-business-development-representative-afb223d635b5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $50,000–$75,000/yr | Oct 5 |
 | HexArmor | [Product Sales Representative](https://salesjobs.now/jobs/product-sales-representative-f365772f9ef1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Grand Rapids, MI |  | Oct 1 |
@@ -215,5 +212,8 @@ Jobs 201 to 400 of 478 · [Previous](no-degree.md) · [Next](no-degree-page-3.md
 | Salesforce | [Business Development Representative – Data Foundation](https://salesjobs.now/jobs/business-development-representative-data-foundation-30e2fbb250de?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Atlanta, GA |  | Jun 17 |
 | Enova International | [SDR - Sales Development Representative (Hybrid)](https://salesjobs.now/jobs/sdr-sales-development-representative-hybrid-890afcaa86ad?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $45,000/yr | Jun 17 |
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8b564bcce29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $72,000–$82,000/yr | Jun 12 |
+| HP Inc | [Inside Sales Rep 3, Outbound](https://salesjobs.now/jobs/inside-sales-rep-3-outbound-71872043c3b9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Rio Rancho, NM | $62,000–$75,000/yr OTE | Jun 12 |
+| Cloudflare | [Business Development Representative (BDR), LATAM Spanish Speaking](https://salesjobs.now/jobs/business-development-representative-bdr-latam-spanish-speaking-012371680eb3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Jun 11 |
+| TCP Software | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-1df19e7909f8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Plano, TX |  | Jun 10 |
 
-Jobs 201 to 400 of 478 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)
+Jobs 201 to 400 of 475 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)

@@ -1,11 +1,11 @@
 ---
 title: "Cybersecurity sales jobs"
-description: "58 open cybersecurity sales jobs, at Verkada, Coram, Ambient.ai and others. Updated every day."
+description: "57 open cybersecurity sales jobs, at Verkada, Coram, Ambient.ai and others. Updated every day."
 ---
 
 # Cybersecurity sales jobs
 
-**58 open at 43 companies, newest first. Updated Dec 30, 2026.**
+**57 open at 42 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -48,7 +48,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Coram | [Business Development Representative (Entry-Level Tech Sales)](https://salesjobs.now/jobs/business-development-representative-entry-level-tech-sales-c6b8159bb218?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Scottsdale, AZ |  | Nov 5 |
 | Coram | [Sales Athlete (Entry-Level Tech Sales)](https://salesjobs.now/jobs/sales-athlete-entry-level-tech-sales-3275e598fcf0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Scottsdale, AZ |  | Nov 4 |
 | Horizon3.ai | [Sales Development Representative, Chicago](https://salesjobs.now/jobs/sales-development-representative-chicago-4549c3cfbf79?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $80,000–$85,000/yr OTE | Oct 31 |
-| Delinea | [Commercial Sales Development Representative](https://salesjobs.now/jobs/commercial-sales-development-representative-ee75effd04a7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $70,000–$86,000/yr OTE | Oct 31 |
 | BreachLock | [Sales Development Representative (SDR)](https://salesjobs.now/jobs/sales-development-representative-sdr-0c2130b0d8d8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Huntington, NY | $50,000–$70,000/yr | Oct 28 |
 | Workstreet | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-1433880c03d1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Atlanta preferred, GA) |  | Oct 27 |
 | Cato Networks | [Enterprise SDR - LATAM](https://salesjobs.now/jobs/enterprise-sdr-latam-8122552ee2e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States | $110,000/yr OTE | Oct 27 |

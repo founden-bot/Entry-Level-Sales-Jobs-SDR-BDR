@@ -1,11 +1,11 @@
 ---
 title: "Fintech sales jobs"
-description: "66 open fintech sales jobs, at Block, Ramp, Farther and others. Updated every day."
+description: "67 open fintech sales jobs, at Block, Ramp, Farther and others. Updated every day."
 ---
 
 # Fintech sales jobs
 
-**66 open at 46 companies, newest first. Updated Dec 30, 2026.**
+**67 open at 47 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Checkout.com | [BDR Talent Program (New York)](https://salesjobs.now/jobs/bdr-talent-program-new-york-64858840da3c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $64,000–$96,000/yr | Dec 30 |
 | Tremendous | [Sales Development Representative - Inbound](https://salesjobs.now/jobs/sales-development-representative-inbound-78a2ccf9ee6c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Dec 28 |
 | Nuvei | [Sales Development Representative (SDR)](https://salesjobs.now/jobs/sales-development-representative-sdr-c15ed6d9f6df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Scottsdale, AZ |  | Dec 21 |
 | YCharts | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b76ef67685e3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $50,000–$55,000/yr | Dec 20 |

@@ -1,20 +1,22 @@
 ---
 title: "US jobs with no degree listed"
-description: "478 openings. The qualifications we read list no degree. The employer may still ask about education."
+description: "475 openings. The qualifications we read list no degree. The employer may still ask about education."
 ---
 
 # US jobs with no degree listed
 
-**478 open jobs. Updated Dec 30, 2026.**
+**475 open jobs. Updated Dec 31, 2026.**
 
 The qualifications we read list no degree. The employer may still ask about education.
 
 [All US sales development jobs](../README.md)
 
-Jobs 1 to 200 of 478 · [Next](no-degree-page-2.md)
+Jobs 1 to 200 of 475 · [Next](no-degree-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Ford Office Technologies | [Inside Sales / Account Development Representative](https://salesjobs.now/jobs/inside-sales-account-development-representative-94d18c23d4ff?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | South Charleston, WV |  | Dec 30 |
+| Checkout.com | [BDR Talent Program (New York)](https://salesjobs.now/jobs/bdr-talent-program-new-york-64858840da3c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $64,000–$96,000/yr | Dec 30 |
 | Ford Office Technologies | [Inside Sales / Account Development Representative](https://salesjobs.now/jobs/inside-sales-account-development-representative-283ce0bf901a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Erie, PA |  | Dec 29 |
 | ZipRecruiter | [Enterprise Sales Development Representative](https://salesjobs.now/jobs/enterprise-sales-development-representative-f5782e62ab6e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Phoenix, AZ | $21.64/hr | Dec 28 |
 | Tremendous | [Sales Development Representative - Inbound](https://salesjobs.now/jobs/sales-development-representative-inbound-78a2ccf9ee6c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Dec 28 |
@@ -126,7 +128,6 @@ Jobs 1 to 200 of 478 · [Next](no-degree-page-2.md)
 | BlackLine | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-416c348eec78?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $51,100–$63,960/yr | Dec 3 |
 | Airtable | [Junior Sales and Account Manager](https://salesjobs.now/jobs/junior-sales-and-account-manager-923872e20b02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $85,000/yr OTE | Dec 3 |
 | Wonderly | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6512dfb2c949?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $82,000/yr | Dec 2 |
-| Kings III | [Sales Development Representative - Gov/ED](https://salesjobs.now/jobs/sales-development-representative-gov-ed-5a25d0a266f1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $24/hr | Dec 2 |
 | ARS / Rescue Rooter | [In-Store Sales Appointment Setter](https://salesjobs.now/jobs/in-store-sales-appointment-setter-8e9ed3a68f8f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | ARS/Rescue Rooter |  | Dec 2 |
 | CLEAResult | [Remote Outbound Sales Specialist](https://salesjobs.now/jobs/remote-outbound-sales-specialist-4d751b7ed2bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Indiana) | $18/hr | Dec 1 |
 | Auror | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-785592ee75eb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $70,000–$80,000/yr | Dec 1 |
@@ -136,10 +137,9 @@ Jobs 1 to 200 of 478 · [Next](no-degree-page-2.md)
 | Genuine Parts Company | [Sales Development Rep](https://salesjobs.now/jobs/sales-development-rep-6666cb5e283e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 27 |
 | Pulley | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-de15fa6c66fb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $70,000–$90,000/yr OTE | Nov 26 |
 | Publishing Concepts (PCI) | [Business Development Representative -Outside Sales](https://salesjobs.now/jobs/business-development-representative-outside-sales-66797f338807?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 26 |
-| CompHealth (CHG Healthcare) | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-02390c11983d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $100,000–$192,000/yr | Nov 26 |
 | Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 26 |
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2241cea9c184?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Brooklyn, NY | $72,000–$82,000/yr | Nov 25 |
-| Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.44/hr | Nov 24 |
+| Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.92/hr | Nov 24 |
 | Chariot | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3ab9bbed1791?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $100,000–$150,000/yr OTE | Nov 24 |
 | Vynca | [Strategic Sales Associate](https://salesjobs.now/jobs/strategic-sales-associate-1513e02d4a5b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $70,000–$80,000/yr | Nov 23 |
 | Pacvue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-15532c086c93?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$65,000/yr | Nov 23 |
@@ -216,4 +216,4 @@ Jobs 1 to 200 of 478 · [Next](no-degree-page-2.md)
 | Dynamic EcoHome | [Inside Sales Representative – Energy Solutions (Paid Training / Uncapped Commission)](https://salesjobs.now/jobs/inside-sales-representative-energy-solutions-paid-training-uncapped-commission-69934abc9920?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richardson, TX | $500/wk | Nov 12 |
 | DNOW | [Inside Sales Representative](https://salesjobs.now/jobs/inside-sales-representative-2057579f5215?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Fairfield, IL |  | Nov 12 |
 
-Jobs 1 to 200 of 478 · [Next](no-degree-page-2.md)
+Jobs 1 to 200 of 475 · [Next](no-degree-page-2.md)

@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in North Carolina"
-description: "27 openings at EngageTech, Mills Auto Group, Southern National Roofing and others. SDR and BDR jobs in North Carolina. Updated every day."
+description: "26 openings at EngageTech, Mills Auto Group, Southern National Roofing and others. SDR and BDR jobs in North Carolina. Updated every day."
 ---
 
 # SDR and BDR jobs in North Carolina
 
-**27 open at 23 companies, newest first. Updated Dec 30, 2026.**
+**26 open at 22 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/north-carolina?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -19,7 +19,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Infoblox | [Entry-Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-10e7fbcf3bd8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $62,300/yr | Dec 16 |
 | Sandvik | [Inside Sales & Business Development Representative](https://salesjobs.now/jobs/inside-sales-business-development-representative-24df854db2ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | North Carolina and 1 more place |  | Dec 8 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |
-| CompHealth (CHG Healthcare) | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-02390c11983d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $100,000–$192,000/yr | Nov 26 |
 | Mills Auto Group | [Internet Sales/BDC Rep \*5 day workweek NO SUNDAYS!\*](https://salesjobs.now/jobs/internet-sales-bdc-rep-5-day-workweek-no-sundays-8fabb15751e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Gastonia, NC |  | Nov 17 |
 | Mills Auto Group | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-18d4a91f8242?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Smithfield, NC |  | Nov 17 |
 | Camping World | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f6dbc071ede0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Garner, NC | $35,000–$55,000/yr | Nov 17 |

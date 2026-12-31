@@ -5,7 +5,7 @@ description: "40 openings. The posting welcomes first-time sellers or counts oth
 
 # First sales jobs
 
-**40 open jobs. Updated Dec 30, 2026.**
+**40 open jobs. Updated Dec 31, 2026.**
 
 The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts.
 

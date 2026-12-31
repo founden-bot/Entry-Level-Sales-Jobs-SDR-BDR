@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Massachusetts"
-description: "34 openings at ZoomInfo, CentiMark, Datadog and others. SDR and BDR jobs in Massachusetts. Updated every day."
+description: "33 openings at ZoomInfo, CentiMark, Datadog and others. SDR and BDR jobs in Massachusetts. Updated every day."
 ---
 
 # SDR and BDR jobs in Massachusetts
 
-**34 open at 30 companies, newest first. Updated Dec 30, 2026.**
+**33 open at 29 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/massachusetts?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -33,7 +33,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | BeyondTrust | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-587ab7d42607?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Nov 7 |
 | Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-3d177c96372e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr OTE | Oct 31 |
-| Delinea | [Commercial Sales Development Representative](https://salesjobs.now/jobs/commercial-sales-development-representative-ee75effd04a7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $70,000–$86,000/yr OTE | Oct 31 |
 | Guidepoint | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-fdd0b44e43bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $65,000/yr | Oct 22 |
 | Victory Lap | [Business Development Representative- OSR](https://salesjobs.now/jobs/business-development-representative-osr-a3d3e4780f85?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Oct 15 |
 | n8n | [Sales Development Representative US](https://salesjobs.now/jobs/sales-development-representative-us-4b8680f1e97d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massachusetts | $50,000–$60,000/yr OTE | Sep 23 |

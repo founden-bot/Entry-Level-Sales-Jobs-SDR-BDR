@@ -5,7 +5,7 @@ description: "429 open tech sales jobs, at AlwaysHired, Block, Verkada and other
 
 # Tech sales jobs, page 2
 
-**429 open at 305 companies, newest first. Updated Dec 30, 2026.**
+**429 open at 305 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -15,12 +15,13 @@ Jobs 201 to 400 of 429 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Solera | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2e8063237694?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Westlake, TX |  | Oct 31 |
+| RELX LexisNexis | [Retention Sales Development Representative](https://salesjobs.now/jobs/retention-sales-development-representative-ba0d81d97a82?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dayton, OH | $35,100–$58,400/yr | Oct 31 |
 | MaintainX | [Business Development Representative (Outbound)](https://salesjobs.now/jobs/business-development-representative-outbound-3e5e37f0cc8c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $61,250–$67,550/yr | Oct 31 |
 | Horizon3.ai | [Sales Development Representative, Chicago](https://salesjobs.now/jobs/sales-development-representative-chicago-4549c3cfbf79?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $80,000–$85,000/yr OTE | Oct 31 |
 | Global Payments | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6f7b326c2be9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Cincinnati, OH |  | Oct 31 |
 | F5 | [Business Development Representative I (Flex Role)](https://salesjobs.now/jobs/business-development-representative-i-flex-role-b0fc41980a02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Oct 31 |
 | EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-3d177c96372e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr OTE | Oct 31 |
-| Delinea | [Commercial Sales Development Representative](https://salesjobs.now/jobs/commercial-sales-development-representative-ee75effd04a7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $70,000–$86,000/yr OTE | Oct 31 |
 | Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr | Oct 30 |
 | Vercel | [Technical Business Development Representative](https://salesjobs.now/jobs/technical-business-development-representative-468d610e601a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA and 2 more places | $90,000–$97,000/yr OTE | Oct 30 |
 | OpenGov | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-da85e25a7408?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | San Francisco, CA | $65,000–$75,000/yr | Oct 30 |
@@ -69,7 +70,6 @@ Jobs 201 to 400 of 429 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.
 | DOSS | [SDR, Mid-Market](https://salesjobs.now/jobs/sdr-mid-market-3bdc2d66c78c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $70,000/yr | Oct 8 |
 | Searchable | [Sales Development Representative (SDR) - Mid Market](https://salesjobs.now/jobs/sales-development-representative-sdr-mid-market-c070668238a4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Salt Lake City, UT | $70,000/yr | Oct 7 |
 | Gigamon | [Business Development Representative - Dallas, TX - Hybrid](https://salesjobs.now/jobs/business-development-representative-dallas-tx-hybrid-2b2d6dd21b35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $80,000–$100,000/yr | Oct 6 |
-| Bazaarvoice | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-53edcaefda63?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000–$80,000/yr | Oct 6 |
 | Glean | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2674b7791cb0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $70,000–$90,000/yr OTE | Oct 5 |
 | Farther | [Advisor Business Development Representative](https://salesjobs.now/jobs/advisor-business-development-representative-afb223d635b5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $50,000–$75,000/yr | Oct 5 |
 | OneStream | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-4906721f4ec5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Alpharetta, GA | $55,000/yr | Oct 1 |

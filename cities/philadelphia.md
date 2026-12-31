@@ -5,7 +5,7 @@ description: "12 open US sales development jobs in and around Philadelphia, at C
 
 # SDR and BDR jobs in Philadelphia
 
-**12 open at 10 companies, newest first. Updated Dec 30, 2026.**
+**12 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Philadelphia on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/philadelphia?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

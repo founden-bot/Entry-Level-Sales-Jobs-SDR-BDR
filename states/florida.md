@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Florida"
-description: "27 openings at A-LIGN, ADT, Arrive Logistics and others. SDR and BDR jobs in Florida. Updated every day."
+description: "26 openings at A-LIGN, ADT, Arrive Logistics and others. SDR and BDR jobs in Florida. Updated every day."
 ---
 
 # SDR and BDR jobs in Florida
 
-**27 open at 27 companies, newest first. Updated Dec 30, 2026.**
+**26 open at 26 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/florida?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -31,7 +31,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | ADT | [CMS Northeast Business Development Sales Representative](https://salesjobs.now/jobs/cms-northeast-business-development-sales-representative-0386e2f0a5af?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Longwood, FL | $75,000–$125,000/yr | Nov 10 |
 | BlueGrace Logistics | [Business Development Representative (BDR) - January 2027 - Riverview, FL](https://salesjobs.now/jobs/business-development-representative-bdr-january-2027-riverview-fl-a5627ffe3227?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Riverview, FL | $50,000/yr | Nov 9 |
 | Edenred | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-70cb0148d155?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Florida |  | Nov 7 |
-| Lou Bachrodt Automotive Group | [Automotive BDC Representative - Sales Department](https://salesjobs.now/jobs/automotive-bdc-representative-sales-department-2a828b92649d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Coconut Creek, FL | $750.00/wk | Nov 2 |
 | EngageTech | [Vultr - Sales Development Representative](https://salesjobs.now/jobs/vultr-sales-development-representative-e3175f8f755f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | West Palm Beach, FL | $55,000–$65,000/yr | Oct 28 |
 | Pace Analytical | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-3e47a1a5c333?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Ormond Beach, FL | $18/hr | Sep 3 |
 | Mayo Clinic | [Associate - Business Development](https://salesjobs.now/jobs/associate-business-development-87846d0e617f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Jacksonville, FL | $88,350–$123,700/yr | Aug 20 |

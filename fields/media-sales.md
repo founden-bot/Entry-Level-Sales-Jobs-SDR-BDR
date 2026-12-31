@@ -1,11 +1,11 @@
 ---
 title: "Media sales jobs"
-description: "16 open media sales jobs, at Sinclair, Life Science Connect, Bisnow and others. Updated every day."
+description: "15 open media sales jobs, at Sinclair, Life Science Connect, Bisnow and others. Updated every day."
 ---
 
 # Media sales jobs
 
-**16 open at 11 companies, newest first. Updated Dec 30, 2026.**
+**15 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -13,7 +13,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| PubMatic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c2598dc28266?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Gurugram, IN |  | Dec 29 |
 | Bisnow | [Entry Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-24b2bed03137?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Los Angeles, CA and 1 more place | $50,000–$55,000/yr | Dec 18 |
 | iHeartMedia | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0e8a1f419a73?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Florida | $13.46–$16.83/hr | Dec 11 |
 | Pacvue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-15532c086c93?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$65,000/yr | Nov 23 |

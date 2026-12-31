@@ -5,7 +5,7 @@ description: "37 open US sales development jobs in and around Chicago, at Fever,
 
 # SDR and BDR jobs in Chicago
 
-**37 open at 34 companies, newest first. Updated Dec 30, 2026.**
+**37 open at 34 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Chicago on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/chicago?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -28,7 +28,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Generac | [Sales Development Representative (Entry Level)](https://salesjobs.now/jobs/sales-development-representative-entry-level-1f66bff5c899?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $53,000/yr | Dec 7 |
 | ECP | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-24ba54829908?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Milwaukee, WI) and 2 more places |  | Dec 7 |
 | JPMorgan Chase | [J.P. Morgan Advisors - Wealth Advisor Development Associate- Chicago, IL](https://salesjobs.now/jobs/j-p-morgan-advisors-wealth-advisor-development-associate-chicago-il-68fa0c7c4a7d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $58,500.00/yr | Dec 3 |
-| Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.44/hr | Nov 24 |
+| Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.92/hr | Nov 24 |
 | Pure Storage | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8f3905b7b16c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $34–$51/hr | Nov 23 |
 | Tacto | [Founder's Associate (Business Development)](https://salesjobs.now/jobs/founder-s-associate-business-development-b06532c079fc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $70,000–$120,000/yr | Nov 20 |
 | Horizon3.ai | [Sales Development Representative, LATAM](https://salesjobs.now/jobs/sales-development-representative-latam-cab65de7f72e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $85,000–$90,000/yr OTE | Nov 20 |

@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Texas"
-description: "79 openings at Cloudflare, Ping Identity, Restaurant365 and others. SDR and BDR jobs in Texas. Updated every day."
+description: "78 openings at Cloudflare, Ping Identity, Restaurant365 and others. SDR and BDR jobs in Texas. Updated every day."
 ---
 
 # SDR and BDR jobs in Texas
 
-**79 open at 72 companies, newest first. Updated Dec 30, 2026.**
+**78 open at 71 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/texas?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -59,7 +59,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | EBizCharge | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-1fb3bee66795?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Texas) |  | Oct 12 |
 | Gong | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-74ac061fd9f7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX | $90,000/yr OTE | Oct 9 |
 | Gigamon | [Business Development Representative - Dallas, TX - Hybrid](https://salesjobs.now/jobs/business-development-representative-dallas-tx-hybrid-2b2d6dd21b35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $80,000–$100,000/yr | Oct 6 |
-| Bazaarvoice | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-53edcaefda63?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000–$80,000/yr | Oct 6 |
 | Farther | [Advisor Business Development Representative](https://salesjobs.now/jobs/advisor-business-development-representative-afb223d635b5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $50,000–$75,000/yr | Oct 5 |
 | Cloudflare | [Business Development Representative (BDR), LATAM Portuguese Speaking](https://salesjobs.now/jobs/business-development-representative-bdr-latam-portuguese-speaking-04c1822faf27?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Sep 29 |
 | Planful | [Sales Development Representative, Austin](https://salesjobs.now/jobs/sales-development-representative-austin-d25b134c389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000/yr | Sep 17 |

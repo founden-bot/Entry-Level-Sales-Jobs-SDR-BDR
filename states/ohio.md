@@ -5,7 +5,7 @@ description: "27 openings at Hibu, Home Genius Exteriors, RELX LexisNexis and ot
 
 # SDR and BDR jobs in Ohio
 
-**27 open at 20 companies, newest first. Updated Dec 30, 2026.**
+**27 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/ohio?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -14,7 +14,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | RELX LexisNexis | [New Business Sales Development Rep](https://salesjobs.now/jobs/new-business-sales-development-rep-d792bb55f86c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Dayton, OH | $35,100–$58,400/yr | Dec 29 |
-| Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8aef9863ea8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Columbus, OH |  | Dec 8 |
+| Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8aef9863ea8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Columbus, OH | $57,000/yr | Dec 8 |
 | EMCOR Group | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-436f371a795b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Dayton, OH |  | Dec 1 |
 | Konecranes | [Sales Lead Development Representative - Springfield, OH](https://salesjobs.now/jobs/sales-lead-development-representative-springfield-oh-88fa1309cb29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Springfield, OH |  | Nov 23 |
 | Diehl Automotive | [Automotive BDC Representative / Internet Sales Representative](https://salesjobs.now/jobs/automotive-bdc-representative-internet-sales-representative-51549d799293?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massillon, OH |  | Nov 17 |

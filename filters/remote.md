@@ -1,11 +1,11 @@
 ---
 title: "Remote SDR and BDR jobs in the US"
-description: "94 openings. A remote role can still require you to live in a particular state or territory."
+description: "93 openings. A remote role can still require you to live in a particular state or territory."
 ---
 
 # Remote SDR and BDR jobs in the US
 
-**94 open jobs. Updated Dec 30, 2026.**
+**93 open jobs. Updated Dec 31, 2026.**
 
 A remote role can still require you to live in a particular state or territory.
 
@@ -41,7 +41,6 @@ A remote role can still require you to live in a particular state or territory.
 | TRM Labs | [Business Development Executive, US Defense](https://salesjobs.now/jobs/business-development-executive-us-defense-e90ceba89bb1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Washington, DC) | $190,000–$230,000/yr | Dec 4 |
 | AlwaysHired | [Founding SDR](https://salesjobs.now/jobs/founding-sdr-6020fc0e97d9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Dec 3 |
 | Wonderly | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6512dfb2c949?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $82,000/yr | Dec 2 |
-| Kings III | [Sales Development Representative - Gov/ED](https://salesjobs.now/jobs/sales-development-representative-gov-ed-5a25d0a266f1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $24/hr | Dec 2 |
 | CLEAResult | [Remote Outbound Sales Specialist](https://salesjobs.now/jobs/remote-outbound-sales-specialist-4d751b7ed2bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Indiana) | $18/hr | Dec 1 |
 | Ambient.ai | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-0957b8741bf4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (San Francisco Bay Area, CA) | $45,000–$50,000/yr | Nov 24 |
 | Vynca | [Strategic Sales Associate](https://salesjobs.now/jobs/strategic-sales-associate-1513e02d4a5b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $70,000–$80,000/yr | Nov 23 |

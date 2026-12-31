@@ -5,7 +5,7 @@ description: "8 open healthcare sales jobs, at Snap-on, Clinigen, EliseAI and ot
 
 # Healthcare sales jobs
 
-**8 open at 4 companies, newest first. Updated Dec 30, 2026.**
+**8 open at 4 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

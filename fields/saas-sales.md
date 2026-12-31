@@ -1,11 +1,11 @@
 ---
 title: "SaaS sales jobs"
-description: "129 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and others. Updated every day."
+description: "128 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and others. Updated every day."
 ---
 
 # SaaS sales jobs
 
-**129 open at 83 companies, newest first. Updated Dec 30, 2026.**
+**128 open at 82 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -47,7 +47,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Airtable | [Junior Sales and Account Manager](https://salesjobs.now/jobs/junior-sales-and-account-manager-923872e20b02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $85,000/yr OTE | Dec 3 |
 | Vendasta | [Sales Development Representative I - Boca Raton, FL (In-Office)](https://salesjobs.now/jobs/sales-development-representative-i-boca-raton-fl-in-office-52c5e67dd506?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boca Raton, FL |  | Nov 30 |
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2241cea9c184?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Brooklyn, NY | $72,000–$82,000/yr | Nov 25 |
-| Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.44/hr | Nov 24 |
+| Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.92/hr | Nov 24 |
 | Trustpilot | [Business Development Representative, Mid-Market](https://salesjobs.now/jobs/business-development-representative-mid-market-d05bc2867c72?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $47,000–$52,000/yr | Nov 20 |
 | Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-57dfe8c7c100?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-MA-Boston, MA |  | Nov 20 |
 | AlwaysHired | [SDR](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $70,000/yr | Nov 19 |
@@ -87,7 +87,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Impartner | [Business Development Representative (US-Based)](https://salesjobs.now/jobs/business-development-representative-us-based-353744475d02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Oct 9 |
 | Gong | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-74ac061fd9f7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX | $90,000/yr OTE | Oct 9 |
 | Searchable | [Sales Development Representative (SDR) - Mid Market](https://salesjobs.now/jobs/sales-development-representative-sdr-mid-market-c070668238a4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Salt Lake City, UT | $70,000/yr | Oct 7 |
-| Bazaarvoice | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-53edcaefda63?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $50,000–$80,000/yr | Oct 6 |
 | OneStream | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-4906721f4ec5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Alpharetta, GA | $55,000/yr | Oct 1 |
 | FullStory | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-374e5f16f59c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Atlanta, GA | $50,000–$55,000/yr | Oct 1 |
 | Unify | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d9cd906860ee?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $110,000–$120,000/yr OTE | Sep 29 |

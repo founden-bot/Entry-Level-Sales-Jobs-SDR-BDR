@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Atlanta"
-description: "16 open US sales development jobs in and around Atlanta, at Crunchtime, SAP, Finastra and others. Updated every day."
+description: "17 open US sales development jobs in and around Atlanta, at Crunchtime, SAP, Finastra and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Atlanta
 
-**16 open at 13 companies, newest first. Updated Dec 30, 2026.**
+**17 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Atlanta on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/atlanta?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Rev.io | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dfe8757ca88f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Atlanta, GA | $40,000/yr | Dec 30 |
 | UserTesting | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3e1fbeb11a62?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Atlanta, GA |  | Dec 21 |
 | Umdasch Group | [Associate Account Manager, Sales Development](https://salesjobs.now/jobs/associate-account-manager-sales-development-24470e524649?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lawrenceville, GA |  | Dec 18 |
 | Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Atlanta, GA | $45,000–$55,000/yr | Dec 18 |

@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in New York"
-description: "116 openings at Ramp, PJ Fitzpatrick, Rilla and others. SDR and BDR jobs in New York. Updated every day."
+description: "117 openings at Ramp, PJ Fitzpatrick, Rilla and others. SDR and BDR jobs in New York. Updated every day."
 ---
 
 # SDR and BDR jobs in New York
 
-**116 open at 98 companies, newest first. Updated Dec 30, 2026.**
+**117 open at 99 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/new-york-state?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Checkout.com | [BDR Talent Program (New York)](https://salesjobs.now/jobs/bdr-talent-program-new-york-64858840da3c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $64,000–$96,000/yr | Dec 30 |
 | Staffbase | [Corporate Sales Development Representative](https://salesjobs.now/jobs/corporate-sales-development-representative-108e20a61a4d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $55,000/yr | Dec 23 |
 | Lio (formerly askLio) | [Growth Strategist](https://salesjobs.now/jobs/growth-strategist-2d50387515bb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $100,000–$120,000/yr | Dec 23 |
 | Intent HQ | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e25db5e1a54e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $80,000–$100,000/yr | Dec 23 |

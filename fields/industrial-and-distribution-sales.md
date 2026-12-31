@@ -5,7 +5,7 @@ description: "108 open industrial and distribution sales jobs, at Arrive Logisti
 
 # Industrial and distribution sales jobs
 
-**108 open at 62 companies, newest first. Updated Dec 30, 2026.**
+**108 open at 62 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -32,7 +32,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Armstrong World Industries | [Territory Sales Development Position Job](https://salesjobs.now/jobs/territory-sales-development-position-job-fbfc2a699ed6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Lancaster, PA | $55,000–$60,000/yr | Dec 9 |
 | Sandvik | [Inside Sales & Business Development Representative](https://salesjobs.now/jobs/inside-sales-business-development-representative-24df854db2ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | North Carolina and 1 more place |  | Dec 8 |
 | Curtiss-Wright | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-445724cdd954?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Brea, CA | $120,000–$140,000/yr | Dec 8 |
-| Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8aef9863ea8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Columbus, OH |  | Dec 8 |
+| Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8aef9863ea8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Columbus, OH | $57,000/yr | Dec 8 |
 | Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-927e1e1ee320?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Phoenix, AZ |  | Dec 8 |
 | Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b233415f0d14?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Tampa, FL |  | Dec 8 |
 | Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5fdeee8d16e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $57,000/yr | Dec 8 |
