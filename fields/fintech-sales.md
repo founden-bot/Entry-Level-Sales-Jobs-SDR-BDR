@@ -1,11 +1,11 @@
 ---
 title: "Fintech sales jobs"
-description: "67 open fintech sales jobs, at Block, Ramp, Farther and others. Updated every day."
+description: "66 open fintech sales jobs, at Block, Ramp, Farther and others. Updated every day."
 ---
 
 # Fintech sales jobs
 
-**67 open at 47 companies, newest first. Updated Dec 31, 2026.**
+**66 open at 46 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -34,7 +34,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | PistonPay | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-7df9071b5494?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lehi, UT | $55,000–$60,000/yr OTE | Nov 12 |
 | Clearwater Analytics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-970c6eed3292?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boise, ID |  | Nov 12 |
 | Tax Relief Advocates | [Inside Sales Representative](https://salesjobs.now/jobs/inside-sales-representative-3d8a8533bb83?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $21–$46/hr | Nov 10 |
-| Fisher Investments | [Part-Time Sales Associate](https://salesjobs.now/jobs/part-time-sales-associate-893a5999ca0f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Camas, WA | $20/hr | Nov 10 |
 | Mutual of Omaha Mortgage | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-4788e1b6a08c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chandler, AZ | $65,000–$72,000/yr | Nov 9 |
 | Finastra | [Entry Level-Sales Development Representative](https://salesjobs.now/jobs/entry-level-sales-development-representative-e212437197a5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Atlanta, GA |  | Nov 9 |
 | LPL Financial | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-93af61ef6915?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX |  | Nov 8 |

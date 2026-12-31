@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Dallas-Fort Worth"
-description: "24 open US sales development jobs in and around Dallas-Fort Worth, at AlwaysHired, Anywhere Real Estate, Avetta and others. Updated every day."
+description: "23 open US sales development jobs in and around Dallas-Fort Worth, at AlwaysHired, Anywhere Real Estate, Avetta and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Dallas-Fort Worth
 
-**24 open at 24 companies, newest first. Updated Dec 31, 2026.**
+**23 open at 23 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Dallas-Fort Worth on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/dallas?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -20,7 +20,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Sophos | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d441ff48c466?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $71,000–$119,000/yr | Dec 3 |
 | POOLCORP | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-6bc64607d3e6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Dec 3 |
 | Five9 | [Business Development Representative (DFW)](https://salesjobs.now/jobs/business-development-representative-dfw-9a5cea432ce1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Irving, TX | $60,500–$70,500/yr | Dec 3 |
-| Genuine Parts Company | [Sales Development Rep](https://salesjobs.now/jobs/sales-development-rep-6666cb5e283e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 27 |
 | Publishing Concepts (PCI) | [Business Development Representative -Outside Sales](https://salesjobs.now/jobs/business-development-representative-outside-sales-66797f338807?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 26 |
 | Sunbelt Rentals | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Grapevine, TX | $44,472–$61,149/yr | Nov 19 |
 | Echo Global Logistics | [Sales Development Representative - Dallas](https://salesjobs.now/jobs/sales-development-representative-dallas-040ab4bec3ef?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $50,000/yr | Nov 17 |

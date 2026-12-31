@@ -1,11 +1,11 @@
 ---
 title: "First sales jobs"
-description: "40 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
+description: "41 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
 ---
 
 # First sales jobs
 
-**40 open jobs. Updated Dec 31, 2026.**
+**41 open jobs. Updated Dec 31, 2026.**
 
 The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts.
 
@@ -18,7 +18,6 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | Overjet | [Sales Development Representative (West Palm Beach, FL based)](https://salesjobs.now/jobs/sales-development-representative-west-palm-beach-fl-based-62342737406b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | West Palm Beach, FL | $60,000–$65,000/yr | Dec 28 |
 | Motorola Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-5db3a6497923?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Chicago, IL | $48,000–$52,000/yr | Dec 28 |
 | Coram | [Sales Developement Representative (Entry-Level Tech Sales)](https://salesjobs.now/jobs/sales-developement-representative-entry-level-tech-sales-878d7e6056cf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Scottsdale, AZ |  | Dec 28 |
-| Thomson Reuters | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2fb91ee5cb35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Eagan, MN | $66,500–$123,500/yr OTE | Dec 24 |
 | City Wide Facility Solutions | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-2a76ea771f8d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Kent, WA | $50,000–$55,000/yr | Dec 24 |
 | Slide | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b356bfc79526?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Orange, CA | $40,000–$50,000/yr | Dec 23 |
 | NEXT Door & Window | [Outbound Call Center Representative/Inside Sales](https://salesjobs.now/jobs/outbound-call-center-representative-inside-sales-bf97dbb8d923?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Burr Ridge, IL | $21–$25/hr | Dec 22 |
@@ -42,7 +41,9 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | Bisnow | [Entry Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-24b2bed03137?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Los Angeles, CA and 1 more place | $50,000–$55,000/yr | Dec 18 |
 | AirSculpt | [Appointment Coordinator - Houston](https://salesjobs.now/jobs/appointment-coordinator-houston-07b4fd681baf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Houston, TX | $21–$22/hr | Dec 18 |
 | depthfirst | [Outbound Sales Development Representative](https://salesjobs.now/jobs/outbound-sales-development-representative-6cf1943adfd5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | San Francisco, CA |  | Dec 17 |
+| Omatic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f3ecba3e6b55?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | North Charleston, SC |  | Dec 16 |
 | Experian | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ac3f3db82d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Costa Mesa, CA |  | Dec 16 |
+| EverCommerce | [EverHealth - Sales Development Representative (Hybrid, Denver CO or Woburn MA)](https://salesjobs.now/jobs/everhealth-sales-development-representative-hybrid-denver-co-or-woburn-ma-d2f59701dc35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Massachusetts | $65,000–$75,000/yr | Dec 16 |
 | Breakthru Beverage Group | [Sales Development Associate - Charlottesville](https://salesjobs.now/jobs/sales-development-associate-charlottesville-2a41adf245df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Charlottesville, VA | $21.64/hr | Dec 16 |
 | Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Sunbelt Rentals | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Grapevine, TX | $44,472–$61,149/yr | Nov 19 |

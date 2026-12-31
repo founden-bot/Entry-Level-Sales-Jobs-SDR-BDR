@@ -1,11 +1,11 @@
 ---
 title: "Logistics sales jobs"
-description: "29 open logistics sales jobs, at Arrive Logistics, FitzMark, Echo Global Logistics and others. Updated every day."
+description: "26 open logistics sales jobs, at Arrive Logistics, FitzMark, Echo Global Logistics and others. Updated every day."
 ---
 
 # Logistics sales jobs
 
-**29 open at 16 companies, newest first. Updated Dec 31, 2026.**
+**26 open at 14 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -24,12 +24,9 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Echo Global Logistics | [Sales Development Representative - Detroit](https://salesjobs.now/jobs/sales-development-representative-detroit-3406cd60e87f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Troy, MI | $50,000/yr | Dec 7 |
 | C.H. Robinson | [Sales Development Representative - RMS](https://salesjobs.now/jobs/sales-development-representative-rms-9df8d2fa590f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $18.23–$38.40/hr | Nov 18 |
 | Echo Global Logistics | [Sales Development Representative - Dallas](https://salesjobs.now/jobs/sales-development-representative-dallas-040ab4bec3ef?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $50,000/yr | Nov 17 |
-| BlueGrace Logistics | [Business Development Representative (BDR) - January 2027 - Riverview, FL](https://salesjobs.now/jobs/business-development-representative-bdr-january-2027-riverview-fl-a5627ffe3227?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Riverview, FL | $50,000/yr | Nov 9 |
-| BlueGrace Logistics | [Business Development Representative (BDR) - January 2027 - Phoenix, AZ](https://salesjobs.now/jobs/business-development-representative-bdr-january-2027-phoenix-az-dd098659424a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Phoenix, AZ | $50,000/yr | Nov 9 |
 | Circle Logistics | [Business Development Representative- Auto Hauling](https://salesjobs.now/jobs/business-development-representative-auto-hauling-9232e2aac099?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote |  | Nov 5 |
 | Echo Global Logistics | [Sales Development Representative - Nashville](https://salesjobs.now/jobs/sales-development-representative-nashville-2778b13d5883?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN | $50,000/yr | Oct 20 |
 | Expeditors | [Business Development Executive](https://salesjobs.now/jobs/business-development-executive-2f8615e660a6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Columbus, OH |  | Oct 19 |
-| Tenstreet | [Sales Fellowship](https://salesjobs.now/jobs/sales-fellowship-cd56fd7f2448?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Tulsa, OK |  | Aug 19 |
 | Integrity Express Logistics (IEL) | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-e2c83768c24b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Tampa, FL |  | Aug 18 |
 | Circle Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3f8566d41edc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Aug 17 |
 | Suddath | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-2e34e515afdc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Coppell, TX |  | Aug 14 |

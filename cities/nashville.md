@@ -1,6 +1,6 @@
 ---
 title: "SDR and BDR jobs in Nashville"
-description: "8 open US sales development jobs in and around Nashville, at Apex Restoration DKI, Billtrust, BrightSpring Health Services and others. Updated every day."
+description: "8 open US sales development jobs in and around Nashville, at Apex Restoration DKI, Billtrust, Echo Global Logistics and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Nashville
@@ -13,9 +13,9 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ca0cb794294b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $60,000–$72,000/yr | Dec 30 |
 | Generac | [Sales Development Representative (Entry Level)](https://salesjobs.now/jobs/sales-development-representative-entry-level-c03e47acfc1f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $53,000/yr | Dec 7 |
 | Victory Lap | [Business Development Representative- OSR](https://salesjobs.now/jobs/business-development-representative-osr-49de69351b8b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN |  | Nov 9 |
-| BrightSpring Health Services | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-25012ab5cfbb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN |  | Nov 9 |
 | Apex Restoration DKI | [Plumber Sales Representative](https://salesjobs.now/jobs/plumber-sales-representative-4e22fd4aebae?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Franklin, TN | $40,000.00/yr base plus commission | Nov 8 |
 | Echo Global Logistics | [Sales Development Representative - Nashville](https://salesjobs.now/jobs/sales-development-representative-nashville-2778b13d5883?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN | $50,000/yr | Oct 20 |
 | Glean | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2674b7791cb0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $70,000–$90,000/yr OTE | Oct 5 |

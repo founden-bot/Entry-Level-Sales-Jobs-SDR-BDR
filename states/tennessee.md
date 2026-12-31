@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Tennessee"
-description: "12 openings at Apex Restoration DKI, Acadia Healthcare, Billtrust and others. SDR and BDR jobs in Tennessee. Updated every day."
+description: "12 openings at Apex Restoration DKI, TrueBlue, Billtrust and others. SDR and BDR jobs in Tennessee. Updated every day."
 ---
 
 # SDR and BDR jobs in Tennessee
 
-**12 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**12 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/tennessee?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,10 +13,10 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ca0cb794294b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $60,000–$72,000/yr | Dec 30 |
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-f40c2bb8c44a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Memphis, TN | $60,000–$72,000/yr | Dec 30 |
 | Generac | [Sales Development Representative (Entry Level)](https://salesjobs.now/jobs/sales-development-representative-entry-level-c03e47acfc1f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $53,000/yr | Dec 7 |
-| Acadia Healthcare | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c1f6228da855?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Knoxville, TN |  | Nov 10 |
 | Victory Lap | [Business Development Representative- OSR](https://salesjobs.now/jobs/business-development-representative-osr-49de69351b8b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN |  | Nov 9 |
-| BrightSpring Health Services | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-25012ab5cfbb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN |  | Nov 9 |
 | Apex Restoration DKI | [Plumber Sales Representative](https://salesjobs.now/jobs/plumber-sales-representative-4e22fd4aebae?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Franklin, TN | $40,000.00/yr base plus commission | Nov 8 |
 | Sinclair | [Sales and Marketing Specialist - Business Development](https://salesjobs.now/jobs/sales-and-marketing-specialist-business-development-583d679ec34e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chattanooga, TN |  | Nov 4 |
 | Echo Global Logistics | [Sales Development Representative - Nashville](https://salesjobs.now/jobs/sales-development-representative-nashville-2778b13d5883?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN | $50,000/yr | Oct 20 |

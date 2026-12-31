@@ -1,43 +1,20 @@
 ---
 title: "US jobs with no degree listed, page 3"
-description: "475 openings. The qualifications we read list no degree. The employer may still ask about education."
+description: "453 openings. The qualifications we read list no degree. The employer may still ask about education."
 ---
 
 # US jobs with no degree listed, page 3
 
-**475 open jobs. Updated Dec 31, 2026.**
+**453 open jobs. Updated Dec 31, 2026.**
 
 The qualifications we read list no degree. The employer may still ask about education.
 
 [All US sales development jobs](../README.md)
 
-Jobs 401 to 475 of 475 · [Previous](no-degree-page-2.md)
+Jobs 401 to 453 of 453 · [Previous](no-degree-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Planhat | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-0aebfa8f4b1e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Atlanta, GA |  | Jun 4 |
-| Planhat | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c8a09b6aec21?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Indianapolis, IN |  | Jun 4 |
-| Marble Health | [Business Development Representative (BDR)](https://salesjobs.now/jobs/business-development-representative-bdr-1b418e744d4e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $75,000–$105,000/yr OTE | May 30 |
-| Overflow | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-f6d8056bce09?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | May 27 |
-| Honey Homes | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-554a32d40d60?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Oakland, CA | $80,000/yr OTE | May 15 |
-| Sonar | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6c71f3a554f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | May 8 |
-| Verse Medical | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-49199e43107c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $55,000/yr | Apr 29 |
-| Engine | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c9b175f21ff8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Tempe, AZ | $90,000/yr | Apr 6 |
-| Notion | [Business Development Representative, New York](https://salesjobs.now/jobs/business-development-representative-new-york-40d9aae9dce6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $33.65–$38.70/hr | Apr 2 |
-| Junction | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-10999b735cc9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $70,000–$80,000/yr | Apr 2 |
-| Notion | [Business Development Representative, San Francisco](https://salesjobs.now/jobs/business-development-representative-san-francisco-3f0b0509bc31?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $33.65–$38.70/hr | Apr 1 |
-| Metaview | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-921c4fe6f53d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $100,000–$120,000/yr OTE | Apr 1 |
-| Apex Restoration DKI | [Restoration Plumber Sales Representative](https://salesjobs.now/jobs/restoration-plumber-sales-representative-9ce80d2d00a2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Rossville, GA | $100,000–$200,000/yr | Mar 30 |
-| Air | [Associate Account Executive](https://salesjobs.now/jobs/associate-account-executive-69f658389831?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $85,000–$105,000/yr OTE | Mar 24 |
-| Levitate | [Sales Development Representative – Tampa Office (fast track to AE)](https://salesjobs.now/jobs/sales-development-representative-tampa-office-fast-track-to-ae-60227a06e35a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Tampa, FL |  | Mar 20 |
-| Apex Restoration DKI | [Restoration Plumber Sales Representative](https://salesjobs.now/jobs/restoration-plumber-sales-representative-13e0f37e96dd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Knoxville, TN | Salary $40,000.00/yr plus commission, potential to earn a competitive annual income of $100k to $250k/yr | Mar 19 |
-| Netic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-1383731e5705?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $100,000–$140,000/yr | Mar 9 |
-| Ajax | [Founding Sales Development Representative](https://salesjobs.now/jobs/founding-sales-development-representative-352676225674?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $110,000–$130,000/yr OTE | Feb 26, 2026 |
-| Vestwell | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-71865d03d509?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY and 2 more places | $72,000/yr OTE | Feb 10, 2026 |
-| Energy CX | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-04a1a1a39906?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $85,000–$95,000/yr | Feb 5, 2026 |
-| Reducto | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5076530ba6fe?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $90,000–$140,000/yr | Feb 4, 2026 |
-| Engine | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6ee3a3d9a692?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $90,000/yr | Feb 3, 2026 |
-| Adyen | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-945e87725b92?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $95,000–$110,000/yr | Feb 2, 2026 |
 | Recorded Future | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3f6ef0f79573?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $47,000–$66,000/yr | Jan 30, 2026 |
 | Adyen | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-9aea1a7b397d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $95,000–$110,000/yr | Jan 28, 2026 |
 | Profound | [GTM Engineer, Pre-Sales](https://salesjobs.now/jobs/gtm-engineer-pre-sales-f199f7781608?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $130,000–$200,000/yr | Jan 15, 2026 |
@@ -48,6 +25,7 @@ Jobs 401 to 475 of 475 · [Previous](no-degree-page-2.md)
 | Apex Restoration DKI | [Restoration Plumber Sales Rep](https://salesjobs.now/jobs/restoration-plumber-sales-rep-d82712040da0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Ontario, OH | $40,000/yr plus commission | Oct 6, 2025 |
 | Padlet | [Business Development Representative (BDR)](https://salesjobs.now/jobs/business-development-representative-bdr-8c30ea07ef5c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $85,000–$120,000/yr | Sep 30, 2025 |
 | Profound | [GTM Associate](https://salesjobs.now/jobs/gtm-associate-4cfa680ad115?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $80,000/yr | Sep 17, 2025 |
+| Datadog | [Sales Development Representative - Denver](https://salesjobs.now/jobs/sales-development-representative-denver-8d28def8362f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $50,000/yr | Aug 6, 2025 |
 | TCP Software | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-077f1e5e1725?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Angelo, TX |  | Aug 1, 2025 |
 | Axonius | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6aeabfda2a97?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $72,000–$81,400/yr | Jul 21, 2025 |
 | Restaurant365 | [Sales Development Representative 1](https://salesjobs.now/jobs/sales-development-representative-1-7d9e2bc623e5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $24.24–$33.93/hr | Jul 16, 2025 |
@@ -91,4 +69,4 @@ Jobs 401 to 475 of 475 · [Previous](no-degree-page-2.md)
 | Amplemarket | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2c228c7a9c10?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Europe/US) |  | Aug 24, 2022 |
 | Promenade | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0425bd5d7355?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Santa Monica, CA | $70,000–$80,000/yr | Nov 30, 2018 |
 
-Jobs 401 to 475 of 475 · [Previous](no-degree-page-2.md)
+Jobs 401 to 453 of 453 · [Previous](no-degree-page-2.md)

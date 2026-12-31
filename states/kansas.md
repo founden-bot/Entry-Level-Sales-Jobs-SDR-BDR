@@ -13,5 +13,5 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| McCarthy Auto Group | [Automotive Call Center Representative (BDC) - McCarthy Hyundai- Topeka](https://salesjobs.now/jobs/automotive-call-center-representative-bdc-mccarthy-hyundai-topeka-fa1efd4b30a7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Topeka, KS |  | Sep 11 |
+| McCarthy Auto Group | [Automotive Call Center Representative (BDC) - McCarthy Hyundai- Topeka](https://salesjobs.now/jobs/automotive-call-center-representative-bdc-mccarthy-hyundai-topeka-fa1efd4b30a7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Topeka, KS |  | Nov 13 |
 | McCarthy Auto Group | [Automotive Call Center Representative (BDC) - McCarthy Hyundai- Lawrence](https://salesjobs.now/jobs/automotive-call-center-representative-bdc-mccarthy-hyundai-lawrence-35e1a3c60ccb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lawrence, KS |  | Sep 11 |

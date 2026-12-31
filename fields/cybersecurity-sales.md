@@ -1,11 +1,11 @@
 ---
 title: "Cybersecurity sales jobs"
-description: "57 open cybersecurity sales jobs, at Verkada, Coram, Ambient.ai and others. Updated every day."
+description: "58 open cybersecurity sales jobs, at Verkada, Coram, Ambient.ai and others. Updated every day."
 ---
 
 # Cybersecurity sales jobs
 
-**57 open at 42 companies, newest first. Updated Dec 31, 2026.**
+**58 open at 43 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -21,7 +21,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | depthfirst | [Outbound Sales Development Representative](https://salesjobs.now/jobs/outbound-sales-development-representative-6cf1943adfd5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | San Francisco, CA |  | Dec 17 |
 | Proofpoint | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-a04d7a8489ae?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Pittsburgh, PA |  | Dec 17 |
 | Iru | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b21a9c6b43f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Miami, FL |  | Dec 11 |
-| Secureframe | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-98ef194babce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $80,000/yr OTE | Dec 10 |
+| Secureframe | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-98ef194babce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $60,000/yr | Dec 10 |
 | AvePoint | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-4f9d2804d2dc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $67,500–$82,500/yr OTE | Dec 10 |
 | AvePoint | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f9f81c30929d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $67,500–$82,500/yr OTE | Dec 10 |
 | Chainguard | [Enterprise Business Development Representative, West](https://salesjobs.now/jobs/enterprise-business-development-representative-west-45e7c3bcb7b5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Washington) | $100,000/yr OTE | Dec 8 |
@@ -59,6 +59,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Palo Alto Networks | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-8c8507415ca8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | California | $76,000.00–$104,500.00/yr | Sep 9 |
 | Opal Security | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-f6da0b311eb5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA |  | Sep 1 |
 | Recorded Future | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3f6ef0f79573?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $47,000–$66,000/yr | Jan 30, 2026 |
+| Saviynt | [Sales Development Representative - West Coast (Remote)](https://salesjobs.now/jobs/sales-development-representative-west-coast-remote-c54acf66656b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $65,000–$70,000/yr | Dec 15, 2025 |
 | Okta | [Sales Development Representative, Latin America](https://salesjobs.now/jobs/sales-development-representative-latin-america-35e06a476d30?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $82,011.43/yr OTE | Oct 22, 2025 |
 | Axonius | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6aeabfda2a97?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $72,000–$81,400/yr | Jul 21, 2025 |
 | Verkada | [VU Athlete](https://salesjobs.now/jobs/vu-athlete-ac62f3309e74?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Mateo, CA | $50,000–$60,000/yr | Jul 7, 2025 |

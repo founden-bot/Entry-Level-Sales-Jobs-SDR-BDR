@@ -1,11 +1,11 @@
 ---
 title: "Industrial and distribution sales jobs"
-description: "108 open industrial and distribution sales jobs, at Arrive Logistics, CentiMark, FitzMark and others. Updated every day."
+description: "97 open industrial and distribution sales jobs, at Arrive Logistics, CentiMark, FitzMark and others. Updated every day."
 ---
 
 # Industrial and distribution sales jobs
 
-**108 open at 62 companies, newest first. Updated Dec 31, 2026.**
+**97 open at 58 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -42,10 +42,8 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Generac | [Sales Development Representative (Entry Level)](https://salesjobs.now/jobs/sales-development-representative-entry-level-c03e47acfc1f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $53,000/yr | Dec 7 |
 | Echo Global Logistics | [Sales Development Representative - Detroit](https://salesjobs.now/jobs/sales-development-representative-detroit-3406cd60e87f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Troy, MI | $50,000/yr | Dec 7 |
 | POOLCORP | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-6bc64607d3e6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Dec 3 |
-| EMCOR Group | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-436f371a795b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Dayton, OH |  | Dec 1 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-102440fc66ff?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Union, SC | $770–$1,350/wk | Nov 30 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |
-| Genuine Parts Company | [Sales Development Rep](https://salesjobs.now/jobs/sales-development-rep-6666cb5e283e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 27 |
 | Konecranes | [Sales Lead Development Representative - Springfield, OH](https://salesjobs.now/jobs/sales-lead-development-representative-springfield-oh-88fa1309cb29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Springfield, OH |  | Nov 23 |
 | Evolution Motion Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Noblesville, IN |  | Nov 23 |
 | Sunbelt Rentals | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Grapevine, TX | $44,472–$61,149/yr | Nov 19 |
@@ -64,15 +62,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Dynamic EcoHome | [Inside Sales Representative – Energy Solutions (Paid Training / Uncapped Commission)](https://salesjobs.now/jobs/inside-sales-representative-energy-solutions-paid-training-uncapped-commission-69934abc9920?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richardson, TX | $500/wk | Nov 12 |
 | DNOW | [Inside Sales Representative](https://salesjobs.now/jobs/inside-sales-representative-2057579f5215?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Fairfield, IL |  | Nov 12 |
 | Avnet | [Inside Sales Representative - Defense / Aerospace](https://salesjobs.now/jobs/inside-sales-representative-defense-aerospace-2a67b86883e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Orlando, FL |  | Nov 11 |
-| Roto-Rooter | [Business Development Sales Representative](https://salesjobs.now/jobs/business-development-sales-representative-e3dc83a8ebc4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Kent, WA |  | Nov 10 |
 | AESSEAL | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-9ecea0e4de35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Minnesota) |  | Nov 10 |
-| Snap-on | [Diagnostics Sales Developer](https://salesjobs.now/jobs/diagnostics-sales-developer-2c312779a354?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Evansville, IN |  | Nov 9 |
-| Snap-on | [Diagnostics Sales Developer](https://salesjobs.now/jobs/diagnostics-sales-developer-4ab58c776917?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Virginia Beach, VA |  | Nov 9 |
-| Snap-on | [Diagnostics Sales Developer](https://salesjobs.now/jobs/diagnostics-sales-developer-564351ac4cb5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Portland, OR |  | Nov 9 |
-| Snap-on | [Diagnostics Sales Developer](https://salesjobs.now/jobs/diagnostics-sales-developer-7b04c49be37b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Cleveland, OH |  | Nov 9 |
-| Snap-on | [Diagnostics Sales Developer](https://salesjobs.now/jobs/diagnostics-sales-developer-8f87ce439f5a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO |  | Nov 9 |
-| BlueGrace Logistics | [Business Development Representative (BDR) - January 2027 - Riverview, FL](https://salesjobs.now/jobs/business-development-representative-bdr-january-2027-riverview-fl-a5627ffe3227?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Riverview, FL | $50,000/yr | Nov 9 |
-| BlueGrace Logistics | [Business Development Representative (BDR) - January 2027 - Phoenix, AZ](https://salesjobs.now/jobs/business-development-representative-bdr-january-2027-phoenix-az-dd098659424a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Phoenix, AZ | $50,000/yr | Nov 9 |
 | Circle Logistics | [Business Development Representative- Auto Hauling](https://salesjobs.now/jobs/business-development-representative-auto-hauling-9232e2aac099?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote |  | Nov 5 |
 | Avnet | [Customer Development Rep](https://salesjobs.now/jobs/customer-development-rep-bbfc6bbf2764?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richfield, OH |  | Nov 5 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-00de9a80abaa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Sumter, SC | $770–$1,350/wk | Nov 4 |
@@ -97,7 +87,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | AESSEAL | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-4cf2e5a604c5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Iowa) |  | Sep 30 |
 | Weisiger Group | [Business Development Rep](https://salesjobs.now/jobs/business-development-rep-ef724f563b49?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Braselton, GA and 1 more place |  | Sep 24 |
 | Triumvirate Environmental | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c3f9b01750ce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Phoenix, AZ |  | Sep 24 |
-| Genuine Parts Company | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0c8a68bb5ccb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Harrisburg, PA |  | Sep 11 |
 | Baker Distributing | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-9ce819010b66?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Irwindale, CA |  | Sep 3 |
 | Baker Distributing | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-0e96137b56ad?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Peoria, AZ |  | Sep 2 |
 | Jiga | [Sales Development Representative (SDR)](https://salesjobs.now/jobs/sales-development-representative-sdr-1fa81fa4bd9f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Aug 25 |

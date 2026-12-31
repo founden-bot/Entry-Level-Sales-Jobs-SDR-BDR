@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in California"
-description: "83 openings at Sunrun, Firecrawl, Five9 and others. SDR and BDR jobs in California. Updated every day."
+description: "84 openings at Sunrun, Firecrawl, Five9 and others. SDR and BDR jobs in California. Updated every day."
 ---
 
 # SDR and BDR jobs in California
 
-**83 open at 73 companies, newest first. Updated Dec 31, 2026.**
+**84 open at 74 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/california?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-377ec1887991?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Santa Clarita, CA | $60,000–$72,000/yr | Dec 30 |
 | Sona | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-8fed0a000052?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $80,000–$85,000/yr | Dec 28 |
 | Firecrawl | [GTM Engineer](https://salesjobs.now/jobs/gtm-engineer-8ace10c4f0e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $130,000–$190,000/yr OTE | Dec 28 |
 | Slide | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b356bfc79526?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Orange, CA | $40,000–$50,000/yr | Dec 23 |

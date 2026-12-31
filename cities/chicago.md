@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Chicago"
-description: "37 open US sales development jobs in and around Chicago, at Fever, Genuine Parts Company, Horizon3.ai and others. Updated every day."
+description: "35 open US sales development jobs in and around Chicago, at Fever, Genuine Parts Company, Horizon3.ai and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Chicago
 
-**37 open at 34 companies, newest first. Updated Dec 31, 2026.**
+**35 open at 32 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Chicago on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/chicago?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -22,7 +22,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Perk | [Sales Development Representative - US](https://salesjobs.now/jobs/sales-development-representative-us-485004fd62bb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $58,500/yr | Dec 18 |
 | Genuine Parts Company | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d376ba9026bf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Elgin, IL | $22.78–$29.16/hr | Dec 15 |
 | Sprout Social | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c67fdaf3cef9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $72,500/yr OTE | Dec 14 |
-| Origami Risk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-40f3cece76df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL and 1 more place | $55,000/yr | Dec 10 |
 | AvePoint | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f9f81c30929d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $67,500–$82,500/yr OTE | Dec 10 |
 | Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5fdeee8d16e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $57,000/yr | Dec 8 |
 | Generac | [Sales Development Representative (Entry Level)](https://salesjobs.now/jobs/sales-development-representative-entry-level-1f66bff5c899?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $53,000/yr | Dec 7 |
@@ -43,7 +42,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Victory Lap | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-33c397555e74?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $55,000/yr | Oct 29 |
 | Energy CX | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ba970ea71993?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $75,000–$85,000/yr | Oct 20 |
 | Chiro One | [Inside Sales Representative (Call Center)](https://salesjobs.now/jobs/inside-sales-representative-call-center-4385b64091c5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Oak Brook, IL | $18.50–$20/hr | Oct 2 |
-| Genpact | [Business Development Executive](https://salesjobs.now/jobs/business-development-executive-ddb43f974b18?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $165,300–$235,000/yr | Sep 29 |
 | Showpad | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c08d104e8efa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL |  | Sep 17 |
 | Superior Insurance Partners | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-f4179b4fefb6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL |  | Jul 14 |
 | FloQast | [Business Development Representative (Audit/Accounting Experience)](https://salesjobs.now/jobs/business-development-representative-audit-accounting-experience-73b58a55d801?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY and 2 more places | $70,000/yr | Feb 20, 2025 |

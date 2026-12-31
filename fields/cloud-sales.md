@@ -1,6 +1,6 @@
 ---
 title: "Cloud sales jobs"
-description: "34 open cloud sales jobs, at F5, Datadog, Defense Unicorns and others. Updated every day."
+description: "34 open cloud sales jobs, at Datadog, Defense Unicorns, F5 and others. Updated every day."
 ---
 
 # Cloud sales jobs
@@ -16,7 +16,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Archera | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8d73baaf2814?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States |  | Dec 22 |
 | F5 | [Flex Business Development Rep I](https://salesjobs.now/jobs/flex-business-development-rep-i-adad088ffa59?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Dec 20 |
 | Infoblox | [Entry-Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-10e7fbcf3bd8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $62,300/yr | Dec 16 |
-| F5 | [Flex Business Development Rep 1](https://salesjobs.now/jobs/flex-business-development-rep-1-14e7bbcc1f83?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Dec 11 |
 | Hewlett Packard Enterprise | [Business Development Representative - Storage](https://salesjobs.now/jobs/business-development-representative-storage-f06aace5829b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spring, TX | $29.52–$61.11/hr | Nov 19 |
 | Megaport | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-4ca14115e235?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
 | Liquibase | [Business Development Representative (Boston,MA based)](https://salesjobs.now/jobs/business-development-representative-boston-ma-based-a742dd6da330?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Nov 12 |
@@ -41,6 +40,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Sonar | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6c71f3a554f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | May 8 |
 | GitLab | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-3617fadb281a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $53,000–$75,000/yr | May 1 |
 | GitLab | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-1ac00bb9616c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $59,000–$84,000/yr | May 1 |
+| Datadog | [Sales Development Representative - Denver](https://salesjobs.now/jobs/sales-development-representative-denver-8d28def8362f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $50,000/yr | Aug 6, 2025 |
 | Datadog | [Sales Development Representative (LATAM - Spanish Speaking)](https://salesjobs.now/jobs/sales-development-representative-latam-spanish-speaking-925c135709df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $50,000/yr | Jun 26, 2025 |
 | Datadog | [Sales Development Representative (LATAM - Portuguese Speaking)](https://salesjobs.now/jobs/sales-development-representative-latam-portuguese-speaking-9e9e101c8fd0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $50,000/yr | Mar 28, 2025 |
 | Harness | [Enterprise Sales Development Representative - Boston](https://salesjobs.now/jobs/enterprise-sales-development-representative-boston-a677ebacc09c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $58,000/yr | Nov 22, 2024 |

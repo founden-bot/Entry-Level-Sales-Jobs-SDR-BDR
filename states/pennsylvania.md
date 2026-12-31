@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Pennsylvania"
-description: "26 openings at CentiMark, Ciocca Automotive, Home Genius Exteriors and others. SDR and BDR jobs in Pennsylvania. Updated every day."
+description: "25 openings at CentiMark, Ciocca Automotive, Home Genius Exteriors and others. SDR and BDR jobs in Pennsylvania. Updated every day."
 ---
 
 # SDR and BDR jobs in Pennsylvania
 
-**26 open at 19 companies, newest first. Updated Dec 31, 2026.**
+**25 open at 18 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/pennsylvania?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -34,7 +34,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Life Science Connect | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e213e9426693?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Erie, PA |  | Sep 15 |
 | WebFX | [Jr. Marketing Sales Strategist](https://salesjobs.now/jobs/jr-marketing-sales-strategist-04b31c1f8370?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Harrisburg, PA | $50,000–$62,000/yr | Sep 14 |
 | WebFX | [Jr. Inside Sales Strategist](https://salesjobs.now/jobs/jr-inside-sales-strategist-c785f64de6bf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Harrisburg, PA | $50,000–$62,000/yr | Sep 14 |
-| Genuine Parts Company | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0c8a68bb5ccb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Harrisburg, PA |  | Sep 11 |
 | Pella Windows & Doors by Gunton Corporation | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d3d5ab992548?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Philadelphia, PA | $55,000–$65,000/yr | Aug 11 |
 | Home Genius Exteriors | [Customer Development Representative](https://salesjobs.now/jobs/customer-development-representative-2a41562d6f83?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lock Haven, PA | $60,000–$135,000/yr | Aug 4 |
 | Home Genius Exteriors | [Customer Development Representative](https://salesjobs.now/jobs/customer-development-representative-5334c5b8e8af?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Wattsburg, PA | $65,000–$135,000/yr | Aug 4 |

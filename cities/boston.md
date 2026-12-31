@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Boston"
-description: "31 open US sales development jobs in and around Boston, at ZoomInfo, CentiMark, Datadog and others. Updated every day."
+description: "30 open US sales development jobs in and around Boston, at ZoomInfo, CentiMark, Datadog and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Boston
 
-**31 open at 27 companies, newest first. Updated Dec 31, 2026.**
+**30 open at 26 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Boston on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/boston?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -22,7 +22,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Xapien | [SDR US](https://salesjobs.now/jobs/sdr-us-581782a5b166?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Dec 9 |
 | Nasuni | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e07e6cffea29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Dec 9 |
-| Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-57dfe8c7c100?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-MA-Boston, MA |  | Nov 20 |
 | Starburst | [Sales Development Representative - Federal](https://salesjobs.now/jobs/sales-development-representative-federal-e00b66d8da41?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Washington, DC and 1 more place | $50,000–$60,000/yr | Nov 18 |
 | Grubhub | [Account Executive](https://salesjobs.now/jobs/account-executive-3e44ea0896f3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Boston, MA | $38,000–$47,250/yr OTE | Nov 18 |
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-d5ed53dd03a1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $20–$23/hr | Nov 17 |

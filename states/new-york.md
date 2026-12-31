@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in New York"
-description: "117 openings at Ramp, PJ Fitzpatrick, Rilla and others. SDR and BDR jobs in New York. Updated every day."
+description: "114 openings at Ramp, PJ Fitzpatrick, Rilla and others. SDR and BDR jobs in New York. Updated every day."
 ---
 
 # SDR and BDR jobs in New York
 
-**117 open at 99 companies, newest first. Updated Dec 31, 2026.**
+**114 open at 96 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/new-york-state?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -19,7 +19,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Intent HQ | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e25db5e1a54e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $80,000–$100,000/yr | Dec 23 |
 | Omnea | [Founding Enterprise GTM Associate, Tech](https://salesjobs.now/jobs/founding-enterprise-gtm-associate-tech-f81b48674579?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $130,000–$180,000/yr OTE | Dec 21 |
 | Meow | [GTM Associate](https://salesjobs.now/jobs/gtm-associate-d55c124bf501?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | New York, NY | $70,000–$90,000/yr | Dec 20 |
-| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-48db67ed2ec7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Bronx, NY | $60,000–$72,000/yr | Dec 18 |
 | Protege | [Enterprise Business Development Associate](https://salesjobs.now/jobs/enterprise-business-development-associate-2fbffb3bef4f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY |  | Dec 18 |
 | Howden | [Business Development Analyst](https://salesjobs.now/jobs/business-development-analyst-11a334f7ca79?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | WeWork, NY | $85,000–$110,000/yr | Dec 18 |
 | Heidi | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-0d31e0787f9b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $75,000–$80,000/yr | Dec 18 |
@@ -28,7 +27,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Peec AI | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0b733627178b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $95,000–$110,000/yr | Dec 16 |
 | 9fin | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d81c2440f5af?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $55,000–$65,000/yr | Dec 16 |
 | Stuut | [Business Development Representative (BDR)- NYC](https://salesjobs.now/jobs/business-development-representative-bdr-nyc-b2f799584e75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY |  | Dec 12 |
-| Secureframe | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-98ef194babce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $80,000/yr OTE | Dec 10 |
+| Secureframe | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-98ef194babce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $60,000/yr | Dec 10 |
 | JLL | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-f197d8ea944d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $65,000.00–$90,000.00/yr | Dec 10 |
 | AvePoint | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-4f9d2804d2dc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $67,500–$82,500/yr OTE | Dec 10 |
 | Dow Jones | [Sales Development Representative, WSJ Pro](https://salesjobs.now/jobs/sales-development-representative-wsj-pro-4ddb2bee4b3f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $50,000–$70,000/yr | Dec 9 |
@@ -52,7 +51,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Uniti AI | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-bac9585c0bb9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $80,000–$120,000/yr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-00163d2a3f81?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Westbury, NY | $17/hr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-4eb2986d4d75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Commack, NY | $17/hr | Nov 10 |
-| Essen Health Care | [Specialist, Patient Outreach and Sales.](https://salesjobs.now/jobs/specialist-patient-outreach-and-sales-7fbeba903617?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bronx, NY | $22.00–$25.00/hr | Nov 9 |
 | EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-7e27d7c25f06?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $60,000–$70,000/yr OTE | Nov 7 |
 | Too Good To Go | [Business Development Representative - Key Accounts](https://salesjobs.now/jobs/business-development-representative-key-accounts-bda512d6c2c6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY |  | Nov 6 |
 | Atoms | [Junior Account Executive](https://salesjobs.now/jobs/junior-account-executive-b9d198cf20b0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $71,800–$74,200/yr | Nov 6 |
@@ -75,7 +73,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Fever | [Account Development Representative (Spanish Speaker) - Chicago Based](https://salesjobs.now/jobs/account-development-representative-spanish-speaker-chicago-based-7b9e2d84ca6b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $80,000/yr OTE | Oct 15 |
 | Fever | [Account Development Representative (French Speaker) - Chicago Based](https://salesjobs.now/jobs/account-development-representative-french-speaker-chicago-based-0a01164c5384?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $80,000/yr OTE | Oct 15 |
 | Renuity | [Entry Level Sales Representative](https://salesjobs.now/jobs/entry-level-sales-representative-f8260f0c87aa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Rochester, NY | $20/hr | Oct 12 |
-| Genpact | [Business Development Executive](https://salesjobs.now/jobs/business-development-executive-b93cf60d7bfe?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $165,300–$235,000/yr | Oct 12 |
 | Guidepoint | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-139249697c4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $65,000/yr | Oct 8 |
 | Monroe Tractor | [Inside Sales and Lead Generation Representative](https://salesjobs.now/jobs/inside-sales-and-lead-generation-representative-18515f9658e8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Henrietta, NY | $45,000–$60,000/yr | Oct 5 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-e29038119e3d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Hauppauge, NY | $17.50/hr | Oct 1 |
@@ -103,7 +100,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Sauce | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-db521186ee2b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $75,000–$80,000/yr | Jun 18 |
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8b564bcce29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $72,000–$82,000/yr | Jun 12 |
 | Sigma Computing | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c28d3d165af0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $70,800/yr | Jun 10 |
-| Marble Health | [Business Development Representative (BDR)](https://salesjobs.now/jobs/business-development-representative-bdr-1b418e744d4e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $75,000–$105,000/yr OTE | May 30 |
+| Marble Health | [Business Development Representative (BDR)](https://salesjobs.now/jobs/business-development-representative-bdr-1b418e744d4e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $65,000–$85,000/yr | May 30 |
 | Block | [Business Development Rep Associate, New York City](https://salesjobs.now/jobs/business-development-rep-associate-new-york-city-2a00f66c808b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $79,768.00/yr | May 27 |
 | Forus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-8d7cea3412c3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $100,000–$120,000/yr OTE | Apr 24 |
 | Notion | [Business Development Representative, New York](https://salesjobs.now/jobs/business-development-representative-new-york-40d9aae9dce6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $33.65–$38.70/hr | Apr 2 |

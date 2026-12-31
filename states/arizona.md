@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Arizona"
-description: "25 openings at Coram, Triumvirate Environmental, AMAROK and others. SDR and BDR jobs in Arizona. Updated every day."
+description: "23 openings at Coram, Triumvirate Environmental, AMAROK and others. SDR and BDR jobs in Arizona. Updated every day."
 ---
 
 # SDR and BDR jobs in Arizona
 
-**25 open at 22 companies, newest first. Updated Dec 31, 2026.**
+**23 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/arizona?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -22,8 +22,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | AMAROK | [Outside Sales Development Representative](https://salesjobs.now/jobs/outside-sales-development-representative-f8a19833fe81?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Phoenix, AZ | $75,000–$85,000/yr | Nov 19 |
 | Planful | [Sales Development Representative, Scottsdale](https://salesjobs.now/jobs/sales-development-representative-scottsdale-1abbef304d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Scottsdale, AZ | $50,000/yr | Nov 10 |
 | Mutual of Omaha Mortgage | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-4788e1b6a08c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chandler, AZ | $65,000–$72,000/yr | Nov 9 |
-| BrightSpring Health Services | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-5098f6250957?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Phoenix, AZ |  | Nov 9 |
-| BlueGrace Logistics | [Business Development Representative (BDR) - January 2027 - Phoenix, AZ](https://salesjobs.now/jobs/business-development-representative-bdr-january-2027-phoenix-az-dd098659424a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Phoenix, AZ | $50,000/yr | Nov 9 |
 | LPL Financial | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-ddcf82ac3d63?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Tempe, AZ |  | Nov 8 |
 | Coram | [Business Development Representative (Entry-Level Tech Sales)](https://salesjobs.now/jobs/business-development-representative-entry-level-tech-sales-c6b8159bb218?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Scottsdale, AZ |  | Nov 5 |
 | Coram | [Sales Athlete (Entry-Level Tech Sales)](https://salesjobs.now/jobs/sales-athlete-entry-level-tech-sales-3275e598fcf0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Scottsdale, AZ |  | Nov 4 |

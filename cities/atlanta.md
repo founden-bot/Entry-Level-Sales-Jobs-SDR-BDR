@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Atlanta"
-description: "17 open US sales development jobs in and around Atlanta, at Crunchtime, SAP, Finastra and others. Updated every day."
+description: "16 open US sales development jobs in and around Atlanta, at Crunchtime, SAP, Finastra and others. Updated every day."
 ---
 
 # SDR and BDR jobs in Atlanta
 
-**17 open at 14 companies, newest first. Updated Dec 31, 2026.**
+**16 open at 13 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Atlanta on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/atlanta?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 
@@ -18,7 +18,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Umdasch Group | [Associate Account Manager, Sales Development](https://salesjobs.now/jobs/associate-account-manager-sales-development-24470e524649?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lawrenceville, GA |  | Dec 18 |
 | Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Atlanta, GA | $45,000–$55,000/yr | Dec 18 |
 | Vendelux | [SDR, Cold Call Specialist - Atlanta, GA](https://salesjobs.now/jobs/sdr-cold-call-specialist-atlanta-ga-ff4f4b63785d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Atlanta, GA) | $50,000–$63,000/yr | Dec 16 |
-| Origami Risk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-40f3cece76df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL and 1 more place | $55,000/yr | Dec 10 |
 | SAP | [Sales Development Specialist - AI Expertise](https://salesjobs.now/jobs/sales-development-specialist-ai-expertise-e5615dcb28e0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Alpharetta, GA | $78,100–$180,700/yr | Nov 16 |
 | SAP | [Sales Development Specialist - AI Expertise](https://salesjobs.now/jobs/sales-development-specialist-ai-expertise-3ee9d62567c1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Alpharetta, GA | $78,100–$180,700/yr | Nov 16 |
 | Finastra | [Entry Level-Sales Development Representative](https://salesjobs.now/jobs/entry-level-sales-development-representative-e212437197a5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Atlanta, GA |  | Nov 9 |

@@ -1,11 +1,11 @@
 ---
 title: "SaaS sales jobs"
-description: "128 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and others. Updated every day."
+description: "127 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and others. Updated every day."
 ---
 
 # SaaS sales jobs
 
-**128 open at 82 companies, newest first. Updated Dec 31, 2026.**
+**127 open at 82 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Mitratech | [Sales Development Representative, Legal Solutions](https://salesjobs.now/jobs/sales-development-representative-legal-solutions-173bb4cfcbd4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,500/yr | Dec 30 |
 | Sona | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-8fed0a000052?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $80,000–$85,000/yr | Dec 28 |
 | Staffbase | [Corporate Sales Development Representative](https://salesjobs.now/jobs/corporate-sales-development-representative-108e20a61a4d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $55,000/yr | Dec 23 |
 | Lio (formerly askLio) | [Growth Strategist](https://salesjobs.now/jobs/growth-strategist-2d50387515bb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $100,000–$120,000/yr | Dec 23 |
@@ -39,7 +40,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | NICE | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2cdaa9b4c641?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Sandy, UT |  | Dec 9 |
 | M-Files | [Business Development Representative (Remote, United States EST/CST)](https://salesjobs.now/jobs/business-development-representative-remote-united-states-est-cst-b321dd48ac48?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$65,000/yr | Dec 9 |
 | AlwaysHired | [BDR](https://salesjobs.now/jobs/bdr-3bfff372d6bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Irving, TX | $55,000/yr | Dec 7 |
-| Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-88d0fc22a6cb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-WA-Seattle, WA |  | Dec 4 |
 | Planful | [Sales Development Representative, San Francisco](https://salesjobs.now/jobs/sales-development-representative-san-francisco-83726d998c28?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $50,000/yr | Dec 3 |
 | Five9 | [Business Development Representative (DFW)](https://salesjobs.now/jobs/business-development-representative-dfw-9a5cea432ce1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Irving, TX | $60,500–$70,500/yr | Dec 3 |
 | BlackLine | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-416c348eec78?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $51,100–$63,960/yr | Dec 3 |
@@ -49,7 +49,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2241cea9c184?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Brooklyn, NY | $72,000–$82,000/yr | Nov 25 |
 | Motus | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-d3a3aa3e81b8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL | $26.92/hr | Nov 24 |
 | Trustpilot | [Business Development Representative, Mid-Market](https://salesjobs.now/jobs/business-development-representative-mid-market-d05bc2867c72?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $47,000–$52,000/yr | Nov 20 |
-| Seismic | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-57dfe8c7c100?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States-MA-Boston, MA |  | Nov 20 |
 | AlwaysHired | [SDR](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY | $70,000/yr | Nov 19 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-e078453ec89d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Nov 19 |
 | Canva | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-fcfe0e4e389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 18 |

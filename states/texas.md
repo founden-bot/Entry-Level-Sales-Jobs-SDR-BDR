@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Texas"
-description: "78 openings at Cloudflare, Ping Identity, Restaurant365 and others. SDR and BDR jobs in Texas. Updated every day."
+description: "75 openings at Cloudflare, Ping Identity, Restaurant365 and others. SDR and BDR jobs in Texas. Updated every day."
 ---
 
 # SDR and BDR jobs in Texas
 
-**78 open at 71 companies, newest first. Updated Dec 31, 2026.**
+**75 open at 68 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/texas?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -29,7 +29,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | POOLCORP | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-6bc64607d3e6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Dec 3 |
 | Five9 | [Business Development Representative (DFW)](https://salesjobs.now/jobs/business-development-representative-dfw-9a5cea432ce1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Irving, TX | $60,500–$70,500/yr | Dec 3 |
 | Airtable | [Junior Sales and Account Manager](https://salesjobs.now/jobs/junior-sales-and-account-manager-923872e20b02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $85,000/yr OTE | Dec 3 |
-| Genuine Parts Company | [Sales Development Rep](https://salesjobs.now/jobs/sales-development-rep-6666cb5e283e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 27 |
 | Publishing Concepts (PCI) | [Business Development Representative -Outside Sales](https://salesjobs.now/jobs/business-development-representative-outside-sales-66797f338807?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 26 |
 | Ambient.ai | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-1073f840379e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Austin, TX) |  | Nov 23 |
 | UniFirst | [Customer Development Representative - Odessa, TX (Sign-On Bonus $2,500)](https://salesjobs.now/jobs/customer-development-representative-odessa-tx-sign-on-bonus-2-500-282fbdb62355?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Odessa, TX |  | Nov 19 |
@@ -39,7 +38,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Canva | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-fcfe0e4e389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 18 |
 | Ruhrpumpen | [Aftermarket Business Development Specialist](https://salesjobs.now/jobs/aftermarket-business-development-specialist-9ddc0f4fe4e7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Houston, TX |  | Nov 17 |
 | Echo Global Logistics | [Sales Development Representative - Dallas](https://salesjobs.now/jobs/sales-development-representative-dallas-040ab4bec3ef?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX | $50,000/yr | Nov 17 |
-| ARS / Rescue Rooter | [Sales In Store Appointment Setter](https://salesjobs.now/jobs/sales-in-store-appointment-setter-fdacb4fc1556?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Manvel, TX | $20/hr | Nov 17 |
 | Talkdesk | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-ac2cbc555782?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $80,000/yr OTE | Nov 13 |
 | Thredd | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6580a86a4323?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 12 |
 | Tapcheck | [Business Development Representative 1](https://salesjobs.now/jobs/business-development-representative-1-428979c5daa1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Plano, TX |  | Nov 12 |
@@ -47,7 +45,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Tax Relief Advocates | [Inside Sales Representative](https://salesjobs.now/jobs/inside-sales-representative-3d8a8533bb83?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $21–$46/hr | Nov 10 |
 | Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
 | HCSS | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c37960cda430?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Sugar Land, TX |  | Nov 9 |
-| Carenet Health | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c9715d5640d8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Antonio, TX |  | Nov 9 |
 | LPL Financial | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-93af61ef6915?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Austin, TX |  | Nov 8 |
 | TruGreen | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-49688845a267?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Sugarland, TX | $56,128–$72,165/yr | Nov 5 |
 | Sumo Logic | [Sales Development Representative I](https://salesjobs.now/jobs/sales-development-representative-i-e6752887fc20?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $49,000–$57,000/yr | Nov 5 |

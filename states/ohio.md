@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Ohio"
-description: "27 openings at Hibu, Home Genius Exteriors, RELX LexisNexis and others. SDR and BDR jobs in Ohio. Updated every day."
+description: "24 openings at Hibu, Home Genius Exteriors, BrightEdge and others. SDR and BDR jobs in Ohio. Updated every day."
 ---
 
 # SDR and BDR jobs in Ohio
 
-**27 open at 20 companies, newest first. Updated Dec 31, 2026.**
+**24 open at 18 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/ohio?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,9 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| RELX LexisNexis | [New Business Sales Development Rep](https://salesjobs.now/jobs/new-business-sales-development-rep-d792bb55f86c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Dayton, OH | $35,100–$58,400/yr | Dec 29 |
 | Arrive Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-b8aef9863ea8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Columbus, OH | $57,000/yr | Dec 8 |
-| EMCOR Group | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-436f371a795b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Dayton, OH |  | Dec 1 |
 | Konecranes | [Sales Lead Development Representative - Springfield, OH](https://salesjobs.now/jobs/sales-lead-development-representative-springfield-oh-88fa1309cb29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Springfield, OH |  | Nov 23 |
 | Diehl Automotive | [Automotive BDC Representative / Internet Sales Representative](https://salesjobs.now/jobs/automotive-bdc-representative-internet-sales-representative-51549d799293?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Massillon, OH |  | Nov 17 |
 | Hibu | [Business Development](https://salesjobs.now/jobs/business-development-d0d4b8ca5ba2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dayton, OH | $60,000–$70,000/yr OTE | Nov 13 |
@@ -23,7 +21,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Hibu | [Business Development](https://salesjobs.now/jobs/business-development-fe6aff297f08?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lancaster, OH | $60,000–$70,000/yr OTE | Nov 13 |
 | RELX LexisNexis | [Sales Development Representative - Legal & Professional](https://salesjobs.now/jobs/sales-development-representative-legal-professional-0d7080adae60?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dayton, OH | $35,100–$58,400/yr | Nov 10 |
 | Cengage | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-7476518e9a2e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Ohio | $25,000/yr | Nov 10 |
-| Snap-on | [Diagnostics Sales Developer](https://salesjobs.now/jobs/diagnostics-sales-developer-7b04c49be37b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Cleveland, OH |  | Nov 9 |
 | Avnet | [Customer Development Rep](https://salesjobs.now/jobs/customer-development-rep-bbfc6bbf2764?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richfield, OH |  | Nov 5 |
 | Joyce Windows, Sunrooms & Baths | [Inside Sales & Appointment Specialist](https://salesjobs.now/jobs/inside-sales-appointment-specialist-95daaff9ff1f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Berea, OH | $17/hr | Nov 4 |
 | RELX LexisNexis | [Retention Sales Development Representative](https://salesjobs.now/jobs/retention-sales-development-representative-ba0d81d97a82?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dayton, OH | $35,100–$58,400/yr | Oct 31 |

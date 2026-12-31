@@ -1,11 +1,11 @@
 ---
 title: "Construction sales jobs"
-description: "29 open construction sales jobs, at CentiMark, Renuity, Southern National Roofing and others. Updated every day."
+description: "28 open construction sales jobs, at CentiMark, Renuity, Southern National Roofing and others. Updated every day."
 ---
 
 # Construction sales jobs
 
-**29 open at 16 companies, newest first. Updated Dec 31, 2026.**
+**28 open at 15 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -26,7 +26,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-d5ed53dd03a1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $20–$23/hr | Nov 17 |
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-e2adcea93a5b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | King of Prussia, PA | $20–$23/hr | Nov 17 |
 | CentiMark | [Regional Area Marketer/Jr. Sales](https://salesjobs.now/jobs/regional-area-marketer-jr-sales-e8fb054ea536?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Woburn, MA | $20–$23/hr | Nov 17 |
-| Roto-Rooter | [Business Development Sales Representative](https://salesjobs.now/jobs/business-development-sales-representative-e3dc83a8ebc4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Kent, WA |  | Nov 10 |
 | HCSS | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c37960cda430?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Sugar Land, TX |  | Nov 9 |
 | Dodge Construction Network | [Sales Development Representative (Evergreen)](https://salesjobs.now/jobs/sales-development-representative-evergreen-e8fadc6c2c52?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Nov 9 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-00de9a80abaa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Sumter, SC | $770–$1,350/wk | Nov 4 |

@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in North Carolina"
-description: "26 openings at EngageTech, Mills Auto Group, Southern National Roofing and others. SDR and BDR jobs in North Carolina. Updated every day."
+description: "24 openings at EngageTech, Mills Auto Group, Southern National Roofing and others. SDR and BDR jobs in North Carolina. Updated every day."
 ---
 
 # SDR and BDR jobs in North Carolina
 
-**26 open at 22 companies, newest first. Updated Dec 31, 2026.**
+**24 open at 20 companies, newest first. Updated Dec 31, 2026.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/north-carolina?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -15,7 +15,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 |---|---|---|---|---|
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-16b9bc1fd0b7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lexington, NC | $770–$1,350/wk | Dec 27 |
 | Prometheus Group | [Business Development Representatitive](https://salesjobs.now/jobs/business-development-representatitive-6c469c4a9e10?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Raleigh, NC |  | Dec 20 |
-| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-036a66c0da95?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Greensboro, NC | $60,000–$72,000/yr | Dec 17 |
 | Infoblox | [Entry-Level Business Development Representative](https://salesjobs.now/jobs/entry-level-business-development-representative-10e7fbcf3bd8?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $62,300/yr | Dec 16 |
 | Sandvik | [Inside Sales & Business Development Representative](https://salesjobs.now/jobs/inside-sales-business-development-representative-24df854db2ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | North Carolina and 1 more place |  | Dec 8 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |
@@ -23,7 +22,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Mills Auto Group | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-18d4a91f8242?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Smithfield, NC |  | Nov 17 |
 | Camping World | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f6dbc071ede0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Garner, NC | $35,000–$55,000/yr | Nov 17 |
 | Townsquare Interactive | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-75209f540f05?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Charlotte, NC |  | Nov 16 |
-| Connection | [Technology Sales Representative (Entry Level) - SMB IT Solutions](https://salesjobs.now/jobs/technology-sales-representative-entry-level-smb-it-solutions-10e4405884a6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (North Carolina) | $19.25/hr | Nov 10 |
 | MaintainX | [Business Development Representative (Outbound)](https://salesjobs.now/jobs/business-development-representative-outbound-3e5e37f0cc8c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh, NC | $61,250–$67,550/yr | Oct 31 |
 | EngageTech | [Vultr - Sales Development Representative](https://salesjobs.now/jobs/vultr-sales-development-representative-9f49ed50f48d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Charlotte, NC | $60,000–$65,000/yr | Oct 30 |
 | Summit BHC | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-15f351c7abd0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Raleigh Recovery Center, NC |  | Oct 29 |
