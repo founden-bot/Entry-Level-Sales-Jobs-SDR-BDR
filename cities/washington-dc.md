@@ -5,7 +5,7 @@ description: "13 open US sales development jobs in and around Washington DC, at 
 
 # SDR and BDR jobs in Washington DC
 
-**13 open at 10 companies, newest first. Updated Dec 31, 2026.**
+**13 open at 10 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Washington DC on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/washington-dc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

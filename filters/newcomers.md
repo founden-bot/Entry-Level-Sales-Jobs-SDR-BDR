@@ -1,11 +1,11 @@
 ---
 title: "First sales jobs"
-description: "41 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
+description: "40 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
 ---
 
 # First sales jobs
 
-**41 open jobs. Updated Dec 31, 2026.**
+**40 open jobs. Updated Jan 1, 2027.**
 
 The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts.
 
@@ -23,7 +23,6 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | NEXT Door & Window | [Outbound Call Center Representative/Inside Sales](https://salesjobs.now/jobs/outbound-call-center-representative-inside-sales-bf97dbb8d923?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Burr Ridge, IL | $21–$25/hr | Dec 22 |
 | Foley | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3bd718cccd60?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Boston, MA | $50,000/yr | Dec 22 |
 | Videojet Technologies | [Digital Account Representative & Sales Development](https://salesjobs.now/jobs/digital-account-representative-sales-development-6335271aba00?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Wood Dale, IL | $27.60–$28.85/hr | Dec 21 |
-| UserTesting | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3e1fbeb11a62?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Atlanta, GA |  | Dec 21 |
 | Trinity Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-29644bedd82b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Scottsdale, AZ |  | Dec 21 |
 | SPS Commerce | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dcfda2d8d3b2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Minneapolis, MN | $60,000/yr OTE | Dec 21 |
 | Nuvei | [Sales Development Representative (SDR)](https://salesjobs.now/jobs/sales-development-representative-sdr-c15ed6d9f6df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Scottsdale, AZ |  | Dec 21 |

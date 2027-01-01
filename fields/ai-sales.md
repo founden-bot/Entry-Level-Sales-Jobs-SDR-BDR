@@ -5,7 +5,7 @@ description: "37 open AI sales jobs, at Dataiku, Firecrawl, Fireworks AI and oth
 
 # AI sales jobs
 
-**37 open at 30 companies, newest first. Updated Dec 31, 2026.**
+**37 open at 30 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

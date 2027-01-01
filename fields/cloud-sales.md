@@ -5,7 +5,7 @@ description: "34 open cloud sales jobs, at Datadog, Defense Unicorns, F5 and oth
 
 # Cloud sales jobs
 
-**34 open at 23 companies, newest first. Updated Dec 31, 2026.**
+**34 open at 23 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

@@ -5,7 +5,7 @@ description: "12 openings at Mills Auto Group, Breakthru Beverage Group, CoStar 
 
 # SDR and BDR jobs in Virginia
 
-**12 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**12 open at 11 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/virginia?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -19,7 +19,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Mills Auto Group | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-394b184884f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Newport News, VA |  | Nov 17 |
 | Mills Auto Group | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3ac0f4622fbe?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Hampton, VA |  | Nov 17 |
 | KnowBe4 | [Sales Development Representative (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-hybrid-eb470e76c171?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Arlington, VA | $80,000–$85,000/yr | Nov 13 |
-| CoStar Group | [New Business Development Sales Associate, Feed Pro - Apartments.com - Richmond, VA](https://salesjobs.now/jobs/new-business-development-sales-associate-feed-pro-apartments-com-richmond-va-84fd3cb6a065?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Richmond, VA | $68,000–$75,000/yr | Oct 30 |
+| CoStar Group | [New Business Development Sales Associate, Feed Pro - Apartments.com](https://salesjobs.now/jobs/new-business-development-sales-associate-feed-pro-apartments-com-84fd3cb6a065?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Richmond, VA | $68,000–$75,000/yr | Oct 30 |
 | TD SYNNEX | [Discovery Representative – Public Sector Sales](https://salesjobs.now/jobs/discovery-representative-public-sector-sales-50b0b3d20d94?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Herndon, VA | $25.50/hr | Oct 20 |
 | The Treetop ABA | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-c8be0d57cfef?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Virginia Beach, VA | $40,000–$100,000/yr | Sep 30 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-31d1f8e0b37a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Norfolk, VA | $17/hr | Sep 18 |

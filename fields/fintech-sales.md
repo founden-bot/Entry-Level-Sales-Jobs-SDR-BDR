@@ -5,7 +5,7 @@ description: "66 open fintech sales jobs, at Block, Ramp, Farther and others. Up
 
 # Fintech sales jobs
 
-**66 open at 46 companies, newest first. Updated Dec 31, 2026.**
+**66 open at 46 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

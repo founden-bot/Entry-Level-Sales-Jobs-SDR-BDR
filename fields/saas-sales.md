@@ -1,11 +1,11 @@
 ---
 title: "SaaS sales jobs"
-description: "127 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and others. Updated every day."
+description: "126 open SaaS sales jobs, at AlwaysHired, BrightEdge, Navan and others. Updated every day."
 ---
 
 # SaaS sales jobs
 
-**127 open at 82 companies, newest first. Updated Dec 31, 2026.**
+**126 open at 81 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -20,7 +20,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | ZoomInfo | [Sales Development Representative III](https://salesjobs.now/jobs/sales-development-representative-iii-1b573fc0f39b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $28.85/hr | Dec 21 |
 | ZoomInfo | [Sales Development Representative II](https://salesjobs.now/jobs/sales-development-representative-ii-baae70cbdf08?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $26.59/hr | Dec 21 |
 | ZoomInfo | [Sales Development Representative I](https://salesjobs.now/jobs/sales-development-representative-i-bc683b28eac3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $25/hr | Dec 21 |
-| UserTesting | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3e1fbeb11a62?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Atlanta, GA |  | Dec 21 |
 | Omnea | [Founding Enterprise GTM Associate, Tech](https://salesjobs.now/jobs/founding-enterprise-gtm-associate-tech-f81b48674579?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $130,000–$180,000/yr OTE | Dec 21 |
 | Numeral | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6630fdda7d26?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Austin, TX | $85,000/yr OTE | Dec 21 |
 | Notion | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-9bc49c253c9d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $115,000–$125,000/yr OTE | Dec 21 |

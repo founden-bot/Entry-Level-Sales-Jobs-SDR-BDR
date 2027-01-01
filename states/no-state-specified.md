@@ -1,11 +1,11 @@
 ---
 title: "US sales development jobs without a stated location"
-description: "96 openings at AlwaysHired, Defense Unicorns, Summit BHC and others. US sales development jobs without a stated location. Updated every day."
+description: "95 openings at AlwaysHired, Defense Unicorns, Summit BHC and others. US sales development jobs without a stated location. Updated every day."
 ---
 
 # US sales development jobs without a stated location
 
-**96 open at 81 companies, newest first. Updated Dec 31, 2026.**
+**95 open at 80 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -48,7 +48,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | AxisCare | [RCM Business Development Representative](https://salesjobs.now/jobs/rcm-business-development-representative-5fd7fa5b28b1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Nov 20 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-e078453ec89d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $60,000/yr | Nov 19 |
 | Descope | [Sales Development Representative, East Coast](https://salesjobs.now/jobs/sales-development-representative-east-coast-ff896b0c3d96?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States | $60,000–$70,000/yr | Nov 18 |
-| Anderson Automotive Group | [Business Development Coordinator](https://salesjobs.now/jobs/business-development-coordinator-8cb4c91c586f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Fred Anderson Toyota of Charleston |  | Nov 18 |
 | Megaport | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-4ca14115e235?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
 | IPinfo | [New Business Sales Representative](https://salesjobs.now/jobs/new-business-sales-representative-da46d7a1bd71?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
 | Cetera Financial Group | [Demand Center Outbound Sales Specialist](https://salesjobs.now/jobs/demand-center-outbound-sales-specialist-0889c8c4f4e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $75,000/yr | Nov 17 |

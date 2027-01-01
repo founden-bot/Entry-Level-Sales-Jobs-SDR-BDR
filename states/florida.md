@@ -5,7 +5,7 @@ description: "25 openings at A-LIGN, ADT, Arrive Logistics and others. SDR and B
 
 # SDR and BDR jobs in Florida
 
-**25 open at 25 companies, newest first. Updated Dec 31, 2026.**
+**25 open at 25 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/florida?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 

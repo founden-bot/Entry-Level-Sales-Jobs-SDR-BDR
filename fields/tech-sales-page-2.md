@@ -1,27 +1,26 @@
 ---
 title: "Tech sales jobs, page 2"
-description: "424 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
+description: "423 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
 ---
 
 # Tech sales jobs, page 2
 
-**424 open at 303 companies, newest first. Updated Dec 31, 2026.**
+**423 open at 302 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
 [All US sales development jobs](../README.md) · [Other fields](../README.md#by-field)
 
-Jobs 201 to 400 of 424 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)
+Jobs 201 to 400 of 423 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-3d177c96372e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr OTE | Oct 31 |
 | Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr | Oct 30 |
 | Vercel | [Technical Business Development Representative](https://salesjobs.now/jobs/technical-business-development-representative-468d610e601a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA and 2 more places | $90,000–$97,000/yr OTE | Oct 30 |
 | OpenGov | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-da85e25a7408?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | San Francisco, CA | $65,000–$75,000/yr | Oct 30 |
 | MaintainX | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-4783c644219e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Denver, CO | $61,250–$67,550/yr | Oct 30 |
 | Defense Unicorns | [Business Development Representative - USMC](https://salesjobs.now/jobs/business-development-representative-usmc-f3124bfccbb0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Oct 30 |
-| CoStar Group | [New Business Development Sales Associate, Feed Pro - Apartments.com - Richmond, VA](https://salesjobs.now/jobs/new-business-development-sales-associate-feed-pro-apartments-com-richmond-va-84fd3cb6a065?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Richmond, VA | $68,000–$75,000/yr | Oct 30 |
+| CoStar Group | [New Business Development Sales Associate, Feed Pro - Apartments.com](https://salesjobs.now/jobs/new-business-development-sales-associate-feed-pro-apartments-com-84fd3cb6a065?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Richmond, VA | $68,000–$75,000/yr | Oct 30 |
 | Legora | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5a1a9862fc67?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $60,000–$65,000/yr | Oct 29 |
 | HUD | [Sales Development Representative - Remote (PT)](https://salesjobs.now/jobs/sales-development-representative-remote-pt-54e5d903846a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $60,000–$90,000/yr | Oct 29 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-ec8793b67926?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $55,000/yr | Oct 29 |
@@ -215,5 +214,6 @@ Jobs 201 to 400 of 424 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.
 | Stripe | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-f99c5c57a58a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chicago, IL |  | Feb 4, 2025 |
 | Adaptive Security | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-04fa67d0ab8a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York, NY and 2 more places | $70,000/yr | Jan 21, 2025 |
 | Levitate | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-ccf014427934?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC |  | Nov 22, 2024 |
+| Harness | [Enterprise Sales Development Representative - Boston](https://salesjobs.now/jobs/enterprise-sales-development-representative-boston-a677ebacc09c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $58,000/yr | Nov 22, 2024 |
 
-Jobs 201 to 400 of 424 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)
+Jobs 201 to 400 of 423 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.md)

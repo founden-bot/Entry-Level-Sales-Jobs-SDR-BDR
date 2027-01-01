@@ -5,7 +5,7 @@ description: "93 openings. A remote role can still require you to live in a part
 
 # Remote SDR and BDR jobs in the US
 
-**93 open jobs. Updated Dec 31, 2026.**
+**93 open jobs. Updated Jan 1, 2027.**
 
 A remote role can still require you to live in a particular state or territory.
 

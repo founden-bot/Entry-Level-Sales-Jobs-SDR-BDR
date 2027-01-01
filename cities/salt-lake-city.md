@@ -5,7 +5,7 @@ description: "13 open US sales development jobs in and around Salt Lake City, at
 
 # SDR and BDR jobs in Salt Lake City
 
-**13 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**13 open at 11 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Salt Lake City on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/salt-lake-city?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

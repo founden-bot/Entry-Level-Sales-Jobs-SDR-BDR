@@ -1,23 +1,20 @@
 ---
 title: "US jobs with no degree listed, page 2"
-description: "453 openings. The qualifications we read list no degree. The employer may still ask about education."
+description: "451 openings. The qualifications we read list no degree. The employer may still ask about education."
 ---
 
 # US jobs with no degree listed, page 2
 
-**453 open jobs. Updated Dec 31, 2026.**
+**451 open jobs. Updated Jan 1, 2027.**
 
 The qualifications we read list no degree. The employer may still ask about education.
 
 [All US sales development jobs](../README.md)
 
-Jobs 201 to 400 of 453 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)
+Jobs 201 to 400 of 451 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
-| Cook's Pest Control | [Sales Specialist - Corporate Office](https://salesjobs.now/jobs/sales-specialist-corporate-office-6df2b6c310bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Decatur, AL |  | Nov 10 |
-| Cengage | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-7476518e9a2e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Ohio | $25,000/yr | Nov 10 |
 | AESSEAL | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-9ecea0e4de35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Minnesota) |  | Nov 10 |
 | Victory Lap | [Business Development Representative- OSR](https://salesjobs.now/jobs/business-development-representative-osr-49de69351b8b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN |  | Nov 9 |
 | Simple AI | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-93cc0db9829e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $120,000/yr OTE | Nov 9 |
@@ -93,6 +90,7 @@ Jobs 201 to 400 of 453 · [Previous](no-degree.md) · [Next](no-degree-page-3.md
 | Dexory | [Sales Development Representative (EMEA)](https://salesjobs.now/jobs/sales-development-representative-emea-802b54d36f21?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Wallingford |  | Oct 15 |
 | Victory Lap | [Business Development Representative- OSR](https://salesjobs.now/jobs/business-development-representative-osr-e22a07b999c1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $40,000/yr | Oct 14 |
 | Searchable | [Sales Development Representative (SDR) - Agency](https://salesjobs.now/jobs/sales-development-representative-sdr-agency-eafca21de620?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Salt Lake City, UT | $70,000/yr | Oct 13 |
+| Evolution Motion Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Noblesville, IN |  | Oct 13 |
 | Defense Unicorns | [Business Development Representative - US Space Force](https://salesjobs.now/jobs/business-development-representative-us-space-force-43005b954102?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Oct 13 |
 | Tax Relief Advocates | [Entry-Level Inside Sales Representative](https://salesjobs.now/jobs/entry-level-inside-sales-representative-602a5e196f4b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Irvine, CA | $18/hr | Oct 12 |
 | Renuity | [Entry Level Sales Representative](https://salesjobs.now/jobs/entry-level-sales-representative-f8260f0c87aa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Rochester, NY | $20/hr | Oct 12 |
@@ -215,5 +213,7 @@ Jobs 201 to 400 of 453 · [Previous](no-degree.md) · [Next](no-degree-page-3.md
 | Reducto | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5076530ba6fe?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $90,000–$140,000/yr | Feb 4, 2026 |
 | Engine | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6ee3a3d9a692?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Denver, CO | $90,000/yr | Feb 3, 2026 |
 | Adyen | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-945e87725b92?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $95,000–$110,000/yr | Feb 2, 2026 |
+| Recorded Future | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3f6ef0f79573?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $47,000–$66,000/yr | Jan 30, 2026 |
+| Adyen | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-9aea1a7b397d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $95,000–$110,000/yr | Jan 28, 2026 |
 
-Jobs 201 to 400 of 453 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)
+Jobs 201 to 400 of 451 · [Previous](no-degree.md) · [Next](no-degree-page-3.md)

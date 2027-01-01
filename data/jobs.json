@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "company": "TrueBlue",
@@ -1013,36 +1013,6 @@
    "season": null,
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/sales-development-representative-dad57e4db422?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "UserTesting",
-   "title": "Business Development Representative",
-   "places": [
-    "Atlanta, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "cities": [
-    "Atlanta"
-   ],
-   "fields": [
-    "tech sales",
-    "SaaS sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/business-development-representative-3e1fbeb11a62?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed",
-    "Experience working with people counts"
-   ],
-   "cuts": [
-    "no-degree",
-    "newcomers"
-   ]
   },
   {
    "company": "Trinity Logistics",
@@ -4804,32 +4774,6 @@
    ]
   },
   {
-   "company": "Ciocca Automotive",
-   "title": "Automotive Business Development Agent - Sales (Call Center)",
-   "places": [
-    "York, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial sales",
-    "car sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-26",
-   "url": "https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
    "company": "A-LIGN",
    "title": "Business Development Representative",
    "places": [
@@ -5094,33 +5038,6 @@
    ]
   },
   {
-   "company": "Evolution Motion Solutions",
-   "title": "Sales Development Representative",
-   "places": [
-    "Noblesville, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [
-    "Indianapolis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-23",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
    "company": "Dataiku",
    "title": "Business Development Representative",
    "places": [
@@ -5161,6 +5078,32 @@
    "season": null,
    "posted": "2026-11-23",
    "url": "https://salesjobs.now/jobs/business-development-representative-5180a5f351f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+  },
+  {
+   "company": "Ciocca Automotive",
+   "title": "Automotive Business Development Agent - Sales (Call Center)",
+   "places": [
+    "York, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial sales",
+    "car sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
   },
   {
    "company": "Ambient.ai",
@@ -5768,29 +5711,6 @@
    "season": null,
    "posted": "2026-11-18",
    "url": "https://salesjobs.now/jobs/sales-development-representative-rms-9df8d2fa590f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "Anderson Automotive Group",
-   "title": "Business Development Coordinator",
-   "places": [
-    "Fred Anderson Toyota of Charleston"
-   ],
-   "states": [],
-   "cities": [],
-   "fields": [
-    "car sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-18",
-   "url": "https://salesjobs.now/jobs/business-development-coordinator-8cb4c91c586f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
   },
   {
    "company": "Ziegler CAT",
@@ -9426,7 +9346,7 @@
   },
   {
    "company": "CoStar Group",
-   "title": "New Business Development Sales Associate, Feed Pro - Apartments.com - Richmond, VA",
+   "title": "New Business Development Sales Associate, Feed Pro - Apartments.com",
    "places": [
     "Richmond, VA"
    ],
@@ -9441,7 +9361,7 @@
    "pay": "$68,000–$75,000/yr",
    "season": null,
    "posted": "2026-10-30",
-   "url": "https://salesjobs.now/jobs/new-business-development-sales-associate-feed-pro-apartments-com-richmond-va-84fd3cb6a065?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+   "url": "https://salesjobs.now/jobs/new-business-development-sales-associate-feed-pro-apartments-com-84fd3cb6a065?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
   },
   {
    "company": "Victory Lap",
@@ -10927,6 +10847,33 @@
    "season": null,
    "posted": "2026-10-13",
    "url": "https://salesjobs.now/jobs/sales-development-representative-sdr-agency-eafca21de620?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
+  },
+  {
+   "company": "Evolution Motion Solutions",
+   "title": "Sales Development Representative",
+   "places": [
+    "Noblesville, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [
+    "Indianapolis"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-13",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
    "facts": [
     "No degree listed"
    ],

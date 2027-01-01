@@ -2,7 +2,7 @@
 
 Sales development representatives (SDRs) and business development representatives (BDRs) find potential customers and set up conversations. Browse US openings by state, city or industry.
 
-**726 open jobs at 471 companies in the US. Updated Dec 31, 2026.**
+**724 open jobs at 469 companies in the US. Updated Jan 1, 2027.**
 
 [SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) reads the companies' own careers pages every day and this list follows once a day. Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. Pay is shown only where the posting states it (494 of them do).
 
@@ -15,23 +15,23 @@ These roles have entry-level titles. The qualifications we read either give no n
 
 ## Shortlists
 
-- [First sales jobs](filters/newcomers.md) (41)
+- [First sales jobs](filters/newcomers.md) (40)
 - [Remote SDR and BDR jobs in the US](filters/remote.md) (93)
-- [US jobs with no degree listed](filters/no-degree.md) (453)
+- [US jobs with no degree listed](filters/no-degree.md) (451)
 
 ## By field
 
-[Tech sales](fields/tech-sales.md) (424), [SaaS sales](fields/saas-sales.md) (127), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (97), [Fintech sales](fields/fintech-sales.md) (66), [Cybersecurity sales](fields/cybersecurity-sales.md) (58), [AI sales](fields/ai-sales.md) (37), [Cloud sales](fields/cloud-sales.md) (34), [Construction sales](fields/construction-sales.md) (28), [Logistics sales](fields/logistics-sales.md) (26), [Medical sales](fields/medical-sales.md) (25), [Car sales](fields/car-sales.md) (18), [In-home sales](fields/in-home-sales.md) (18), [Media sales](fields/media-sales.md) (15), [Insurance sales](fields/insurance-sales.md) (11), [Industrial sales](fields/industrial-sales.md) (10), [Public sector sales](fields/public-sector-sales.md) (10)
+[Tech sales](fields/tech-sales.md) (423), [SaaS sales](fields/saas-sales.md) (126), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (97), [Fintech sales](fields/fintech-sales.md) (66), [Cybersecurity sales](fields/cybersecurity-sales.md) (58), [AI sales](fields/ai-sales.md) (37), [Cloud sales](fields/cloud-sales.md) (34), [Construction sales](fields/construction-sales.md) (28), [Logistics sales](fields/logistics-sales.md) (26), [Medical sales](fields/medical-sales.md) (25), [In-home sales](fields/in-home-sales.md) (18), [Car sales](fields/car-sales.md) (17), [Media sales](fields/media-sales.md) (15), [Insurance sales](fields/insurance-sales.md) (11), [Industrial sales](fields/industrial-sales.md) (10), [Public sector sales](fields/public-sector-sales.md) (10)
 
 The field is what the company sells.
 
 ## By state
 
-[New York](states/new-york.md) (114), [No state specified](states/no-state-specified.md) (96), [California](states/california.md) (84), [Texas](states/texas.md) (75), [Illinois](states/illinois.md) (44), [Massachusetts](states/massachusetts.md) (33), [Florida](states/florida.md) (25), [Pennsylvania](states/pennsylvania.md) (25), [North Carolina](states/north-carolina.md) (24), [Ohio](states/ohio.md) (24), [Arizona](states/arizona.md) (23), [Colorado](states/colorado.md) (18), [Georgia](states/georgia.md) (18), [Utah](states/utah.md) (14), [Minnesota](states/minnesota.md) (13), [Washington](states/washington.md) (13), [Tennessee](states/tennessee.md) (12), [Virginia](states/virginia.md) (12), [Michigan](states/michigan.md) (11), [New Jersey](states/new-jersey.md) (9), [South Carolina](states/south-carolina.md) (7), [Wisconsin](states/wisconsin.md) (6), [Iowa](states/iowa.md) (5), [Maryland](states/maryland.md) (5), [Nebraska](states/nebraska.md) (5), [District of Columbia](states/district-of-columbia.md) (4), [Indiana](states/indiana.md) (4), [Alabama](states/alabama.md) (3), [New Mexico](states/new-mexico.md) (3), [Oklahoma](states/oklahoma.md) (3), [Connecticut](states/connecticut.md) (2), [Idaho](states/idaho.md) (2), [Kansas](states/kansas.md) (2), [Louisiana](states/louisiana.md) (2), [Missouri](states/missouri.md) (2), [Nevada](states/nevada.md) (2), [New Hampshire](states/new-hampshire.md) (2), [West Virginia](states/west-virginia.md) (2), [Kentucky](states/kentucky.md) (1)
+[New York](states/new-york.md) (114), [No state specified](states/no-state-specified.md) (95), [California](states/california.md) (84), [Texas](states/texas.md) (75), [Illinois](states/illinois.md) (44), [Massachusetts](states/massachusetts.md) (33), [Florida](states/florida.md) (25), [Pennsylvania](states/pennsylvania.md) (25), [North Carolina](states/north-carolina.md) (24), [Ohio](states/ohio.md) (24), [Arizona](states/arizona.md) (23), [Colorado](states/colorado.md) (18), [Georgia](states/georgia.md) (17), [Utah](states/utah.md) (14), [Minnesota](states/minnesota.md) (13), [Washington](states/washington.md) (13), [Tennessee](states/tennessee.md) (12), [Virginia](states/virginia.md) (12), [Michigan](states/michigan.md) (11), [New Jersey](states/new-jersey.md) (9), [South Carolina](states/south-carolina.md) (7), [Wisconsin](states/wisconsin.md) (6), [Iowa](states/iowa.md) (5), [Maryland](states/maryland.md) (5), [Nebraska](states/nebraska.md) (5), [District of Columbia](states/district-of-columbia.md) (4), [Indiana](states/indiana.md) (4), [Alabama](states/alabama.md) (3), [New Mexico](states/new-mexico.md) (3), [Oklahoma](states/oklahoma.md) (3), [Connecticut](states/connecticut.md) (2), [Idaho](states/idaho.md) (2), [Kansas](states/kansas.md) (2), [Louisiana](states/louisiana.md) (2), [Missouri](states/missouri.md) (2), [Nevada](states/nevada.md) (2), [New Hampshire](states/new-hampshire.md) (2), [West Virginia](states/west-virginia.md) (2), [Kentucky](states/kentucky.md) (1)
 
 ## By city
 
-[New York](cities/new-york.md) (109), [San Francisco](cities/san-francisco.md) (56), [Austin](cities/austin.md) (37), [Chicago](cities/chicago.md) (35), [Boston](cities/boston.md) (30), [Dallas-Fort Worth](cities/dallas-fort-worth.md) (23), [Phoenix](cities/phoenix.md) (21), [Denver](cities/denver.md) (18), [Los Angeles](cities/los-angeles.md) (17), [Atlanta](cities/atlanta.md) (16), [Salt Lake City](cities/salt-lake-city.md) (13), [Washington DC](cities/washington-dc.md) (13), [Philadelphia](cities/philadelphia.md) (12), [Raleigh-Durham](cities/raleigh-durham.md) (10), [Minneapolis](cities/minneapolis.md) (8), [Nashville](cities/nashville.md) (8), [Charlotte](cities/charlotte.md) (6), [Houston](cities/houston.md) (6), [Tampa](cities/tampa.md) (6), [Columbus](cities/columbus.md) (5), [Detroit](cities/detroit.md) (5), [Miami](cities/miami.md) (5), [Seattle](cities/seattle.md) (5)
+[New York](cities/new-york.md) (109), [San Francisco](cities/san-francisco.md) (56), [Austin](cities/austin.md) (37), [Chicago](cities/chicago.md) (35), [Boston](cities/boston.md) (30), [Dallas-Fort Worth](cities/dallas-fort-worth.md) (23), [Phoenix](cities/phoenix.md) (21), [Denver](cities/denver.md) (18), [Los Angeles](cities/los-angeles.md) (17), [Atlanta](cities/atlanta.md) (15), [Salt Lake City](cities/salt-lake-city.md) (13), [Washington DC](cities/washington-dc.md) (13), [Philadelphia](cities/philadelphia.md) (12), [Raleigh-Durham](cities/raleigh-durham.md) (10), [Minneapolis](cities/minneapolis.md) (8), [Nashville](cities/nashville.md) (8), [Charlotte](cities/charlotte.md) (6), [Houston](cities/houston.md) (6), [Tampa](cities/tampa.md) (6), [Columbus](cities/columbus.md) (5), [Detroit](cities/detroit.md) (5), [Miami](cities/miami.md) (5), [Seattle](cities/seattle.md) (5)
 
 ## Guides
 
@@ -42,7 +42,7 @@ The field is what the company sells.
 
 ## The newest jobs
 
-314 jobs, at most 5 of each company. The other 412 are on the pages by state above.
+314 jobs, at most 5 of each company. The other 410 are on the pages by state above.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -86,7 +86,6 @@ The field is what the company sells.
 | ZoomInfo | [Sales Development Representative I](https://salesjobs.now/jobs/sales-development-representative-i-bc683b28eac3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $25/hr | Dec 21 |
 | Videojet Technologies | [Digital Account Representative & Sales Development](https://salesjobs.now/jobs/digital-account-representative-sales-development-6335271aba00?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Wood Dale, IL | $27.60–$28.85/hr | Dec 21 |
 | Vanteo | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dad57e4db422?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | South Carolina |  | Dec 21 |
-| UserTesting | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3e1fbeb11a62?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Atlanta, GA |  | Dec 21 |
 | Trinity Logistics | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-29644bedd82b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Scottsdale, AZ |  | Dec 21 |
 | SPS Commerce | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dcfda2d8d3b2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Minneapolis, MN | $60,000/yr OTE | Dec 21 |
 | Protex AI | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-7e43d55c5cf5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $80,000/yr OTE | Dec 21 |
@@ -238,7 +237,6 @@ The field is what the company sells.
 | Cato Networks | [Enterprise SDR- West](https://salesjobs.now/jobs/enterprise-sdr-west-568ff935054d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States | $110,000/yr OTE | Nov 30 |
 | Pulley | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-de15fa6c66fb?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $70,000–$90,000/yr OTE | Nov 26 |
 | Publishing Concepts (PCI) | [Business Development Representative -Outside Sales](https://salesjobs.now/jobs/business-development-representative-outside-sales-66797f338807?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Dallas, TX |  | Nov 26 |
-| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 26 |
 | A-LIGN | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-01638e137e48?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Tampa, FL |  | Nov 26 |
 | Reachdesk | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2241cea9c184?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Brooklyn, NY | $72,000–$82,000/yr | Nov 25 |
 | Thomson Reuters | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-67d19e6cc0ae?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Eagan, MN | $75,600–$140,400/yr OTE | Nov 24 |
@@ -250,9 +248,9 @@ The field is what the company sells.
 | Pacvue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-15532c086c93?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$65,000/yr | Nov 23 |
 | Konecranes | [Sales Lead Development Representative - Springfield, OH](https://salesjobs.now/jobs/sales-lead-development-representative-springfield-oh-88fa1309cb29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Springfield, OH |  | Nov 23 |
 | Hoxhunt | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-99b1bbab5957?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Minneapolis, MN | $68,000–$74,000/yr | Nov 23 |
-| Evolution Motion Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Noblesville, IN |  | Nov 23 |
 | Dataiku | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5a85cb524bdd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $60,000–$90,000/yr | Nov 23 |
 | Dataiku | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-5180a5f351f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Denver, CO | $60,000–$90,000/yr | Nov 23 |
+| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 23 |
 | Ambient.ai | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-1073f840379e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Austin, TX) |  | Nov 23 |
 | Trustpilot | [Business Development Representative, Mid-Market](https://salesjobs.now/jobs/business-development-representative-mid-market-d05bc2867c72?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $47,000–$52,000/yr | Nov 20 |
 | Tractian | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-3a00974e4a31?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 20 |
@@ -278,7 +276,6 @@ The field is what the company sells.
 | City Wide Facility Solutions | [Sales Associate](https://salesjobs.now/jobs/sales-associate-b368ba258d25?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Hampton, FL |  | Nov 18 |
 | Canva | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-fcfe0e4e389b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 18 |
 | C.H. Robinson | [Sales Development Representative - RMS](https://salesjobs.now/jobs/sales-development-representative-rms-9df8d2fa590f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $18.23–$38.40/hr | Nov 18 |
-| Anderson Automotive Group | [Business Development Coordinator](https://salesjobs.now/jobs/business-development-coordinator-8cb4c91c586f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Fred Anderson Toyota of Charleston |  | Nov 18 |
 | Ziegler CAT | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-51d162d77173?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Bloomington, MN | $26.85–$32.21/hr | Nov 17 |
 | Sinclair | [Sales and Marketing Specialist - Business Development](https://salesjobs.now/jobs/sales-and-marketing-specialist-business-development-47f82bc0c64f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Green Bay, WI |  | Nov 17 |
 | Ruhrpumpen | [Aftermarket Business Development Specialist](https://salesjobs.now/jobs/aftermarket-business-development-specialist-9ddc0f4fe4e7?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Houston, TX |  | Nov 17 |
@@ -360,6 +357,9 @@ The field is what the company sells.
 | Planful | [Sales Development Representative, Scottsdale](https://salesjobs.now/jobs/sales-development-representative-scottsdale-1abbef304d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Scottsdale, AZ | $50,000/yr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-00163d2a3f81?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Westbury, NY | $17/hr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-4eb2986d4d75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Commack, NY | $17/hr | Nov 10 |
+| Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
+| Cook's Pest Control | [Sales Specialist - Corporate Office](https://salesjobs.now/jobs/sales-specialist-corporate-office-6df2b6c310bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Decatur, AL |  | Nov 10 |
+| Cengage | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-7476518e9a2e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Ohio | $25,000/yr | Nov 10 |
 
 ## Missing a company, or is a job closed?
 

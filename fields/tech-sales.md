@@ -1,17 +1,17 @@
 ---
 title: "Tech sales jobs"
-description: "424 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
+description: "423 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
 ---
 
 # Tech sales jobs
 
-**424 open at 303 companies, newest first. Updated Dec 31, 2026.**
+**423 open at 302 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
 [All US sales development jobs](../README.md) · [Other fields](../README.md#by-field)
 
-Jobs 1 to 200 of 424 · [Next](tech-sales-page-2.md)
+Jobs 1 to 200 of 423 · [Next](tech-sales-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -35,7 +35,6 @@ Jobs 1 to 200 of 424 · [Next](tech-sales-page-2.md)
 | ZoomInfo | [Sales Development Representative III](https://salesjobs.now/jobs/sales-development-representative-iii-1b573fc0f39b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $28.85/hr | Dec 21 |
 | ZoomInfo | [Sales Development Representative II](https://salesjobs.now/jobs/sales-development-representative-ii-baae70cbdf08?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $26.59/hr | Dec 21 |
 | ZoomInfo | [Sales Development Representative I](https://salesjobs.now/jobs/sales-development-representative-i-bc683b28eac3?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Bethesda, MD and 2 more places | $25/hr | Dec 21 |
-| UserTesting | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-3e1fbeb11a62?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Atlanta, GA |  | Dec 21 |
 | SPS Commerce | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dcfda2d8d3b2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Minneapolis, MN | $60,000/yr OTE | Dec 21 |
 | Protex AI | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-7e43d55c5cf5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $80,000/yr OTE | Dec 21 |
 | Omnea | [Founding Enterprise GTM Associate, Tech](https://salesjobs.now/jobs/founding-enterprise-gtm-associate-tech-f81b48674579?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | New York | $130,000–$180,000/yr OTE | Dec 21 |
@@ -215,5 +214,6 @@ Jobs 1 to 200 of 424 · [Next](tech-sales-page-2.md)
 | Horizon3.ai | [Sales Development Representative, Chicago](https://salesjobs.now/jobs/sales-development-representative-chicago-4549c3cfbf79?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $80,000–$85,000/yr OTE | Oct 31 |
 | Global Payments | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6f7b326c2be9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Cincinnati, OH |  | Oct 31 |
 | F5 | [Business Development Representative I (Flex Role)](https://salesjobs.now/jobs/business-development-representative-i-flex-role-b0fc41980a02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Oct 31 |
+| EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-3d177c96372e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr OTE | Oct 31 |
 
-Jobs 1 to 200 of 424 · [Next](tech-sales-page-2.md)
+Jobs 1 to 200 of 423 · [Next](tech-sales-page-2.md)

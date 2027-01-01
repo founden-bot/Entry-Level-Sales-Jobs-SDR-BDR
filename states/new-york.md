@@ -5,7 +5,7 @@ description: "114 openings at Ramp, PJ Fitzpatrick, Rilla and others. SDR and BD
 
 # SDR and BDR jobs in New York
 
-**114 open at 96 companies, newest first. Updated Dec 31, 2026.**
+**114 open at 96 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/new-york-state?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 

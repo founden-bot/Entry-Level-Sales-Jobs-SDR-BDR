@@ -5,7 +5,7 @@ description: "97 open industrial and distribution sales jobs, at Arrive Logistic
 
 # Industrial and distribution sales jobs
 
-**97 open at 58 companies, newest first. Updated Dec 31, 2026.**
+**97 open at 58 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -45,7 +45,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-102440fc66ff?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Union, SC | $770–$1,350/wk | Nov 30 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |
 | Konecranes | [Sales Lead Development Representative - Springfield, OH](https://salesjobs.now/jobs/sales-lead-development-representative-springfield-oh-88fa1309cb29?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Springfield, OH |  | Nov 23 |
-| Evolution Motion Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Noblesville, IN |  | Nov 23 |
 | Sunbelt Rentals | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Grapevine, TX | $44,472–$61,149/yr | Nov 19 |
 | Imperial Brady | [Inside Sales Representative](https://salesjobs.now/jobs/inside-sales-representative-ff31f29a4c40?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Glenview, IL | $52,000–$55,000/yr | Nov 18 |
 | C.H. Robinson | [Sales Development Representative - RMS](https://salesjobs.now/jobs/sales-development-representative-rms-9df8d2fa590f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $18.23–$38.40/hr | Nov 18 |
@@ -77,6 +76,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Echo Global Logistics | [Sales Development Representative - Nashville](https://salesjobs.now/jobs/sales-development-representative-nashville-2778b13d5883?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Nashville, TN | $50,000/yr | Oct 20 |
 | Expeditors | [Business Development Executive](https://salesjobs.now/jobs/business-development-executive-2f8615e660a6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Columbus, OH |  | Oct 19 |
 | The Kendall Group | [Sales Development Associate - Merlo Energy](https://salesjobs.now/jobs/sales-development-associate-merlo-energy-ccff5b2b645e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Cincinnati, OH |  | Oct 16 |
+| Evolution Motion Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Noblesville, IN |  | Oct 13 |
 | Renuity | [Entry Level Sales Representative](https://salesjobs.now/jobs/entry-level-sales-representative-f8260f0c87aa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Rochester, NY | $20/hr | Oct 12 |
 | Renuity | [Entry Level Sales Representative](https://salesjobs.now/jobs/entry-level-sales-representative-d6408e1b0b56?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Davenport, IA | $20/hr | Oct 12 |
 | Renuity | [Entry Level Sales Representative](https://salesjobs.now/jobs/entry-level-sales-representative-7f31587946de?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Knoxville, TN | $20/hr | Oct 12 |
