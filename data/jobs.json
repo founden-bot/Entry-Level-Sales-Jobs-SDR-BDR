@@ -4,6 +4,51 @@
  "updated": "2027-01-01",
  "jobs": [
   {
+   "company": "Long of Chattanooga",
+   "title": "Business Development Representative",
+   "places": [
+    "Chattanooga, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "cities": [],
+   "fields": [
+    "car sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/business-development-representative-011732f89a46?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
+  },
+  {
+   "company": "TrueBlue",
+   "title": "Business Development Representative",
+   "places": [
+    "Atlanta, GA",
+    "Marietta, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "cities": [
+    "Atlanta"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$60,000–$72,000/yr",
+   "season": null,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/business-development-representative-f84f8b5743da?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+  },
+  {
    "company": "TrueBlue",
    "title": "Business Development Representative",
    "places": [
@@ -169,25 +214,6 @@
    "season": null,
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/business-development-representative-8d3c192f939b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "TrueBlue",
-   "title": "Business Development Representative",
-   "places": [
-    "Aurora, CO"
-   ],
-   "states": [
-    "CO"
-   ],
-   "cities": [
-    "Denver"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$60,000–$72,000/yr",
-   "season": null,
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/business-development-representative-93cad43c262c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
   },
   {
    "company": "Pace Analytical",
@@ -548,6 +574,31 @@
    ],
    "cuts": [
     "no-degree"
+   ]
+  },
+  {
+   "company": "Thomson Reuters",
+   "title": "Business Development Representative",
+   "places": [
+    "Eagan, MN"
+   ],
+   "states": [
+    "MN"
+   ],
+   "cities": [
+    "Minneapolis"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$66,500–$123,500/yr OTE",
+   "season": null,
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/business-development-representative-2fb91ee5cb35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No sales experience needed"
+   ],
+   "cuts": [
+    "newcomers"
    ]
   },
   {
@@ -1452,7 +1503,7 @@
     "fintech sales"
    ],
    "kind": "sales-development",
-   "pay": "$70,000–$90,000/yr",
+   "pay": "$75,000–$90,000/yr",
    "season": null,
    "posted": "2026-12-20",
    "url": "https://salesjobs.now/jobs/gtm-associate-d55c124bf501?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
@@ -4774,6 +4825,32 @@
    ]
   },
   {
+   "company": "Ciocca Automotive",
+   "title": "Automotive Business Development Agent - Sales (Call Center)",
+   "places": [
+    "York, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial sales",
+    "car sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
+  },
+  {
    "company": "A-LIGN",
    "title": "Business Development Representative",
    "places": [
@@ -5038,6 +5115,33 @@
    ]
   },
   {
+   "company": "Evolution Motion Solutions",
+   "title": "Sales Development Representative",
+   "places": [
+    "Noblesville, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [
+    "Indianapolis"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed"
+   ],
+   "cuts": [
+    "no-degree"
+   ]
+  },
+  {
    "company": "Dataiku",
    "title": "Business Development Representative",
    "places": [
@@ -5078,32 +5182,6 @@
    "season": null,
    "posted": "2026-11-23",
    "url": "https://salesjobs.now/jobs/business-development-representative-5180a5f351f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
-  },
-  {
-   "company": "Ciocca Automotive",
-   "title": "Automotive Business Development Agent - Sales (Call Center)",
-   "places": [
-    "York, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial sales",
-    "car sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-23",
-   "url": "https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
   },
   {
    "company": "Ambient.ai",
@@ -6712,7 +6790,7 @@
    "company": "Summit BHC",
    "title": "Business Development Representative",
    "places": [
-    "Remote (Stone River Recovery Center)"
+    "Stone River Recovery Center"
    ],
    "states": [],
    "cities": [],
@@ -6723,10 +6801,7 @@
    "pay": null,
    "season": null,
    "posted": "2026-11-16",
-   "url": "https://salesjobs.now/jobs/business-development-representative-65a71c0ada95?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "cuts": [
-    "remote"
-   ]
+   "url": "https://salesjobs.now/jobs/business-development-representative-65a71c0ada95?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
   },
   {
    "company": "SAP",
@@ -7331,36 +7406,6 @@
    "season": null,
    "posted": "2026-11-12",
    "url": "https://salesjobs.now/jobs/business-development-representative-boston-ma-based-a742dd6da330?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
-   "company": "Dynamic EcoHome",
-   "title": "Inside Sales Representative – Energy Solutions (Paid Training | Uncapped Commission)",
-   "places": [
-    "Richardson, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "Dallas-Fort Worth"
-   ],
-   "fields": [
-    "industrial sales",
-    "solar sales",
-    "in-home sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$500/wk",
-   "season": null,
-   "posted": "2026-11-12",
-   "url": "https://salesjobs.now/jobs/inside-sales-representative-energy-solutions-paid-training-uncapped-commission-69934abc9920?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
    "facts": [
     "No degree listed"
    ],
@@ -9200,7 +9245,7 @@
     "SaaS sales"
    ],
    "kind": "sales-development",
-   "pay": "$70,000–$75,000/yr",
+   "pay": "$70,000–$75,000/yr OTE",
    "season": null,
    "posted": "2026-10-30",
    "url": "https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
@@ -10847,33 +10892,6 @@
    "season": null,
    "posted": "2026-10-13",
    "url": "https://salesjobs.now/jobs/sales-development-representative-sdr-agency-eafca21de620?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
-   "facts": [
-    "No degree listed"
-   ],
-   "cuts": [
-    "no-degree"
-   ]
-  },
-  {
-   "company": "Evolution Motion Solutions",
-   "title": "Sales Development Representative",
-   "places": [
-    "Noblesville, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [
-    "Indianapolis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-13",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-39bc62277da6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
    "facts": [
     "No degree listed"
    ],

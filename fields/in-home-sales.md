@@ -1,11 +1,11 @@
 ---
 title: "In-home sales jobs"
-description: "18 open in-home sales jobs, at PJ Fitzpatrick, Southern National Roofing, Sunrun and others. Updated every day."
+description: "17 open in-home sales jobs, at PJ Fitzpatrick, Southern National Roofing, Sunrun and others. Updated every day."
 ---
 
 # In-home sales jobs
 
-**18 open at 8 companies, newest first. Updated Jan 1, 2027.**
+**17 open at 7 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -21,7 +21,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Sunrun | [CA Street Sales Scheduler](https://salesjobs.now/jobs/ca-street-sales-scheduler-e8efc95afc3f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Camarillo, CA | $75,000–$185,000/yr | Dec 14 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-102440fc66ff?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Union, SC | $770–$1,350/wk | Nov 30 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-eec35a93688f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Raleigh, NC | $770–$1,350/wk | Nov 30 |
-| Dynamic EcoHome | [Inside Sales Representative – Energy Solutions (Paid Training / Uncapped Commission)](https://salesjobs.now/jobs/inside-sales-representative-energy-solutions-paid-training-uncapped-commission-69934abc9920?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richardson, TX | $500/wk | Nov 12 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-00163d2a3f81?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Westbury, NY | $17/hr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-4eb2986d4d75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Commack, NY | $17/hr | Nov 10 |
 | Southern National Roofing | [Field Inspector](https://salesjobs.now/jobs/field-inspector-00de9a80abaa?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Sumter, SC | $770–$1,350/wk | Nov 4 |

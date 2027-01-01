@@ -1,11 +1,11 @@
 ---
 title: "Remote SDR and BDR jobs in the US"
-description: "93 openings. A remote role can still require you to live in a particular state or territory."
+description: "92 openings. A remote role can still require you to live in a particular state or territory."
 ---
 
 # Remote SDR and BDR jobs in the US
 
-**93 open jobs. Updated Jan 1, 2027.**
+**92 open jobs. Updated Jan 1, 2027.**
 
 A remote role can still require you to live in a particular state or territory.
 
@@ -53,7 +53,6 @@ A remote role can still require you to live in a particular state or territory.
 | Chainguard | [Federal Business Development Representative](https://salesjobs.now/jobs/federal-business-development-representative-d06326a1cc5a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Washington, DC) | $100,000/yr OTE | Nov 17 |
 | Cetera Financial Group | [Demand Center Outbound Sales Specialist](https://salesjobs.now/jobs/demand-center-outbound-sales-specialist-0889c8c4f4e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $75,000/yr | Nov 17 |
 | Bask Health | [Sales Development Representative, Entry Level](https://salesjobs.now/jobs/sales-development-representative-entry-level-3a1721549f42?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Nov 17 |
-| Summit BHC | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-65a71c0ada95?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Stone River Recovery Center) |  | Nov 16 |
 | Forward Financing | [Customer Engagement Representative (Business Development Representative)](https://salesjobs.now/jobs/customer-engagement-representative-business-development-representative-9401f4a3924a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$58,000/yr | Nov 16 |
 | Headway | [Business Development Representative, Provider Sales](https://salesjobs.now/jobs/business-development-representative-provider-sales-c7db9cc50b75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $49,600–$65,000/yr | Nov 13 |
 | AESSEAL | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-9ecea0e4de35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Minnesota) |  | Nov 10 |
@@ -68,7 +67,7 @@ A remote role can still require you to live in a particular state or territory.
 | Zoom | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote (Massachusetts) | $56,500–$105,900/yr | Oct 31 |
 | ClassPass | [Corporate Sales Development Representative](https://salesjobs.now/jobs/corporate-sales-development-representative-8e71c0576594?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Remote | $33,750–$45,000/yr | Oct 31 |
 | Wolters Kluwer | [Sales & Business Development Representative](https://salesjobs.now/jobs/sales-business-development-representative-698c202e73d4?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Georgia) | $57,400–$98,350/yr | Oct 30 |
-| Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr | Oct 30 |
+| Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr OTE | Oct 30 |
 | Defense Unicorns | [Business Development Representative - USMC](https://salesjobs.now/jobs/business-development-representative-usmc-f3124bfccbb0?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Oct 30 |
 | HUD | [Sales Development Representative - Remote (PT)](https://salesjobs.now/jobs/sales-development-representative-remote-pt-54e5d903846a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $60,000–$90,000/yr | Oct 29 |
 | AlwaysHired | [Remote SDR](https://salesjobs.now/jobs/remote-sdr-ec8793b67926?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $55,000/yr | Oct 29 |

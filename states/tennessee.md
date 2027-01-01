@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Tennessee"
-description: "12 openings at Apex Restoration DKI, TrueBlue, Billtrust and others. SDR and BDR jobs in Tennessee. Updated every day."
+description: "13 openings at Apex Restoration DKI, TrueBlue, Billtrust and others. SDR and BDR jobs in Tennessee. Updated every day."
 ---
 
 # SDR and BDR jobs in Tennessee
 
-**12 open at 10 companies, newest first. Updated Jan 1, 2027.**
+**13 open at 11 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/tennessee?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Long of Chattanooga | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-011732f89a46?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chattanooga, TN |  | Jan 1 |
 | TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ca0cb794294b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $60,000–$72,000/yr | Dec 30 |
 | TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-f40c2bb8c44a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Memphis, TN | $60,000–$72,000/yr | Dec 30 |
 | Generac | [Sales Development Representative (Entry Level)](https://salesjobs.now/jobs/sales-development-representative-entry-level-c03e47acfc1f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Nashville, TN | $53,000/yr | Dec 7 |

@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Texas"
-description: "75 openings at Cloudflare, Ping Identity, Restaurant365 and others. SDR and BDR jobs in Texas. Updated every day."
+description: "74 openings at Cloudflare, Ping Identity, Restaurant365 and others. SDR and BDR jobs in Texas. Updated every day."
 ---
 
 # SDR and BDR jobs in Texas
 
-**75 open at 68 companies, newest first. Updated Jan 1, 2027.**
+**74 open at 67 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/texas?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -41,7 +41,6 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Talkdesk | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-ac2cbc555782?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $80,000/yr OTE | Nov 13 |
 | Thredd | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6580a86a4323?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX |  | Nov 12 |
 | Tapcheck | [Business Development Representative 1](https://salesjobs.now/jobs/business-development-representative-1-428979c5daa1?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Plano, TX |  | Nov 12 |
-| Dynamic EcoHome | [Inside Sales Representative – Energy Solutions (Paid Training / Uncapped Commission)](https://salesjobs.now/jobs/inside-sales-representative-energy-solutions-paid-training-uncapped-commission-69934abc9920?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Richardson, TX | $500/wk | Nov 12 |
 | Tax Relief Advocates | [Inside Sales Representative](https://salesjobs.now/jobs/inside-sales-representative-3d8a8533bb83?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $21–$46/hr | Nov 10 |
 | Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
 | HCSS | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c37960cda430?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Sugar Land, TX |  | Nov 9 |

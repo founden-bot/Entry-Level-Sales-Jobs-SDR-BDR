@@ -1,11 +1,11 @@
 ---
 title: "Car sales jobs"
-description: "17 open car sales jobs, at Mills Auto Group, Ciocca Automotive, Edwards Auto Group and others. Updated every day."
+description: "18 open car sales jobs, at Mills Auto Group, Ciocca Automotive, Edwards Auto Group and others. Updated every day."
 ---
 
 # Car sales jobs
 
-**17 open at 9 companies, newest first. Updated Jan 1, 2027.**
+**18 open at 10 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -13,10 +13,11 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Long of Chattanooga | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-011732f89a46?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chattanooga, TN |  | Jan 1 |
 | Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-2960f6f76b5f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Muncy, PA |  | Dec 16 |
 | Lithia & Driveway | [Business Development Center Representative](https://salesjobs.now/jobs/business-development-center-representative-ea0f7e6b962c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Jacksonville, FL | $15.00/hr | Dec 15 |
 | Ciocca Automotive | [Appointment Coordinator - Business Development Center](https://salesjobs.now/jobs/appointment-coordinator-business-development-center-2254ac2120ab?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Allentown, PA | $40,000–$50,000/yr | Dec 8 |
-| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 23 |
+| Ciocca Automotive | [Automotive Business Development Agent - Sales (Call Center)](https://salesjobs.now/jobs/automotive-business-development-agent-sales-call-center-c9ccc1b55784?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | York, PA |  | Nov 26 |
 | Mills Auto Group | [Internet Sales/BDC Rep \*5 day workweek NO SUNDAYS!\*](https://salesjobs.now/jobs/internet-sales-bdc-rep-5-day-workweek-no-sundays-8fabb15751e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Gastonia, NC |  | Nov 17 |
 | Mills Auto Group | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-18d4a91f8242?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Smithfield, NC |  | Nov 17 |
 | Mills Auto Group | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-394b184884f6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Newport News, VA |  | Nov 17 |

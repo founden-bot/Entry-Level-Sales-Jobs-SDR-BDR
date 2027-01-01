@@ -1,11 +1,11 @@
 ---
 title: "First sales jobs"
-description: "40 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
+description: "41 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
 ---
 
 # First sales jobs
 
-**40 open jobs. Updated Jan 1, 2027.**
+**41 open jobs. Updated Jan 1, 2027.**
 
 The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts.
 
@@ -18,6 +18,7 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | Overjet | [Sales Development Representative (West Palm Beach, FL based)](https://salesjobs.now/jobs/sales-development-representative-west-palm-beach-fl-based-62342737406b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | West Palm Beach, FL | $60,000–$65,000/yr | Dec 28 |
 | Motorola Solutions | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-5db3a6497923?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Chicago, IL | $48,000–$52,000/yr | Dec 28 |
 | Coram | [Sales Developement Representative (Entry-Level Tech Sales)](https://salesjobs.now/jobs/sales-developement-representative-entry-level-tech-sales-878d7e6056cf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Scottsdale, AZ |  | Dec 28 |
+| Thomson Reuters | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2fb91ee5cb35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Eagan, MN | $66,500–$123,500/yr OTE | Dec 24 |
 | City Wide Facility Solutions | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-2a76ea771f8d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Kent, WA | $50,000–$55,000/yr | Dec 24 |
 | Slide | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b356bfc79526?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Orange, CA | $40,000–$50,000/yr | Dec 23 |
 | NEXT Door & Window | [Outbound Call Center Representative/Inside Sales](https://salesjobs.now/jobs/outbound-call-center-representative-inside-sales-bf97dbb8d923?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Burr Ridge, IL | $21–$25/hr | Dec 22 |
@@ -30,7 +31,7 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | Epicor | [Business Development Representative / Distribution](https://salesjobs.now/jobs/business-development-representative-distribution-32d92d1cf7a6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Minneapolis, MN | $46,000–$70,000/yr | Dec 21 |
 | Ayers Basement Systems | [Inside Sales Coordinator](https://salesjobs.now/jobs/inside-sales-coordinator-06d31a138f45?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Lansing, MI | $65,000–$85,000/yr | Dec 21 |
 | Prometheus Group | [Business Development Representatitive](https://salesjobs.now/jobs/business-development-representatitive-6c469c4a9e10?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Raleigh, NC |  | Dec 20 |
-| Meow | [GTM Associate](https://salesjobs.now/jobs/gtm-associate-d55c124bf501?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | New York, NY | $70,000–$90,000/yr | Dec 20 |
+| Meow | [GTM Associate](https://salesjobs.now/jobs/gtm-associate-d55c124bf501?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | New York, NY | $75,000–$90,000/yr | Dec 20 |
 | BCM One | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-07fbb2c464bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Blue Bell, PA |  | Dec 20 |
 | Umdasch Group | [Associate Account Manager, Sales Development](https://salesjobs.now/jobs/associate-account-manager-sales-development-626658251032?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Kenilworth, NJ | $85,000–$105,000/yr | Dec 18 |
 | Howden | [Business Development Analyst](https://salesjobs.now/jobs/business-development-analyst-11a334f7ca79?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | WeWork, NY | $85,000–$110,000/yr | Dec 18 |

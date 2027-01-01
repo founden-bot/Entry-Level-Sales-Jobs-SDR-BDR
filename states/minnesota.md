@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Minnesota"
-description: "13 openings at Camping World, SAP, AESSEAL and others. SDR and BDR jobs in Minnesota. Updated every day."
+description: "14 openings at Camping World, SAP, Thomson Reuters and others. SDR and BDR jobs in Minnesota. Updated every day."
 ---
 
 # SDR and BDR jobs in Minnesota
 
-**13 open at 10 companies, newest first. Updated Jan 1, 2027.**
+**14 open at 10 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/minnesota?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Thomson Reuters | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-2fb91ee5cb35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Eagan, MN | $66,500–$123,500/yr OTE | Dec 24 |
 | SPS Commerce | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dcfda2d8d3b2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Minneapolis, MN | $60,000/yr OTE | Dec 21 |
 | Epicor | [Business Development Representative / Distribution](https://salesjobs.now/jobs/business-development-representative-distribution-32d92d1cf7a6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Minneapolis, MN | $46,000–$70,000/yr | Dec 21 |
 | Thomson Reuters | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-67d19e6cc0ae?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Eagan, MN | $75,600–$140,400/yr OTE | Nov 24 |

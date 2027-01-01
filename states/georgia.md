@@ -1,11 +1,11 @@
 ---
 title: "SDR and BDR jobs in Georgia"
-description: "17 openings at Crunchtime, SAP, Apex Restoration DKI and others. SDR and BDR jobs in Georgia. Updated every day."
+description: "18 openings at Crunchtime, SAP, Apex Restoration DKI and others. SDR and BDR jobs in Georgia. Updated every day."
 ---
 
 # SDR and BDR jobs in Georgia
 
-**17 open at 14 companies, newest first. Updated Jan 1, 2027.**
+**18 open at 15 companies, newest first. Updated Jan 1, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/georgia?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -13,6 +13,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| TrueBlue | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-f84f8b5743da?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Atlanta, GA and 1 more place | $60,000–$72,000/yr | Dec 31 |
 | Rev.io | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-dfe8757ca88f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Atlanta, GA | $40,000/yr | Dec 30 |
 | Umdasch Group | [Associate Account Manager, Sales Development](https://salesjobs.now/jobs/associate-account-manager-sales-development-24470e524649?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Lawrenceville, GA |  | Dec 18 |
 | Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Atlanta, GA | $45,000–$55,000/yr | Dec 18 |

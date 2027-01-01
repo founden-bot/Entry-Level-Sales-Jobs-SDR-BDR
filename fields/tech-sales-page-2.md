@@ -15,7 +15,7 @@ Jobs 201 to 400 of 423 · [Previous](tech-sales.md) · [Next](tech-sales-page-3.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr | Oct 30 |
+| Wildix | [Business Development Representative (retail) - USA, Remote](https://salesjobs.now/jobs/business-development-representative-retail-usa-remote-320988aa7453?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Chicago, IL) | $70,000–$75,000/yr OTE | Oct 30 |
 | Vercel | [Technical Business Development Representative](https://salesjobs.now/jobs/technical-business-development-representative-468d610e601a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA and 2 more places | $90,000–$97,000/yr OTE | Oct 30 |
 | OpenGov | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-da85e25a7408?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | San Francisco, CA | $65,000–$75,000/yr | Oct 30 |
 | MaintainX | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-4783c644219e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Denver, CO | $61,250–$67,550/yr | Oct 30 |
