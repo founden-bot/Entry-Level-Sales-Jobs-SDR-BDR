@@ -1,11 +1,11 @@
 ---
 title: "Remote SDR and BDR jobs in the US"
-description: "92 openings. A remote role can still require you to live in a particular state or territory."
+description: "94 openings. A remote role can still require you to live in a particular state or territory."
 ---
 
 # Remote SDR and BDR jobs in the US
 
-**92 open jobs. Updated Jan 1, 2027.**
+**94 open jobs. Updated Jan 2, 2027.**
 
 A remote role can still require you to live in a particular state or territory.
 
@@ -25,6 +25,7 @@ A remote role can still require you to live in a particular state or territory.
 | Brown & Brown | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-d2d4ae8e1a28?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$60,000/yr | Dec 18 |
 | Vendelux | [SDR, Cold Call Specialist - Orlando, FL](https://salesjobs.now/jobs/sdr-cold-call-specialist-orlando-fl-85d82775e579?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Orlando, FL) | $50,000–$63,000/yr | Dec 16 |
 | Vendelux | [SDR, Cold Call Specialist - Atlanta, GA](https://salesjobs.now/jobs/sdr-cold-call-specialist-atlanta-ga-ff4f4b63785d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Atlanta, GA) | $50,000–$63,000/yr | Dec 16 |
+| Equip Health | [Admissions Inquiry Representative (Part-Time)](https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $24/hr | Dec 15 |
 | Oyster | [Business Development Representative (Americas)](https://salesjobs.now/jobs/business-development-representative-americas-e328b2d2aae6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Dec 11 |
 | iSpeedToLead | [Sales Setter](https://salesjobs.now/jobs/sales-setter-b45ece1165fd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Dec 10 |
 | RxVantage | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-44f0a1bf225d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote |  | Dec 10 |
@@ -56,6 +57,7 @@ A remote role can still require you to live in a particular state or territory.
 | Forward Financing | [Customer Engagement Representative (Business Development Representative)](https://salesjobs.now/jobs/customer-engagement-representative-business-development-representative-9401f4a3924a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$58,000/yr | Nov 16 |
 | Headway | [Business Development Representative, Provider Sales](https://salesjobs.now/jobs/business-development-representative-provider-sales-c7db9cc50b75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $49,600–$65,000/yr | Nov 13 |
 | AESSEAL | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-9ecea0e4de35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Minnesota) |  | Nov 10 |
+| Vonage | [Inbound Sales Development Representative (SDR) - CCaaS/UCaaS](https://salesjobs.now/jobs/inbound-sales-development-representative-sdr-ccaas-ucaas-acf0d64c909c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,280–$59,500/yr | Nov 9 |
 | Dodge Construction Network | [Sales Development Representative (Evergreen)](https://salesjobs.now/jobs/sales-development-representative-evergreen-e8fadc6c2c52?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Nov 9 |
 | CertiK | [Web3 Business Development](https://salesjobs.now/jobs/web3-business-development-4aacfae2d732?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$90,000/yr | Nov 9 |
 | Brown & Brown | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-394a1c57fb78?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote (Michigan) |  | Nov 7 |

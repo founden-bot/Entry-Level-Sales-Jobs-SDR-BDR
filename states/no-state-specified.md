@@ -1,11 +1,11 @@
 ---
 title: "US sales development jobs without a stated location"
-description: "95 openings at AlwaysHired, Defense Unicorns, Summit BHC and others. US sales development jobs without a stated location. Updated every day."
+description: "97 openings at AlwaysHired, Defense Unicorns, Summit BHC and others. US sales development jobs without a stated location. Updated every day."
 ---
 
 # US sales development jobs without a stated location
 
-**95 open at 80 companies, newest first. Updated Jan 1, 2027.**
+**97 open at 82 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 
@@ -26,6 +26,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Cyncly | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-3e35bceff335?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Remote | $52,500/yr | Dec 18 |
 | Brown & Brown | [Business Development Specialist](https://salesjobs.now/jobs/business-development-specialist-d2d4ae8e1a28?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $55,000–$60,000/yr | Dec 18 |
 | Avalara | [Account Development Representative](https://salesjobs.now/jobs/account-development-representative-c4fdfa3485c5?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States |  | Dec 16 |
+| Equip Health | [Admissions Inquiry Representative (Part-Time)](https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $24/hr | Dec 15 |
 | Oyster | [Business Development Representative (Americas)](https://salesjobs.now/jobs/business-development-representative-americas-e328b2d2aae6?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Dec 11 |
 | iSpeedToLead | [Sales Setter](https://salesjobs.now/jobs/sales-setter-b45ece1165fd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote |  | Dec 10 |
 | RxVantage | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-44f0a1bf225d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote |  | Dec 10 |
@@ -57,6 +58,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Tyler Technologies | [Business Development Representative - ERP Pro](https://salesjobs.now/jobs/business-development-representative-erp-pro-9fc61d22e254?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | United States |  | Nov 13 |
 | Headway | [Business Development Representative, Provider Sales](https://salesjobs.now/jobs/business-development-representative-provider-sales-c7db9cc50b75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $49,600–$65,000/yr | Nov 13 |
 | ProsperOps (Flexera) | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-aa9bd941d34a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States |  | Nov 10 |
+| Vonage | [Inbound Sales Development Representative (SDR) - CCaaS/UCaaS](https://salesjobs.now/jobs/inbound-sales-development-representative-sdr-ccaas-ucaas-acf0d64c909c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,280–$59,500/yr | Nov 9 |
 | Dodge Construction Network | [Sales Development Representative (Evergreen)](https://salesjobs.now/jobs/sales-development-representative-evergreen-e8fadc6c2c52?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,000/yr | Nov 9 |
 | CertiK | [Web3 Business Development](https://salesjobs.now/jobs/web3-business-development-4aacfae2d732?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote | $50,000–$90,000/yr | Nov 9 |
 | ProsperOps (Flexera) | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d138a0449742?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Home-United States |  | Nov 8 |

@@ -1,11 +1,11 @@
 ---
 title: "Medical sales jobs"
-description: "25 open medical sales jobs, at Summit BHC, The Treetop ABA, Dandy and others. Updated every day."
+description: "26 open medical sales jobs, at Summit BHC, The Treetop ABA, Dandy and others. Updated every day."
 ---
 
 # Medical sales jobs
 
-**25 open at 16 companies, newest first. Updated Jan 1, 2027.**
+**26 open at 17 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -18,6 +18,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | PCI Pharma Services | [Associate Business Development Executive (Commercial Services)](https://salesjobs.now/jobs/associate-business-development-executive-commercial-services-0a774474c122?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Philadelphia, PA |  | Dec 19 |
 | AirSculpt | [Appointment Coordinator - Houston](https://salesjobs.now/jobs/appointment-coordinator-houston-07b4fd681baf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Houston, TX | $21–$22/hr | Dec 18 |
 | Privia Health | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-e2388726af45?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Arlington, VA | $21.16–$26.45/hr | Dec 17 |
+| Equip Health | [Admissions Inquiry Representative (Part-Time)](https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $24/hr | Dec 15 |
 | M3 USA | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2ea05f8b4d4c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote |  | Dec 9 |
 | Summit BHC | [Business Development Representative-Des Moines](https://salesjobs.now/jobs/business-development-representative-des-moines-11d29e1cf86a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | St. Gregory Recovery Center |  | Dec 4 |
 | Summit BHC | [Business Development Rep - Tucson, AZ](https://salesjobs.now/jobs/business-development-rep-tucson-az-37838a3cd194?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Tucson, AZ |  | Nov 23 |

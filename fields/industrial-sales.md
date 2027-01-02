@@ -5,7 +5,7 @@ description: "9 open industrial sales jobs, at Ciocca Automotive, McCarthy Auto 
 
 # Industrial sales jobs
 
-**9 open at 7 companies, newest first. Updated Jan 1, 2027.**
+**9 open at 7 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

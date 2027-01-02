@@ -5,7 +5,7 @@ description: "15 open media sales jobs, at Sinclair, Life Science Connect, Bisno
 
 # Media sales jobs
 
-**15 open at 10 companies, newest first. Updated Jan 1, 2027.**
+**15 open at 10 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

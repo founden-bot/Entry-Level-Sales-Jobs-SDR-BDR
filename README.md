@@ -2,9 +2,9 @@
 
 Sales development representatives (SDRs) and business development representatives (BDRs) find potential customers and set up conversations. Browse US openings by state, city or industry.
 
-**725 open jobs at 469 companies in the US. Updated Jan 1, 2027.**
+**727 open jobs at 471 companies in the US. Updated Jan 2, 2027.**
 
-[SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) reads the companies' own careers pages every day and this list follows once a day. Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. Pay is shown only where the posting states it (494 of them do).
+[SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) reads the companies' own careers pages every day and this list follows once a day. Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. Pay is shown only where the posting states it (496 of them do).
 
 These roles have entry-level titles. The qualifications we read either give no number of years or explicitly welcome people new to sales. Some employers still want related experience.
 
@@ -15,19 +15,19 @@ These roles have entry-level titles. The qualifications we read either give no n
 
 ## Shortlists
 
-- [First sales jobs](filters/newcomers.md) (41)
-- [Remote SDR and BDR jobs in the US](filters/remote.md) (92)
-- [US jobs with no degree listed](filters/no-degree.md) (451)
+- [First sales jobs](filters/newcomers.md) (42)
+- [Remote SDR and BDR jobs in the US](filters/remote.md) (94)
+- [US jobs with no degree listed](filters/no-degree.md) (452)
 
 ## By field
 
-[Tech sales](fields/tech-sales.md) (423), [SaaS sales](fields/saas-sales.md) (126), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (96), [Fintech sales](fields/fintech-sales.md) (66), [Cybersecurity sales](fields/cybersecurity-sales.md) (58), [AI sales](fields/ai-sales.md) (37), [Cloud sales](fields/cloud-sales.md) (34), [Construction sales](fields/construction-sales.md) (28), [Logistics sales](fields/logistics-sales.md) (26), [Medical sales](fields/medical-sales.md) (25), [Car sales](fields/car-sales.md) (18), [In-home sales](fields/in-home-sales.md) (17), [Media sales](fields/media-sales.md) (15), [Insurance sales](fields/insurance-sales.md) (11), [Public sector sales](fields/public-sector-sales.md) (10), [Industrial sales](fields/industrial-sales.md) (9)
+[Tech sales](fields/tech-sales.md) (424), [SaaS sales](fields/saas-sales.md) (126), [Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (96), [Fintech sales](fields/fintech-sales.md) (66), [Cybersecurity sales](fields/cybersecurity-sales.md) (58), [AI sales](fields/ai-sales.md) (37), [Cloud sales](fields/cloud-sales.md) (35), [Construction sales](fields/construction-sales.md) (28), [Logistics sales](fields/logistics-sales.md) (26), [Medical sales](fields/medical-sales.md) (26), [Car sales](fields/car-sales.md) (18), [In-home sales](fields/in-home-sales.md) (17), [Media sales](fields/media-sales.md) (15), [Insurance sales](fields/insurance-sales.md) (11), [Public sector sales](fields/public-sector-sales.md) (10), [Industrial sales](fields/industrial-sales.md) (9)
 
 The field is what the company sells.
 
 ## By state
 
-[New York](states/new-york.md) (114), [No state specified](states/no-state-specified.md) (95), [California](states/california.md) (84), [Texas](states/texas.md) (74), [Illinois](states/illinois.md) (44), [Massachusetts](states/massachusetts.md) (33), [Florida](states/florida.md) (25), [Pennsylvania](states/pennsylvania.md) (25), [North Carolina](states/north-carolina.md) (24), [Ohio](states/ohio.md) (24), [Arizona](states/arizona.md) (23), [Georgia](states/georgia.md) (18), [Colorado](states/colorado.md) (17), [Minnesota](states/minnesota.md) (14), [Utah](states/utah.md) (14), [Tennessee](states/tennessee.md) (13), [Washington](states/washington.md) (13), [Virginia](states/virginia.md) (12), [Michigan](states/michigan.md) (11), [New Jersey](states/new-jersey.md) (9), [South Carolina](states/south-carolina.md) (7), [Wisconsin](states/wisconsin.md) (6), [Iowa](states/iowa.md) (5), [Maryland](states/maryland.md) (5), [Nebraska](states/nebraska.md) (5), [District of Columbia](states/district-of-columbia.md) (4), [Indiana](states/indiana.md) (4), [Alabama](states/alabama.md) (3), [New Mexico](states/new-mexico.md) (3), [Oklahoma](states/oklahoma.md) (3), [Connecticut](states/connecticut.md) (2), [Idaho](states/idaho.md) (2), [Kansas](states/kansas.md) (2), [Louisiana](states/louisiana.md) (2), [Missouri](states/missouri.md) (2), [Nevada](states/nevada.md) (2), [New Hampshire](states/new-hampshire.md) (2), [West Virginia](states/west-virginia.md) (2), [Kentucky](states/kentucky.md) (1)
+[New York](states/new-york.md) (114), [No state specified](states/no-state-specified.md) (97), [California](states/california.md) (84), [Texas](states/texas.md) (74), [Illinois](states/illinois.md) (44), [Massachusetts](states/massachusetts.md) (33), [Florida](states/florida.md) (25), [Pennsylvania](states/pennsylvania.md) (25), [North Carolina](states/north-carolina.md) (24), [Ohio](states/ohio.md) (24), [Arizona](states/arizona.md) (23), [Georgia](states/georgia.md) (18), [Colorado](states/colorado.md) (17), [Minnesota](states/minnesota.md) (14), [Utah](states/utah.md) (14), [Tennessee](states/tennessee.md) (13), [Washington](states/washington.md) (13), [Virginia](states/virginia.md) (12), [Michigan](states/michigan.md) (11), [New Jersey](states/new-jersey.md) (9), [South Carolina](states/south-carolina.md) (7), [Wisconsin](states/wisconsin.md) (6), [Iowa](states/iowa.md) (5), [Maryland](states/maryland.md) (5), [Nebraska](states/nebraska.md) (5), [District of Columbia](states/district-of-columbia.md) (4), [Indiana](states/indiana.md) (4), [Alabama](states/alabama.md) (3), [New Mexico](states/new-mexico.md) (3), [Oklahoma](states/oklahoma.md) (3), [Connecticut](states/connecticut.md) (2), [Idaho](states/idaho.md) (2), [Kansas](states/kansas.md) (2), [Louisiana](states/louisiana.md) (2), [Missouri](states/missouri.md) (2), [Nevada](states/nevada.md) (2), [New Hampshire](states/new-hampshire.md) (2), [West Virginia](states/west-virginia.md) (2), [Kentucky](states/kentucky.md) (1)
 
 ## By city
 
@@ -42,7 +42,7 @@ The field is what the company sells.
 
 ## The newest jobs
 
-315 jobs, at most 5 of each company. The other 410 are on the pages by state above.
+314 jobs, at most 5 of each company. The other 413 are on the pages by state above.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -151,6 +151,7 @@ The field is what the company sells.
 | Sunrun | [CA Street Sales Scheduler](https://salesjobs.now/jobs/ca-street-sales-scheduler-6a0a98d909fc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Visalia, CA | $75,000–$185,000/yr | Dec 15 |
 | Lithia & Driveway | [Business Development Center Representative](https://salesjobs.now/jobs/business-development-center-representative-ea0f7e6b962c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Jacksonville, FL | $15.00/hr | Dec 15 |
 | Genuine Parts Company | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d376ba9026bf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Elgin, IL | $22.78–$29.16/hr | Dec 15 |
+| Equip Health | [Admissions Inquiry Representative (Part-Time)](https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $24/hr | Dec 15 |
 | Caterpillar | [Distribution Development Representative](https://salesjobs.now/jobs/distribution-development-representative-b49a8e9e796b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Peoria, IL | $128,470–$192,710/yr | Dec 15 |
 | Trace3 | [Inside Sales Coordinator (Temp)](https://salesjobs.now/jobs/inside-sales-coordinator-temp-c49329bc662a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Dallas, TX | $28–$30/hr | Dec 14 |
 | Trace3 | [Inside Sales Coordinator (Temp)](https://salesjobs.now/jobs/inside-sales-coordinator-temp-f80fee5768ce?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Denver, CO | $28–$30/hr | Dec 14 |
@@ -359,8 +360,6 @@ The field is what the company sells.
 | Planful | [Sales Development Representative, Scottsdale](https://salesjobs.now/jobs/sales-development-representative-scottsdale-1abbef304d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Scottsdale, AZ | $50,000/yr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-00163d2a3f81?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Westbury, NY | $17/hr | Nov 10 |
 | PJ Fitzpatrick | [Entry Level Sales-Part Time](https://salesjobs.now/jobs/entry-level-sales-part-time-4eb2986d4d75?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Commack, NY | $17/hr | Nov 10 |
-| Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
-| Cook's Pest Control | [Sales Specialist - Corporate Office](https://salesjobs.now/jobs/sales-specialist-corporate-office-6df2b6c310bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Decatur, AL |  | Nov 10 |
 
 ## Missing a company, or is a job closed?
 

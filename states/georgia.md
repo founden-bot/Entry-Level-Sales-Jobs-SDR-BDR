@@ -5,7 +5,7 @@ description: "18 openings at Crunchtime, SAP, Apex Restoration DKI and others. S
 
 # SDR and BDR jobs in Georgia
 
-**18 open at 15 companies, newest first. Updated Jan 1, 2027.**
+**18 open at 15 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/georgia?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 

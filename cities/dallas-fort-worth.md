@@ -5,7 +5,7 @@ description: "22 open US sales development jobs in and around Dallas-Fort Worth,
 
 # SDR and BDR jobs in Dallas-Fort Worth
 
-**22 open at 22 companies, newest first. Updated Jan 1, 2027.**
+**22 open at 22 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Dallas-Fort Worth on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/dallas?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

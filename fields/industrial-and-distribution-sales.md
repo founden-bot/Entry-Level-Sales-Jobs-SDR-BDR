@@ -5,7 +5,7 @@ description: "96 open industrial and distribution sales jobs, at Arrive Logistic
 
 # Industrial and distribution sales jobs
 
-**96 open at 57 companies, newest first. Updated Jan 1, 2027.**
+**96 open at 57 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

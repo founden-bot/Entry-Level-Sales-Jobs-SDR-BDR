@@ -1,11 +1,11 @@
 ---
 title: "Cloud sales jobs"
-description: "34 open cloud sales jobs, at Datadog, Defense Unicorns, F5 and others. Updated every day."
+description: "35 open cloud sales jobs, at Datadog, Defense Unicorns, F5 and others. Updated every day."
 ---
 
 # Cloud sales jobs
 
-**34 open at 23 companies, newest first. Updated Jan 1, 2027.**
+**35 open at 24 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
@@ -21,6 +21,7 @@ Each job was open when we last checked the employer’s careers page. “Posted�
 | Liquibase | [Business Development Representative (Boston,MA based)](https://salesjobs.now/jobs/business-development-representative-boston-ma-based-a742dd6da330?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA |  | Nov 12 |
 | F5 | [Flex Business Development I](https://salesjobs.now/jobs/flex-business-development-i-90d6cb636d36?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Nov 11 |
 | ProsperOps (Flexera) | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-aa9bd941d34a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States |  | Nov 10 |
+| Vonage | [Inbound Sales Development Representative (SDR) - CCaaS/UCaaS](https://salesjobs.now/jobs/inbound-sales-development-representative-sdr-ccaas-ucaas-acf0d64c909c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,280–$59,500/yr | Nov 9 |
 | ProsperOps (Flexera) | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d138a0449742?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Home-United States |  | Nov 8 |
 | F5 | [Business Development Representative I (Flex Role)](https://salesjobs.now/jobs/business-development-representative-i-flex-role-b0fc41980a02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Oct 31 |
 | Vercel | [Technical Business Development Representative](https://salesjobs.now/jobs/technical-business-development-representative-468d610e601a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA and 2 more places | $90,000–$97,000/yr OTE | Oct 30 |

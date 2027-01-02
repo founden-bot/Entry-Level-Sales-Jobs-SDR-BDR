@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "jobs": [
   {
    "company": "Long of Chattanooga",
@@ -2714,6 +2714,32 @@
    ],
    "cuts": [
     "no-degree"
+   ]
+  },
+  {
+   "company": "Equip Health",
+   "title": "Admissions Inquiry Representative (Part-Time)",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "cities": [],
+   "fields": [
+    "medical sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$24/hr",
+   "season": null,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "facts": [
+    "No degree listed",
+    "Experience working with people counts"
+   ],
+   "cuts": [
+    "no-degree",
+    "newcomers",
+    "remote"
    ]
   },
   {
@@ -7895,6 +7921,27 @@
    "season": null,
    "posted": "2026-11-10",
    "url": "https://salesjobs.now/jobs/cms-northeast-business-development-sales-representative-0386e2f0a5af?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027"
+  },
+  {
+   "company": "Vonage",
+   "title": "Inbound Sales Development Representative (SDR) - CCaaS/UCaaS",
+   "places": [
+    "Remote"
+   ],
+   "states": [],
+   "cities": [],
+   "fields": [
+    "tech sales",
+    "cloud sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$45,280–$59,500/yr",
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/inbound-sales-development-representative-sdr-ccaas-ucaas-acf0d64c909c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027",
+   "cuts": [
+    "remote"
+   ]
   },
   {
    "company": "Victory Lap",

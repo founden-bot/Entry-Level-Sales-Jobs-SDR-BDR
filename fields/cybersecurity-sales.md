@@ -5,7 +5,7 @@ description: "58 open cybersecurity sales jobs, at Verkada, Coram, Ambient.ai an
 
 # Cybersecurity sales jobs
 
-**58 open at 43 companies, newest first. Updated Jan 1, 2027.**
+**58 open at 43 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

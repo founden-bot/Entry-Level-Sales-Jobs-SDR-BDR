@@ -5,7 +5,7 @@ description: "11 open insurance sales jobs, at Brown & Brown, Chubb, ClaimSorted
 
 # Insurance sales jobs
 
-**11 open at 9 companies, newest first. Updated Jan 1, 2027.**
+**11 open at 9 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 

@@ -1,20 +1,21 @@
 ---
 title: "US jobs with no degree listed, page 3"
-description: "451 openings. The qualifications we read list no degree. The employer may still ask about education."
+description: "452 openings. The qualifications we read list no degree. The employer may still ask about education."
 ---
 
 # US jobs with no degree listed, page 3
 
-**451 open jobs. Updated Jan 1, 2027.**
+**452 open jobs. Updated Jan 2, 2027.**
 
 The qualifications we read list no degree. The employer may still ask about education.
 
 [All US sales development jobs](../README.md)
 
-Jobs 401 to 451 of 451 · [Previous](no-degree-page-2.md)
+Jobs 401 to 452 of 452 · [Previous](no-degree-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Adyen | [Enterprise Business Development Representative](https://salesjobs.now/jobs/enterprise-business-development-representative-9aea1a7b397d?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York | $95,000–$110,000/yr | Jan 28, 2026 |
 | Profound | [GTM Engineer, Pre-Sales](https://salesjobs.now/jobs/gtm-engineer-pre-sales-f199f7781608?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | New York, NY | $130,000–$200,000/yr | Jan 15, 2026 |
 | Monroe Tractor | [Inside Sales and Lead Generation Representative](https://salesjobs.now/jobs/inside-sales-and-lead-generation-representative-ca86b25a6620?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | South Windsor, CT | $45,000–$60,000/yr | Dec 29, 2025 |
 | Abbott Interfast | [BDR/Sales Admin](https://salesjobs.now/jobs/bdr-sales-admin-bb6563f9e166?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Wheeling, IL and 1 more place | $50,000–$75,000/yr | Dec 1, 2025 |
@@ -67,4 +68,4 @@ Jobs 401 to 451 of 451 · [Previous](no-degree-page-2.md)
 | Amplemarket | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-2c228c7a9c10?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Remote (Europe/US) |  | Aug 24, 2022 |
 | Promenade | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-0425bd5d7355?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Santa Monica, CA | $70,000–$80,000/yr | Nov 30, 2018 |
 
-Jobs 401 to 451 of 451 · [Previous](no-degree-page-2.md)
+Jobs 401 to 452 of 452 · [Previous](no-degree-page-2.md)

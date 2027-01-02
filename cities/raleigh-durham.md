@@ -5,7 +5,7 @@ description: "10 open US sales development jobs in and around Raleigh-Durham, at
 
 # SDR and BDR jobs in Raleigh-Durham
 
-**10 open at 10 companies, newest first. Updated Jan 1, 2027.**
+**10 open at 10 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Raleigh-Durham on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/raleigh?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

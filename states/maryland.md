@@ -5,7 +5,7 @@ description: "5 openings at ZoomInfo, Raymond James, Tom James Company. SDR and 
 
 # SDR and BDR jobs in Maryland
 
-**5 open at 3 companies, newest first. Updated Jan 1, 2027.**
+**5 open at 3 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [More jobs with filters on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/maryland?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027).
 

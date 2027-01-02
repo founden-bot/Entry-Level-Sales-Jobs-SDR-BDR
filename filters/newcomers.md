@@ -1,11 +1,11 @@
 ---
 title: "First sales jobs"
-description: "41 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
+description: "42 openings. The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts."
 ---
 
 # First sales jobs
 
-**41 open jobs. Updated Jan 1, 2027.**
+**42 open jobs. Updated Jan 2, 2027.**
 
 The posting welcomes first-time sellers or counts other work with people. Check the job for which experience counts.
 
@@ -45,6 +45,7 @@ The posting welcomes first-time sellers or counts other work with people. Check 
 | Experian | [Business Development Representative](https://salesjobs.now/jobs/business-development-representative-ac3f3db82d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Costa Mesa, CA |  | Dec 16 |
 | EverCommerce | [EverHealth - Sales Development Representative (Hybrid, Denver CO or Woburn MA)](https://salesjobs.now/jobs/everhealth-sales-development-representative-hybrid-denver-co-or-woburn-ma-d2f59701dc35?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · No sales experience needed | Massachusetts | $65,000–$75,000/yr | Dec 16 |
 | Breakthru Beverage Group | [Sales Development Associate - Charlottesville](https://salesjobs.now/jobs/sales-development-associate-charlottesville-2a41adf245df?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No sales experience needed | Charlottesville, VA | $21.64/hr | Dec 16 |
+| Equip Health | [Admissions Inquiry Representative (Part-Time)](https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $24/hr | Dec 15 |
 | Chamelio | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-038540bc2283?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Boston, MA |  | Dec 14 |
 | Sunbelt Rentals | [Outbound Sales Representative](https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>Experience working with people counts | Grapevine, TX | $44,472–$61,149/yr | Nov 19 |
 | Cetera Financial Group | [Demand Center Outbound Sales Specialist](https://salesjobs.now/jobs/demand-center-outbound-sales-specialist-0889c8c4f4e2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $75,000/yr | Nov 17 |

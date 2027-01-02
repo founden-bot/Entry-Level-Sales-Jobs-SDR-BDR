@@ -1,17 +1,17 @@
 ---
 title: "Tech sales jobs"
-description: "423 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
+description: "424 open tech sales jobs, at AlwaysHired, Block, Verkada and others. Updated every day."
 ---
 
 # Tech sales jobs
 
-**423 open at 302 companies, newest first. Updated Jan 1, 2027.**
+**424 open at 303 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
 [All US sales development jobs](../README.md) · [Other fields](../README.md#by-field)
 
-Jobs 1 to 200 of 423 · [Next](tech-sales-page-2.md)
+Jobs 1 to 200 of 424 · [Next](tech-sales-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -182,6 +182,7 @@ Jobs 1 to 200 of 423 · [Next](tech-sales-page-2.md)
 | ProsperOps (Flexera) | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-aa9bd941d34a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States |  | Nov 10 |
 | Planful | [Sales Development Representative, Scottsdale](https://salesjobs.now/jobs/sales-development-representative-scottsdale-1abbef304d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Scottsdale, AZ | $50,000/yr | Nov 10 |
 | Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
+| Vonage | [Inbound Sales Development Representative (SDR) - CCaaS/UCaaS](https://salesjobs.now/jobs/inbound-sales-development-representative-sdr-ccaas-ucaas-acf0d64c909c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Remote | $45,280–$59,500/yr | Nov 9 |
 | Simple AI | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-93cc0db9829e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | San Francisco, CA | $120,000/yr OTE | Nov 9 |
 | Mutual of Omaha Mortgage | [Business Development Associate](https://salesjobs.now/jobs/business-development-associate-4788e1b6a08c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Chandler, AZ | $65,000–$72,000/yr | Nov 9 |
 | HCSS | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-c37960cda430?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Sugar Land, TX |  | Nov 9 |
@@ -214,6 +215,5 @@ Jobs 1 to 200 of 423 · [Next](tech-sales-page-2.md)
 | Horizon3.ai | [Sales Development Representative, Chicago](https://salesjobs.now/jobs/sales-development-representative-chicago-4549c3cfbf79?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Chicago, IL | $80,000–$85,000/yr OTE | Oct 31 |
 | Global Payments | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-6f7b326c2be9?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) | Cincinnati, OH |  | Oct 31 |
 | F5 | [Business Development Representative I (Flex Role)](https://salesjobs.now/jobs/business-development-representative-i-flex-role-b0fc41980a02?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Spokane Valley, WA | $48,000/yr | Oct 31 |
-| EliseAI | [Sales Development Representative / Housing](https://salesjobs.now/jobs/sales-development-representative-housing-3d177c96372e?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Boston, MA | $60,000–$70,000/yr OTE | Oct 31 |
 
-Jobs 1 to 200 of 423 · [Next](tech-sales-page-2.md)
+Jobs 1 to 200 of 424 · [Next](tech-sales-page-2.md)

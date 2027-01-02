@@ -6,8 +6,8 @@ https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/filters/no-degree-p
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/saas-sales.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/new-york.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/cities/new-york.html
-https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/industrial-and-distribution-sales.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/no-state-specified.html
+https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/industrial-and-distribution-sales.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/filters/remote.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/california.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/texas.html
@@ -28,9 +28,9 @@ https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/logistics-sa
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/medical-sales.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/florida.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/pennsylvania.html
+https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/tech-sales-page-3.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/north-carolina.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/ohio.html
-https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/fields/tech-sales-page-3.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/states/arizona.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/cities/dallas-fort-worth.html
 https://founden-bot.github.io/Entry-Level-Sales-Jobs-SDR-BDR/cities/phoenix.html

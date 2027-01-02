@@ -1,17 +1,17 @@
 ---
 title: "US jobs with no degree listed"
-description: "451 openings. The qualifications we read list no degree. The employer may still ask about education."
+description: "452 openings. The qualifications we read list no degree. The employer may still ask about education."
 ---
 
 # US jobs with no degree listed
 
-**451 open jobs. Updated Jan 1, 2027.**
+**452 open jobs. Updated Jan 2, 2027.**
 
 The qualifications we read list no degree. The employer may still ask about education.
 
 [All US sales development jobs](../README.md)
 
-Jobs 1 to 200 of 451 · [Next](no-degree-page-2.md)
+Jobs 1 to 200 of 452 · [Next](no-degree-page-2.md)
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -85,6 +85,7 @@ Jobs 1 to 200 of 451 · [Next](no-degree-page-2.md)
 | Sunrun | [CA Street Sales Scheduler](https://salesjobs.now/jobs/ca-street-sales-scheduler-6a0a98d909fc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Visalia, CA | $75,000–$185,000/yr | Dec 15 |
 | Lithia & Driveway | [Business Development Center Representative](https://salesjobs.now/jobs/business-development-center-representative-ea0f7e6b962c?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Jacksonville, FL | $15.00/hr | Dec 15 |
 | Genuine Parts Company | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-d376ba9026bf?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Elgin, IL | $22.78–$29.16/hr | Dec 15 |
+| Equip Health | [Admissions Inquiry Representative (Part-Time)](https://salesjobs.now/jobs/admissions-inquiry-representative-part-time-1dab51a67619?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed · Experience working with people counts | Remote | $24/hr | Dec 15 |
 | Caterpillar | [Distribution Development Representative](https://salesjobs.now/jobs/distribution-development-representative-b49a8e9e796b?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Peoria, IL | $128,470–$192,710/yr | Dec 15 |
 | Sunrun | [CA Street Sales Screduler](https://salesjobs.now/jobs/ca-street-sales-screduler-1cb7bf3eb8d2?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Corona, CA | $75,000–$185,000/yr | Dec 14 |
 | Sunrun | [CA Street Sales Scheduler](https://salesjobs.now/jobs/ca-street-sales-scheduler-e8efc95afc3f?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Camarillo, CA | $75,000–$185,000/yr | Dec 14 |
@@ -214,6 +215,5 @@ Jobs 1 to 200 of 451 · [Next](no-degree-page-2.md)
 | ProsperOps (Flexera) | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-aa9bd941d34a?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | United States |  | Nov 10 |
 | Planful | [Sales Development Representative, Scottsdale](https://salesjobs.now/jobs/sales-development-representative-scottsdale-1abbef304d99?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Scottsdale, AZ | $50,000/yr | Nov 10 |
 | Optimizely | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-8603265669bc?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Austin, TX | $55,000/yr | Nov 10 |
-| Cook's Pest Control | [Sales Specialist - Corporate Office](https://salesjobs.now/jobs/sales-specialist-corporate-office-6df2b6c310bd?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)<br>No degree listed | Decatur, AL |  | Nov 10 |
 
-Jobs 1 to 200 of 451 · [Next](no-degree-page-2.md)
+Jobs 1 to 200 of 452 · [Next](no-degree-page-2.md)

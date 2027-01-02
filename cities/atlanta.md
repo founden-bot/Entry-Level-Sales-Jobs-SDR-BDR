@@ -5,7 +5,7 @@ description: "16 open US sales development jobs in and around Atlanta, at Crunch
 
 # SDR and BDR jobs in Atlanta
 
-**16 open at 13 companies, newest first. Updated Jan 1, 2027.**
+**16 open at 13 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Atlanta on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/atlanta?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "35 open US sales development jobs in and around Chicago, at Fever,
 
 # SDR and BDR jobs in Chicago
 
-**35 open at 32 companies, newest first. Updated Jan 1, 2027.**
+**35 open at 32 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Chicago on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/chicago?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "8 open US sales development jobs in and around Nashville, at Apex 
 
 # SDR and BDR jobs in Nashville
 
-**8 open at 8 companies, newest first. Updated Jan 1, 2027.**
+**8 open at 8 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Nashville on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/nashville?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "9 open US sales development jobs in and around Minneapolis, at SAP
 
 # SDR and BDR jobs in Minneapolis
 
-**9 open at 7 companies, newest first. Updated Jan 1, 2027.**
+**9 open at 7 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. [Minneapolis on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs/minneapolis?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "17 open in-home sales jobs, at PJ Fitzpatrick, Southern National R
 
 # In-home sales jobs
 
-**17 open at 7 companies, newest first. Updated Jan 1, 2027.**
+**17 open at 7 companies, newest first. Updated Jan 2, 2027.**
 
 Each job was open when we last checked the employer’s careers page. “Posted” gives the posting date or, if unavailable, the day we first saw the job. The field is what the company sells, so one company can be in two.
 
