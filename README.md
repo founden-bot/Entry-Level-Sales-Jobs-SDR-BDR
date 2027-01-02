@@ -10,6 +10,7 @@ These roles have entry-level titles. The qualifications we read either give no n
 
 - For formal training: [New Grad Sales Jobs and Sales Training Programs, 2027](https://github.com/founden-bot/2027-New-Grad-Sales-Jobs)
 - [Search the full board on SalesJobs.Now](https://salesjobs.now/entry-level-sales-jobs?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027). This list shows a selection of each employer’s newest openings.
+- 2027 Q1 pay & prep: [Sales Quota & OTE Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) · [Enterprise AE & SDR OTE Guides](https://salesjobs.now/ote/sdr-bdr?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) · [Free Sales Interview Drills](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027) · [Sales Job-Search Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)
 - New sales jobs by email, free: [salesjobs.now](https://salesjobs.now/?utm_source=github&utm_medium=first-sales-list&utm_campaign=first-sales-2027)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
